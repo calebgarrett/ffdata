@@ -181,3 +181,14 @@ def optimal_points(rows, cfg, values, locks=None):
         if Cm[i, j] < 1e5:
             out[free_slots[j]] = R[i]["key"]; total += float(-Cm[i, j])
     return total, out
+
+
+def q_fill(rows, starter, accepts, now, unusable=()):
+    """The bench player who takes a questionable starter's slot if he sits: eligible for
+    the slot, healthy, projected, and his own game NOT yet kicked off. A finished bench
+    player cannot be moved in (Makai Lemon's final 16.1 was named as the fill for a
+    Sunday Q on Friday 11-27). -> row or None."""
+    cands = [b for b in rows if b['slot'] == 'BN' and b['designation'] not in unusable
+             and b['designation'] != 'Q' and (b['elig'] & accepts[starter['slot']]) and b.get('pts') is not None
+             and not (b.get('kick') and b['kick'] <= now)]
+    return max(cands, key=lambda b: b['pts']) if cands else None

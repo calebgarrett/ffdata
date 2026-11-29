@@ -19,22 +19,26 @@
   },
   {
    "player": "Austin Ekeler",
-   "reason": "you added him 2026-11-22 (<= 7 days) \u2014 your decision, not the spot"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Malik Washington",
-   "reason": "starter-level usage in his own right (88% snaps, 18% targets, 34% air yds)"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Jaxon Smith-Njigba",
-   "reason": "gate: G3-role NFL depth-chart role not checked"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Drake London",
-   "reason": "gate: G3-role NFL depth-chart role not checked"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Sam LaPorta",
+   "reason": "his game is final / live \u2014 finished and live players never move"
+  },
+  {
+   "player": "Isaiah Likely",
    "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
@@ -55,7 +59,7 @@
   },
   {
    "player": "DeMario Douglas",
-   "reason": "gate: G3-role NFL depth-chart role not checked"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Ray Davis",
@@ -72,6 +76,10 @@
   {
    "player": "Vikings",
    "reason": "registry HOLD \u2014 HOLD in Blood Sweat & Beers: the DEF1 through the playoffs. Streams come from th"
+  },
+  {
+   "player": "49ers",
+   "reason": "his game is final / live \u2014 finished and live players never move"
   }
  ],
  "league": "BSB",
@@ -85,10 +93,10 @@
    "TE": "sam laporta",
    "W/R/T": "isaiah likely",
    "WR1": "malik washington",
-   "WR2": "drake london",
-   "WR3": "jaxon smith njigba"
+   "WR2": "jaxon smith njigba",
+   "WR3": "drake london"
   },
-  "optimal_before_moves": 123.11,
+  "optimal_before_moves": 114.54,
   "slots": {
    "DEF": "Vikings",
    "K": "Tyler Bass",
@@ -98,12 +106,12 @@
    "TE": "Sam LaPorta",
    "W/R/T": "Isaiah Likely",
    "WR1": "Malik Washington",
-   "WR2": "Drake London",
-   "WR3": "Jaxon Smith-Njigba"
+   "WR2": "Jaxon Smith-Njigba",
+   "WR3": "Drake London"
   },
-  "total": 123.11
+  "total": 114.54
  },
- "made": "2026-11-29T06:49-05:00",
+ "made": "2026-11-29T17:33-05:00",
  "mechanics": [
   {
    "rule": "A never-rostered free agent is free until his game kicks off",
@@ -145,37 +153,37 @@
  "notes": [],
  "rejected": [
   {
-   "J": -8.313,
+   "J": null,
    "key": "baker mayfield",
    "name": "Baker Mayfield",
-   "reason": "J -8.31 < 3.0 at its best spot (Isaiah Likely) \u2014 J -8.31 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+7.55 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "no roster spot exists",
    "reasons": [
     "registry add_yes (priority 2): BSB QB2 (Caleb 10-24: \"given how important QB is, is it not worth keeping a backup?\"). Ins"
    ]
   },
   {
-   "J": -9.032,
+   "J": null,
    "key": "corey kiner",
    "name": "Corey Kiner",
-   "reason": "J -9.03 < 3.0 at its best spot (Isaiah Likely) \u2014 J -9.03 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.36 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
    "reasons": [
-    "depth: Corey Kiner 6.3/wk rest-of-season vs your weakest bench RB 2.5 (W projection (no season number))"
+    "depth: Corey Kiner 7.6/wk rest-of-season vs your weakest bench RB 2.5 (W projection (no season number))"
    ]
   },
   {
-   "J": -8.991,
+   "J": null,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "J -8.99 < 3.0 at its best spot (Isaiah Likely) \u2014 J -8.99 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.77 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "no roster spot exists",
    "reasons": [
     "depth: Dalton Schultz 8.5/wk rest-of-season vs your weakest bench player 2.5 (9-game realized 8.2/g blended with preseason 8.8/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.426,
+   "J": null,
    "key": "darius cooper",
    "name": "Darius Cooper",
-   "reason": "best spot 49ers: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
+   "reason": "no roster spot exists",
    "reasons": [
     "breakout tier B: 92% snaps, 24% targets, 46% air yds; no market line yet (Sleeper receiving yds 13)"
    ]
@@ -190,30 +198,31 @@
    ]
   },
   {
-   "J": -8.555,
+   "J": null,
    "key": "hunter henry",
    "name": "Hunter Henry",
-   "reason": "J -8.55 < 3.0 at its best spot (Isaiah Likely) \u2014 J -8.55 = 1.0x+0.00 (wk W) + 0.8x-3.66 (W+1) + 0.8x-3.66 (rest, mean of wks 14-17) + 0.60x-3.66 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "no roster spot exists",
    "reasons": [
     "depth: Hunter Henry 8.8/wk rest-of-season vs your weakest bench player 2.5 (9-game realized 8.7/g blended with preseason 8.8/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.409,
+   "J": null,
    "key": "jack bech",
    "name": "Jack Bech",
-   "reason": "best spot 49ers: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
+   "reason": "no roster spot exists",
    "reasons": [
-    "breakout tier B: 79% snaps, 24% targets, 55% air yds; Kalshi receiving yds 28 vs Sleeper 24 (+15%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 79% snaps, 24% targets, 55% air yds; Kalshi receiving yds 33 vs Sleeper 29 (+15%) \u2014 a part-time line, under the 35 starter floor",
+    "depth: Jack Bech 7.5/wk rest-of-season vs your weakest bench WR 2.5 (W projection 7.5 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": 1.408,
+   "J": null,
    "key": "jason myers",
    "name": "Jason Myers",
-   "reason": "best spot 49ers: 49ers is the spare DEF: a spot for a Tier-A add or a same-family stream only (~1 pt/wk on its own, 09-24)",
+   "reason": "no roster spot exists",
    "reasons": [
-    "week-13 K stream: Jason Myers 10.2 vs your best 7.8 (W projection x own implied total 26.5/24.0)"
+    "week-13 K stream: Jason Myers 10.0 vs your best 7.8 (W projection x own implied total 26.5/24.0)"
    ]
   },
   {
@@ -226,19 +235,19 @@
    ]
   },
   {
-   "J": -9.162,
-   "key": "kayshon boutte",
-   "name": "Kayshon Boutte",
-   "reason": "J -9.16 < 3.0 at its best spot (Isaiah Likely) \u2014 J -9.16 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x-0.94 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "J": null,
+   "key": "mason taylor",
+   "name": "Mason Taylor",
+   "reason": "no roster spot exists",
    "reasons": [
-    "depth: Kayshon Boutte 7.3/wk rest-of-season vs your weakest bench WR 2.5 (9-game realized 8.0/g blended with preseason 6.3/wk (6-game prior))"
+    "breakout tier B: 83% snaps, 10% targets, 23% air yds; no market line yet (Sleeper receiving yds 26)"
    ]
   },
   {
-   "J": -8.239,
+   "J": null,
    "key": "mike pittman",
    "name": "Michael Pittman Jr.",
-   "reason": "J -8.24 < 3.0 at its best spot (Isaiah Likely) \u2014 J -8.24 = 1.0x+0.00 (wk W) + 0.8x-3.51 (W+1) + 0.8x-3.51 (rest, mean of wks 14-17) + 0.60x-3.51 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "no roster spot exists",
    "reasons": [
     "depth: Michael Pittman Jr. 8.9/wk rest-of-season vs your weakest bench WR 2.5 (2-game realized 3.5/g blended with preseason 10.7/wk (6-game prior))"
    ]
@@ -262,40 +271,25 @@
    ]
   },
   {
-   "J": -0.547,
+   "J": null,
    "key": "tai felton",
    "name": "Tai Felton",
-   "reason": "best spot 49ers: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
+   "reason": "no roster spot exists",
    "reasons": [
-    "breakout tier B: 72% snaps, 28% targets, 10% air yds; Kalshi receiving yds 28 vs Sleeper 32 (-11%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 72% snaps, 28% targets, 10% air yds; no market line yet (Sleeper receiving yds 32)"
    ]
   },
   {
-   "J": 1.484,
+   "J": null,
    "key": "wil lutz",
    "name": "Wil Lutz",
-   "reason": "best spot 49ers: 49ers is the spare DEF: a spot for a Tier-A add or a same-family stream only (~1 pt/wk on its own, 09-24)",
+   "reason": "no roster spot exists",
    "reasons": [
     "week-13 K stream: Wil Lutz 10.3 vs your best 7.8 (W projection x own implied total 26.0/20.5)"
    ]
   }
  ],
- "spots": [
-  {
-   "id": "drop:DST:SF",
-   "kind": "spare",
-   "label": "49ers",
-   "taken_by": null,
-   "tier": 2
-  },
-  {
-   "id": "drop:isaiah likely",
-   "kind": "drop",
-   "label": "Isaiah Likely",
-   "taken_by": null,
-   "tier": 3
-  }
- ],
+ "spots": [],
  "week": 12,
  "weights": {
   "K_ACQ": 0.0,
@@ -312,9 +306,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 123.14108359901175,
-  "note": "sampled on the planner's final lineup",
-  "p_med": 0.309,
-  "p_opp": 0.7291666666666666
+  "mean": 114.4732834257915,
+  "note": "final lineup = current lineup (the engine's own number)",
+  "p_med": 0.15783333333333333,
+  "p_opp": 0.9643333333333334
  }
 }

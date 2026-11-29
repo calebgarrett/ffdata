@@ -284,9 +284,7 @@ def build(week=None):
         for r in lu['rows']:
             if r['slot'] in ('BN', 'IR') or r['designation'] != 'Q': continue
             if r.get('kick') and r['kick'] <= C.now(): continue          # his game is played; the Q question is over
-            cands = [b for b in lu['rows'] if b['slot'] == 'BN' and b['designation'] not in UNUSABLE
-                     and b['designation'] != 'Q' and (b['elig'] & st.cfg.accepts[r['slot']]) and b.get('pts') is not None]
-            best = max(cands, key=lambda b: b['pts']) if cands else None
+            best = LU.q_fill(lu['rows'], r, st.cfg.accepts, C.now(), UNUSABLE)
             when = C.stamp(r['kick']) if r.get('kick') else 'kickoff'
             R['flags'].append(f'{r["player"]} is Q at {r["slot"]} — ' +
                               (f'if he is out, {best["player"]} ({best["pts"]:.1f}) takes the slot; decide before {when}' if best

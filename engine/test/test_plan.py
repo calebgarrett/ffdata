@@ -983,6 +983,35 @@ case('gate: a registry entry missing usage_wk1 / call is read, not a KeyError', 
 case('run: a refused card exits non-zero (the runner never stamps the last card as this pull\'s)', 'if cmd_card(run) is None: sys.exit(3)' in open('/home/claude/bsb2/ff.py').read())
 case('run: a planner failure refuses the card', 'planner failed' in open('/home/claude/bsb2/ff.py').read())
 
+
+# ---------------------------------------------------------------- 23. the fill for a questionable starter has not played yet (11-27: Makai Lemon's final 16.1 named for a Sunday Q)
+from lib import lineup as LU23
+import datetime as _dt23
+_now23 = _dt23.datetime(2026, 11, 27, 16, 0, tzinfo=_dt23.timezone.utc)
+_acc23 = {'W/R/T': {'WR', 'RB', 'TE'}, 'TE': {'TE'}}
+_rows23 = [dict(slot='W/R/T', player='Q Starter', designation='Q', elig={'TE'}, pts=14.0, kick=_now23 + _dt23.timedelta(days=2)),
+           dict(slot='BN', player='Played Thursday', designation='none', elig={'WR'}, pts=16.1, kick=_now23 - _dt23.timedelta(hours=18)),
+           dict(slot='BN', player='Plays Sunday', designation='none', elig={'WR'}, pts=8.1, kick=_now23 + _dt23.timedelta(days=2)),
+           dict(slot='BN', player='Hurt Sunday', designation='Q', elig={'WR'}, pts=12.0, kick=_now23 + _dt23.timedelta(days=2))]
+_b23 = LU23.q_fill(_rows23, _rows23[0], _acc23, _now23, ('O', 'IR', 'D'))
+case('lineup: the named fill for a Q starter is a bench player who has not played', bool(_b23) and _b23['player'] == 'Plays Sunday', str(_b23 and _b23['player']))
+case('lineup: no unplayed eligible bench player -> no fill named', LU23.q_fill(_rows23[:2], _rows23[0], _acc23, _now23, ('O', 'IR', 'D')) is None)
+
+
+# ---------------------------------------------------------------- 24. live scores come from the team pages when the matchup page still shows kickoff times (11-29)
+import importlib.util as _ilu24
+_sp24 = _ilu24.spec_from_file_location('ffdata_load24', '/home/claude/bsb2/ffdata_load.py'); _fl24 = _ilu24.module_from_spec(_sp24); _sp24.loader.exec_module(_fl24)
+_m24 = [dict(player='Live Wr', pid='1', nfl='MIA', game='Sun 1:00 pm vs NYJ', fan_pts='–', status='', pulled_at='t0'),
+        dict(player='Done Qb', pid='2', nfl='LAR', game='Final W 26-13 vs GB', fan_pts='5.00', status='', pulled_at='t0'),
+        dict(player='Later Wr', pid='3', nfl='SEA', game='Sun 4:25 pm @ SF', fan_pts='–', status='', pulled_at='t0')]
+_r24 = [dict(player='Live Wr', pid='1', nfl='MIA', game='Q3 3:25, 6-17 vs NYJ ', fan_pts='3.30', status='O', pulled_at='t1'),
+        dict(player='Done Qb', pid='2', nfl='LAR', game='Final W 26-13 vs GB', fan_pts='5.00', status='', pulled_at='t1'),
+        dict(player='Later Wr', pid='3', nfl='SEA', game='Sun 4:25 pm @ SF ', fan_pts='–', status='', pulled_at='t1')]
+_n24 = _fl24.live_overlay(_m24, _r24)
+case('loader: a live team-page score overlays a matchup row still showing the kickoff time', _n24 == 1 and _m24[0]['fan_pts'] == '3.30' and _m24[0]['status'] == 'O'
+     and abs(_fl24.game_frac(_m24[0]['game']) - 0.6931) < 0.01 and _m24[0]['pulled_at'] == 't1', str(_m24[0]))
+case('loader: finals and unplayed games are left as the matchup page has them', _m24[1]['pulled_at'] == 't0' and _m24[2]['fan_pts'] == '–')
+
 print('=' * 88)
 print(f'{total - bad}/{total} behaved as required.' + ('  PLANNER IS SOUND.' if not bad else '  PLANNER FAILED.'))
 sys.exit(1 if bad else 0)

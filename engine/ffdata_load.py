@@ -56,6 +56,29 @@ def game_frac(game):
     if g.startswith('OT'): return 0.97
     return None
 
+def live_overlay(mrows, rrows):
+    """During live games Yahoo's matchup page keeps showing the kickoff time and no points
+    while the team pages already carry the live game clock and score (11-29: the 3:23 pm
+    pull had Malik Washington 'Q3 3:25 ... O 3.30' on the team page and 'Sun 1:00 pm' with
+    no points on the matchup, so the win model treated a half-played slate as unplayed).
+    For a matchup row with no readable game clock, take game / points / status from the
+    same pull's team-page row (matched on pid, else player+team). Mutates mrows; -> count."""
+    by = {}
+    for r in rrows:
+        if not r.get('player'): continue
+        if r.get('pid'): by[('pid', r['pid'])] = r
+        by[('nm', r['player'], r.get('nfl'))] = r
+    n = 0
+    for m in mrows:
+        if game_frac(m.get('game')) is not None and m.get('fan_pts') not in ('', '–', '-', '—', None): continue
+        r = by.get(('pid', m.get('pid'))) or by.get(('nm', m.get('player'), m.get('nfl')))
+        if not r or game_frac(r.get('game')) is None or r.get('fan_pts') in ('', '–', '-', '—', None): continue
+        m['game'] = r['game']; m['fan_pts'] = r['fan_pts']
+        if r.get('status'): m['status'] = r['status']
+        if r.get('pulled_at'): m['pulled_at'] = r['pulled_at']
+        n += 1
+    return n
+
 def sync():
     if os.environ.get('FFDATA_IN_ACTION'):
         # running inside the pump's own workflow: the checkout IS the repo
@@ -272,6 +295,7 @@ def main():
             mr = []
         if mr:
             shutil.copy(mp_, D + f'yahoo/{lg}_matchup_wk{week}.csv')
+            n_overlay = live_overlay(mr, rr if rost_ok else [])
             mts = max(r['pulled_at'] for r in mr if r.get('pulled_at')) if any(r.get('pulled_at') for r in mr) else ts
             opp = next((r['owner'] for r in mr if r['side'] == 'opp'), None)
             mp = D + 'matchups.json'
@@ -290,7 +314,7 @@ def main():
                 for r, f in scored: w.writerow([r['owner'], r['slot'], r['player'], r['nfl'], r['game'], r['fan_pts'], 1 if f >= 1.0 else 0, f, r.get('pulled_at') or mts])
             ASOF[f'actuals/{lg}_wk{week}.csv'] = dict(as_of=mts, src='Yahoo matchup pulled_at')
             tot = {r['side']: r['total'] for r in mr}
-            log.append(f'{lg} matchup wk{week}: vs {opp}; {len(finals)} final rows, {len(live)} in progress; totals me {tot.get("me")} opp {tot.get("opp")}')
+            log.append(f'{lg} matchup wk{week}: vs {opp}; {len(finals)} final rows, {len(live)} in progress' + (f' ({n_overlay} from the team pages)' if n_overlay else '') + f'; totals me {tot.get("me")} opp {tot.get("opp")}')
         # transactions -> the FAB log (BSB) / the HH log, merged and deduped
         tp_ = os.path.join(ydir, f'{lg}_transactions.csv')
         tr = rows(tp_)
