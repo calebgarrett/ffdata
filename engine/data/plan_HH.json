@@ -93,11 +93,11 @@
    "RB": "jaylen warren",
    "S": "nick cross",
    "TE": "trey mcbride",
-   "W/R": "jerry jeudy",
+   "W/R": "drake london",
    "W/R/T": "rashee rice",
    "WR": "jamarr chase"
   },
-  "optimal_before_moves": 289.19,
+  "optimal_before_moves": 289.34,
   "slots": {
    "CB": "Cooper DeJean",
    "D": "Foyesade Oluokun",
@@ -111,13 +111,13 @@
    "RB": "Jaylen Warren",
    "S": "Nick Cross",
    "TE": "Trey McBride",
-   "W/R": "Jerry Jeudy",
+   "W/R": "Drake London",
    "W/R/T": "Rashee Rice",
    "WR": "Ja'Marr Chase"
   },
-  "total": 298.65
+  "total": 289.34
  },
- "made": "2026-11-28T22:00-05:00",
+ "made": "2026-11-29T06:49-05:00",
  "mechanics": [
   {
    "rule": "Free agents are immediate unless his game is in progress",
@@ -155,127 +155,14 @@
    "verified": false
   }
  ],
- "moves": [
-  {
-   "J": 7.688,
-   "add_key": "jerry jeudy",
-   "add_name": "Jerry Jeudy",
-   "at": null,
-   "deadline": "2026-11-29T13:00-05:00",
-   "drop_name": "Devin Singletary",
-   "eff": "W",
-   "fam": "WR",
-   "gates": {
-    "add": {
-     "checks": [
-      {
-       "gate": "G11-role-registry",
-       "msg": "no verified snap count on record \u2014 projection is the only evidence he plays",
-       "status": "WARN"
-      }
-     ],
-     "verdict": "WARN"
-    },
-    "drop": {
-     "checks": [
-      {
-       "gate": "G11-role-registry",
-       "msg": "no verified snap count on record \u2014 projection is the only evidence he plays",
-       "status": "WARN"
-      }
-     ],
-     "verdict": "WARN"
-    }
-   },
-   "id": "HH:jerry jeudy",
-   "kind": "add",
-   "league": "HH",
-   "lineup": {
-    "gain": 9.46,
-    "over": "Drake London",
-    "slot": "W/R"
-   },
-   "provisional": false,
-   "reasons": [
-    "WR weekly upgrade: Jerry Jeudy 24.9 vs starter Drake London 15.4",
-    "the spot: Devin Singletary \u2014 rest-of-season 5.2/wk (W projection (no season number))"
-   ],
-   "spot_id": "drop:devin singletary",
-   "spot_kind": "drop",
-   "spot_label": "Devin Singletary",
-   "srcs": [
-    "upgrade"
-   ],
-   "tier": null,
-   "timing_why": "free agent, immediate",
-   "tm": "CLE",
-   "txns": [
-    {
-     "key": "jerry jeudy",
-     "op": "add",
-     "player": "Jerry Jeudy"
-    },
-    {
-     "key": "devin singletary",
-     "op": "drop",
-     "player": "Devin Singletary"
-    },
-    {
-     "key": "jerry jeudy",
-     "op": "start",
-     "player": "Jerry Jeudy",
-     "slot": "W/R"
-    },
-    {
-     "key": "drake london",
-     "op": "bench",
-     "player": "Drake London"
-    }
-   ],
-   "value_terms": {
-    "J": 7.688,
-    "acq": 1,
-    "bid": 0,
-    "dS_W": 9.463,
-    "dS_W1": 0.0,
-    "dS_play": 0.0,
-    "dS_rest": 0.0,
-    "d_boom": -0.363,
-    "d_depth": -5.191,
-    "d_ins": 0.0,
-    "p_playoffs": 1.0,
-    "pen_acq": 0.2,
-    "pen_churn": 0.5,
-    "pen_fab": 0.0,
-    "rest_weeks": "14-17",
-    "txn": 1
-   },
-   "values": {
-    "add": {
-     "boom": 0.04114100663904918,
-     "ros": 6.030450143158091,
-     "ros_src": "9-game realized 4.8/g blended with preseason 7.9/wk (6-game prior)",
-     "w": 24.86171127702895,
-     "w1": 6.030450143158091,
-     "w1_src": "rest-of-season per-week (no week-13 projection on disk \u2014 approximation)"
-    },
-    "drop": {
-     "ros": 5.190749401737284,
-     "ros_src": "W projection (no season number)",
-     "w": 5.190749401737284,
-     "w1": 5.190749401737284
-    }
-   },
-   "when": "before kickoff Sun Nov 29, 1:00 pm ET"
-  }
- ],
+ "moves": [],
  "notes": [],
  "rejected": [
   {
-   "J": 0.307,
+   "J": 0.313,
    "key": "DST:WAS",
    "name": "Washington Commanders",
-   "reason": "J +0.31 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.31 = 1.0x+1.78 (wk W) + 0.8x+0.41 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.31 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.31 = 1.0x+1.79 (wk W) + 0.8x+0.41 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "DEF weekly upgrade: Washington Commanders 26.9 vs starter Texans 25.1",
     "week-13 DEF stream: Washington Commanders 25.6 vs your best 25.2 (W line re-scored on the week-13 opponent implied total 22.5)"
@@ -291,10 +178,10 @@
    ]
   },
   {
-   "J": -1.07,
+   "J": -1.072,
    "key": "baker mayfield",
    "name": "Baker Mayfield",
-   "reason": "J -1.07 < 3.0 at its best spot (Devin Singletary) \u2014 J -1.07 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+6.68 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.07 < 3.0 at its best spot (Devin Singletary) \u2014 J -1.07 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+6.71 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "registry add_yes (priority 2): BSB QB2 (Caleb 10-24: \"given how important QB is, is it not worth keeping a backup?\"). Ins"
    ]
@@ -318,38 +205,37 @@
    ]
   },
   {
-   "J": 0.928,
+   "J": 0.922,
    "key": "cairo santos",
    "name": "Cairo Santos",
-   "reason": "J +0.93 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.93 = 1.0x+0.00 (wk W) + 0.8x+0.43 (W+1) + 0.8x+2.98 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.92 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.92 = 1.0x+0.00 (wk W) + 0.8x+0.43 (W+1) + 0.8x+2.98 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-13 K stream: Cairo Santos 13.3 vs your best 12.9 (W projection x own implied total 25.2/25.0)"
    ]
   },
   {
-   "J": -1.659,
+   "J": -1.664,
    "key": "caleb douglas",
    "name": "Caleb Douglas",
-   "reason": "J -1.66 < 3.0 at its best spot (Devin Singletary) \u2014 J -1.66 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.79 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.66 < 3.0 at its best spot (Devin Singletary) \u2014 J -1.66 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.79 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 75% snaps, 30% targets, 35% air yds; Kalshi receiving yds 49 vs Sleeper 48 (+2%); held (wk10: 84% snaps, 24% targets, 37% air yds)",
-    "depth: Caleb Douglas 10.2/wk rest-of-season vs your weakest bench WR 5.2 (W projection 10.2 (usage says starter; the preseason number is stale))"
+    "breakout tier B: 75% snaps, 30% targets, 35% air yds; Kalshi receiving yds 49 vs Sleeper 48 (+1%); held (wk10: 84% snaps, 24% targets, 37% air yds)"
    ]
   },
   {
-   "J": -1.721,
+   "J": -1.726,
    "key": "chimere dike",
    "name": "Chimere Dike",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 78% snaps, 23% targets, 18% air yds; Kalshi receiving yds 35 vs Sleeper 36 (-3%)"
+    "breakout tier B: 78% snaps, 23% targets, 18% air yds; Kalshi receiving yds 36 vs Sleeper 36 (-0%)"
    ]
   },
   {
    "J": 0.028,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "J +0.03 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.03 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.10 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.84 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.03 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.03 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.10 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.90 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Dalton Schultz 8.4/wk rest-of-season vs your weakest bench player 5.2 (9-game realized 8.3/g blended with preseason 8.6/wk (6-game prior))"
    ]
@@ -364,21 +250,21 @@
    ]
   },
   {
-   "J": -1.698,
+   "J": -1.705,
    "key": "devaughn vele",
    "name": "Devaughn Vele",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 89% snaps, 16% targets, 41% air yds; Kalshi receiving yds 30 vs Sleeper 26 (+14%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 89% snaps, 16% targets, 41% air yds; Kalshi receiving yds 30 vs Sleeper 26 (+15%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
-   "J": -1.709,
+   "J": -1.72,
    "key": "jack bech",
    "name": "Jack Bech",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 79% snaps, 24% targets, 55% air yds; Kalshi receiving yds 28 vs Sleeper 25 (+11%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 79% snaps, 24% targets, 55% air yds; Kalshi receiving yds 28 vs Sleeper 24 (+15%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
@@ -392,32 +278,41 @@
    ]
   },
   {
-   "J": 5.058,
+   "J": 4.124,
    "key": "jakobi meyers",
    "name": "Jakobi Meyers",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 83% snaps, 21% targets, 31% air yds; Kalshi receiving yds 74 vs Sleeper 65 (+13%)",
-    "depth: Jakobi Meyers 16.0/wk rest-of-season vs your weakest bench WR 5.2 (W projection 16.0 (usage says starter; the preseason number is stale))"
+    "breakout tier B: 83% snaps, 21% targets, 31% air yds; Kalshi receiving yds 73 vs Sleeper 65 (+13%)",
+    "depth: Jakobi Meyers 15.8/wk rest-of-season vs your weakest bench WR 5.2 (W projection 15.8 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": -1.659,
+   "J": -1.664,
    "key": "jalen coker",
    "name": "Jalen Coker",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 85% snaps, 23% targets, 21% air yds; Kalshi receiving yds 49 vs Sleeper 52 (-5%)",
+    "breakout tier B: 85% snaps, 23% targets, 21% air yds; Kalshi receiving yds 49 vs Sleeper 52 (-6%)",
     "depth: Jalen Coker 10.2/wk rest-of-season vs your weakest bench WR 5.2 (W projection 10.2 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": -0.579,
+   "J": -0.586,
    "key": "jordan mason",
    "name": "Jordan Mason",
-   "reason": "J -0.58 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.58 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.21 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.59 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.59 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.14 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 42% snaps, 55% of RB touches; Kalshi rushing yds 59 vs Sleeper 62 (-6%); held (wk10: 54% snaps, 57% of RB touches)"
+    "breakout tier B: 42% snaps, 55% of RB touches; Kalshi rushing yds 57 vs Sleeper 62 (-8%); held (wk10: 54% snaps, 57% of RB touches)"
+   ]
+  },
+  {
+   "J": -1.615,
+   "key": "josh cameron",
+   "name": "Josh Cameron",
+   "reason": "J -1.61 < 3.0 at its best spot (Devin Singletary) \u2014 J -1.61 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.28 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "depth: Josh Cameron 10.2/wk rest-of-season vs your weakest bench WR 5.2 (W projection (no season number))"
    ]
   },
   {
@@ -430,7 +325,7 @@
    ]
   },
   {
-   "J": -1.715,
+   "J": -1.72,
    "key": "khalil shakir",
    "name": "Khalil Shakir",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -439,10 +334,10 @@
    ]
   },
   {
-   "J": 0.082,
+   "J": 0.071,
    "key": "kyle pitts",
    "name": "Kyle Pitts Sr.",
-   "reason": "J +0.08 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.08 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.20 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.63 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.07 < 3.0 at its best spot (Devin Singletary) \u2014 J +0.07 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.20 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.58 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Kyle Pitts Sr. 8.8/wk rest-of-season vs your weakest bench player 5.2 (9-game realized 7.8/g blended with preseason 10.2/wk (6-game prior))"
    ]
@@ -453,30 +348,30 @@
    "name": "Omarion Hampton",
    "reason": "J -0.53 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.66 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier A: 55% snaps, 60% of RB touches; Kalshi rushing yds 67 vs Sleeper 54 (+24%); held (wk10: 63% snaps, 75% of RB touches)",
-    "depth: Omarion Hampton 12.3/wk rest-of-season vs your weakest bench RB 5.2 (W projection 12.3 (usage says starter; the preseason number is stale))"
+    "breakout tier A: 55% snaps, 60% of RB touches; Kalshi rushing yds 67 vs Sleeper 54 (+23%); held (wk10: 63% snaps, 75% of RB touches)",
+    "depth: Omarion Hampton 12.2/wk rest-of-season vs your weakest bench RB 5.2 (W projection 12.2 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": -1.718,
+   "J": -1.724,
    "key": "rashod bateman",
    "name": "Rashod Bateman",
-   "reason": "best spot Devin Singletary: Devin Singletary is worth more over replacement at his position (-7.1/wk) than the add at his (-8.7/wk)",
+   "reason": "best spot Devin Singletary: Devin Singletary is worth more over replacement at his position (-7.0/wk) than the add at his (-8.4/wk)",
    "reasons": [
-    "breakout tier A: 91% snaps, 16% targets, 42% air yds; Kalshi receiving yds 38 vs Sleeper 31 (+24%)"
+    "breakout tier A: 91% snaps, 16% targets, 42% air yds; Kalshi receiving yds 39 vs Sleeper 31 (+26%)"
    ]
   },
   {
-   "J": -0.55,
+   "J": -0.565,
    "key": "samaje perine",
    "name": "Samaje Perine",
-   "reason": "J -0.55 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.55 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.50 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.56 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.56 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.35 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 50% snaps, 42% of RB touches; Kalshi rushing yds 33 vs Sleeper 36 (-11%) \u2014 a part-time line, under the 40 starter floor"
+    "breakout tier B: 50% snaps, 42% of RB touches; Kalshi rushing yds 32 vs Sleeper 36 (-11%) \u2014 a part-time line, under the 40 starter floor"
    ]
   },
   {
-   "J": -1.697,
+   "J": -1.702,
    "key": "tai felton",
    "name": "Tai Felton",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -485,19 +380,19 @@
    ]
   },
   {
-   "J": -1.661,
+   "J": -1.668,
    "key": "tre tucker",
    "name": "Tre Tucker",
    "reason": "best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 80% snaps, 27% targets, 17% air yds; Kalshi receiving yds 37 vs Sleeper 39 (-5%)"
+    "breakout tier B: 80% snaps, 27% targets, 17% air yds; Kalshi receiving yds 37 vs Sleeper 38 (-2%)"
    ]
   },
   {
-   "J": 1.762,
+   "J": 1.757,
    "key": "wil lutz",
    "name": "Wil Lutz",
-   "reason": "J +1.76 < 3.0 at its best spot (Devin Singletary) \u2014 J +1.76 = 1.0x+0.00 (wk W) + 0.8x+1.45 (W+1) + 0.8x+3.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +1.76 < 3.0 at its best spot (Devin Singletary) \u2014 J +1.76 = 1.0x+0.00 (wk W) + 0.8x+1.45 (W+1) + 0.8x+3.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.22 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-13 K stream: Wil Lutz 14.4 vs your best 12.9 (W projection x own implied total 26.0/20.5)"
    ]
@@ -512,10 +407,10 @@
    ]
   },
   {
-   "J": -0.624,
+   "J": -0.621,
    "key": "zonovan knight",
    "name": "Zonovan Knight",
-   "reason": "J -0.62 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.62 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.76 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.62 < 3.0 at its best spot (Devin Singletary) \u2014 J -0.62 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.79 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier B: 0% snaps, 53% of RB touches; Kalshi rushing yds 33 vs Sleeper 32 (+4%) \u2014 a part-time line, under the 40 starter floor; held (wk10: 54% snaps, 54% of RB touches)"
    ]
@@ -526,7 +421,7 @@
    "id": "drop:devin singletary",
    "kind": "drop",
    "label": "Devin Singletary",
-   "taken_by": "Jerry Jeudy",
+   "taken_by": null,
    "tier": 3
   },
   {
@@ -581,9 +476,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 298.64196428758186,
+  "mean": 289.48634584464656,
   "note": "sampled on the planner's final lineup",
   "p_med": null,
-  "p_opp": 0.5701666666666667
+  "p_opp": 0.47483333333333333
  }
 }
