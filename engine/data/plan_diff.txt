@@ -1,11 +1,11 @@
-PLAN DIFF — week 12 — Sat Nov 28, 4:54 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
+PLAN DIFF — week 12 — Sat Nov 28, 9:59 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
 objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d_bench_boom - acq ({'HH': 1.0, 'BSB': 0.0}) - 0.1*bid - 0.5*txns; ship at J >= 3.0
 
 == BSB ================================================================================
   card Decide calls vs the plan:
     (the card has no Decide call in this league)
   budgets: {"acq_used": 1, "acq_left": null, "acq_reset": null, "acq_reset_verified": null, "fab_left": 50, "ir_free": 0, "open_spots": 0}
-  final lineup week 12: 123.3 pts (optimal before moves 123.3) · P(beat opp) 73% · P(beat median) 32%
+  final lineup week 12: 123.4 pts (optimal before moves 123.4) · P(beat opp) 73% · P(beat median) 32%
   considered and rejected (15):
     - Wil Lutz: best spot 49ers: 49ers is the spare DEF: a spot for a Tier-A add or a same-family stream only (~1 pt/wk on its own, 09-24)
     - Jason Myers: best spot 49ers: 49ers is the spare DEF: a spot for a Tier-A add or a same-family stream only (~1 pt/wk on its own, 09-24)
@@ -13,11 +13,11 @@ objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d
     - Darius Cooper: best spot 49ers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Tai Felton: best spot 49ers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Michael Pittman Jr.: J -8.24 < 3.0 at its best spot (Isaiah Likely) — J -8.24 = 1.0x+0.00 (wk W) + 0.8x-3.51 (W+1) + 0.8x-3.51 (rest, mean of wks 14-17) + 0.60x-3.51 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
-    - Baker Mayfield: J -8.32 < 3.0 at its best spot (Isaiah Likely) — J -8.32 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+7.50 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
+    - Baker Mayfield: J -8.32 < 3.0 at its best spot (Isaiah Likely) — J -8.32 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+7.51 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
     - Hunter Henry: J -8.55 < 3.0 at its best spot (Isaiah Likely) — J -8.55 = 1.0x+0.00 (wk W) + 0.8x-3.66 (W+1) + 0.8x-3.66 (rest, mean of wks 14-17) + 0.60x-3.66 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
-    - Dalton Schultz: J -8.99 < 3.0 at its best spot (Isaiah Likely) — J -8.99 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.78 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
+    - Dalton Schultz: J -9.00 < 3.0 at its best spot (Isaiah Likely) — J -9.00 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.71 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
+    - Corey Kiner: J -9.03 < 3.0 at its best spot (Isaiah Likely) — J -9.03 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.36 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
     - Kayshon Boutte: J -9.16 < 3.0 at its best spot (Isaiah Likely) — J -9.16 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x-0.94 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
-    - Corey Kiner: J -9.19 < 3.0 at its best spot (Isaiah Likely) — J -9.19 = 1.0x+0.00 (wk W) + 0.8x-3.89 (W+1) + 0.8x-3.89 (rest, mean of wks 14-17) + 0.60x-3.89 (wks 15-17, P(playoffs) 100%) + 0.1x+0.36 (bench boom) + 0.2x+0.00 (depth) - 0.00 acq
     - DK Metcalf: G15: dropped by WINdianapolis on 2026-11-25 — a manager let a 190-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)
     - Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
     - Pat Freiermuth: G15: dropped by WINdianapolis on 2026-11-27 — a manager let a 134-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)
@@ -30,35 +30,39 @@ objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d
     CARD ONLY breakout A: add Jacory Croskey-Merritt drop Kam Curl
               planner: J -0.49 < 3.0 at its best spot (Devin Singletary) — J -0.49 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+2.07 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
     CARD ONLY breakout A: add Omarion Hampton drop Devin Singletary
-              planner: J -0.53 < 3.0 at its best spot (Devin Singletary) — J -0.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.74 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
+              planner: J -0.53 < 3.0 at its best spot (Devin Singletary) — J -0.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.66 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
+    PLAN ONLY [add] add Jerry Jeudy ; drop Devin Singletary ; start Jerry Jeudy at W/R ; bench Drake London  [before kickoff Sun Nov 29, 1:00 pm ET]
+              J +7.69 = 1.0x+9.46 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.36 (bench boom) + 0.2x-5.19 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
+              - WR weekly upgrade: Jerry Jeudy 24.9 vs starter Drake London 15.4
+              - the spot: Devin Singletary — rest-of-season 5.2/wk (W projection (no season number))
   budgets: {"acq_used": 0, "acq_left": 7, "acq_reset": "2026-11-24T07:00-05:00", "acq_reset_verified": false, "fab_left": null, "ir_free": 2, "open_spots": 0}
-  final lineup week 12: 288.6 pts (optimal before moves 288.6) · P(beat opp) 47%
-  considered and rejected (28):
+  final lineup week 12: 298.6 pts (optimal before moves 289.2) · P(beat opp) 57%
+  considered and rejected (27):
     - Jakobi Meyers: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Wil Lutz: J +1.77 < 3.0 at its best spot (Devin Singletary) — J +1.77 = 1.0x+0.00 (wk W) + 0.8x+1.45 (W+1) + 0.8x+3.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Cairo Santos: J +0.93 < 3.0 at its best spot (Devin Singletary) — J +0.93 = 1.0x+0.00 (wk W) + 0.8x+0.43 (W+1) + 0.8x+2.98 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Washington Commanders: J +0.33 < 3.0 at its best spot (Devin Singletary) — J +0.33 = 1.0x+1.80 (wk W) + 0.8x+0.41 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Kyle Pitts Sr.: J +0.09 < 3.0 at its best spot (Devin Singletary) — J +0.09 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.19 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.69 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Dalton Schultz: J +0.04 < 3.0 at its best spot (Devin Singletary) — J +0.04 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.10 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.90 (bench boom) + 0.2x-5.17 (depth) - 0.20 
+    - Wil Lutz: J +1.76 < 3.0 at its best spot (Devin Singletary) — J +1.76 = 1.0x+0.00 (wk W) + 0.8x+1.45 (W+1) + 0.8x+3.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 
+    - Cairo Santos: J +0.93 < 3.0 at its best spot (Devin Singletary) — J +0.93 = 1.0x+0.00 (wk W) + 0.8x+0.43 (W+1) + 0.8x+2.98 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 
+    - Washington Commanders: J +0.31 < 3.0 at its best spot (Devin Singletary) — J +0.31 = 1.0x+1.78 (wk W) + 0.8x+0.41 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.61 (bench boom) + 0.2x-5.19 (depth) - 0.20 
+    - Kyle Pitts Sr.: J +0.08 < 3.0 at its best spot (Devin Singletary) — J +0.08 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.20 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.63 (bench boom) + 0.2x-5.19 (depth) - 0.20 
+    - Dalton Schultz: J +0.03 < 3.0 at its best spot (Devin Singletary) — J +0.03 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+2.10 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.84 (bench boom) + 0.2x-5.19 (depth) - 0.20 
     - Jacory Croskey-Merritt: J -0.49 < 3.0 at its best spot (Devin Singletary) — J -0.49 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+2.07 (bench boom) + 0.2x-0.00 (depth) - 0.20 
-    - Omarion Hampton: J -0.53 < 3.0 at its best spot (Devin Singletary) — J -0.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.74 (bench boom) + 0.2x-0.00 (depth) - 0.20 
+    - Omarion Hampton: J -0.53 < 3.0 at its best spot (Devin Singletary) — J -0.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.66 (bench boom) + 0.2x-0.00 (depth) - 0.20 
     - Samaje Perine: J -0.55 < 3.0 at its best spot (Devin Singletary) — J -0.55 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.50 (bench boom) + 0.2x-0.00 (depth) - 0.20 
     - Jordan Mason: J -0.58 < 3.0 at its best spot (Devin Singletary) — J -0.58 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.21 (bench boom) + 0.2x-0.00 (depth) - 0.20 
-    - Zonovan Knight: J -0.63 < 3.0 at its best spot (Devin Singletary) — J -0.63 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.66 (bench boom) + 0.2x-0.00 (depth) - 0.20 
+    - Zonovan Knight: J -0.62 < 3.0 at its best spot (Devin Singletary) — J -0.62 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.76 (bench boom) + 0.2x-0.00 (depth) - 0.20 
     - Kaleb Johnson: J -0.67 < 3.0 at its best spot (Devin Singletary) — J -0.67 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.29 (bench boom) + 0.2x-0.00 (depth) - 0.20 
-    - Baker Mayfield: J -1.06 < 3.0 at its best spot (Devin Singletary) — J -1.06 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+6.68 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Josh Cameron: J -1.61 < 3.0 at its best spot (Devin Singletary) — J -1.61 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.24 (bench boom) + 0.2x-5.17 (depth) - 0.20 
-    - Caleb Douglas: J -1.65 < 3.0 at its best spot (Devin Singletary) — J -1.65 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.79 (bench boom) + 0.2x-5.17 (depth) - 0.20 
+    - Baker Mayfield: J -1.07 < 3.0 at its best spot (Devin Singletary) — J -1.07 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+6.68 (bench boom) + 0.2x-5.19 (depth) - 0.20 
+    - Caleb Douglas: J -1.66 < 3.0 at its best spot (Devin Singletary) — J -1.66 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 14-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.79 (bench boom) + 0.2x-5.19 (depth) - 0.20 
     - Jalen Coker: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Tre Tucker: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Tai Felton: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Devaughn Vele: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Jack Bech: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Chimere Dike: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Khalil Shakir: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Rashod Bateman: best spot Devin Singletary: Devin Singletary is worth more over replacement at his position (-7.1/wk) than the add at his (-8.7/wk)
+    - Chimere Dike: best spot Devin Singletary: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Antonio Johnson: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
     - Blake Corum: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
+    - Bryan Cook: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
   not a clean drop: Dak Prescott (his game is final / live — finished and live players never move); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (starter-level usage in his own right (97% snaps, 22% targets, 7% air y); Trey McBride (starter-level usage in his own right (83% snaps, 45% targets, 35% air ); Drake London (gate: G3-role NFL depth-chart role not checked); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Brandon Aubrey (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
   UNVERIFIED mechanics: 7 acquisitions per week, counted from the most recent Tuesday 07:00 ET | A player dropped To Waivers sits on waivers 1 day | An O tag is IR-eligible | A benched player whose game is over cannot be dropped before the week rolls
 
