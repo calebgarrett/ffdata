@@ -1,6 +1,6 @@
 # Lineup Card — week 12
 
-_Sun Nov 29, 9:10 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Mon Nov 30, 7:12 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
@@ -28,7 +28,7 @@ _Sun Nov 29, 9:10 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 ## HH — Tecmo Bowlers
 
-9-2-0, 1st, PF — · projected 286 · 100% to beat Grey Poop On Bijan Mustard
+9-2-0, 1st, PF — · projected 307 · 100% to beat Grey Poop On Bijan Mustard
 - Q/D: Cooper DeJean
 
 <details><summary>Lineup after the moves</summary>
@@ -93,4 +93,4 @@ _Sun Nov 29, 9:10 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 </details>
 
-_Engine stamp Sun Nov 29, 9:10 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Mon Nov 30, 7:12 am ET. The HTML card is the full record; this page is the private, phone-readable twin._
