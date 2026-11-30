@@ -1,32 +1,33 @@
   INPUT CONTRACT: ok — C9 DEGRADE · C10 REFUSE (input dropped: espn_props.csv) · C16 WARN
+    C9 DEGRADE: CLE: schedule kickoff 2026-11-29T13:00-05:00 vs Yahoo 'Sun 8:20 pm vs LV' = 2026-11-29T20:20-05:00 — using Yahoo's time
     C9 DEGRADE: JAX: schedule kickoff 2026-11-29T16:05-05:00 vs Yahoo 'Sun 1:00 pm vs Ten' = 2026-11-29T13:00-05:00 — using Yahoo's time
     C9 DEGRADE: NE: schedule kickoff 2026-11-29T20:20-05:00 vs Yahoo 'Sun 4:05 pm @ LAC' = 2026-11-29T16:05-05:00 — using Yahoo's time
     C10 REFUSE (input espn_props.csv dropped): espn_props.csv carries 14 event id(s) that are not week-12 games (e.g. 401872932, 401872933, 401872934) — props from another week are never applied
 
 ================================================================================================
-BSB · OVERKILL · WEEK 12 LINEUP   current 114.54 → optimal 114.54
+BSB · OVERKILL · WEEK 12 LINEUP   current 120.80 → optimal 120.80
 ================================================================================================
-  state 2026-11-29T22:32 (0h)   0 real change(s), 0 permutation(s) ignored
+  state 2026-11-30T02:09 (0h)   0 real change(s), 0 permutation(s) ignored
 
   LINEUP IS OPTIMAL — nobody on the bench outscores a starter.
 
 ================================================================================================
-HH · Tecmo Bowlers · WEEK 12 LINEUP   current 264.76 → optimal 264.76
+HH · Tecmo Bowlers · WEEK 12 LINEUP   current 285.81 → optimal 285.81
 ================================================================================================
-  state 2026-11-29T22:32 (0h)   0 real change(s), 0 permutation(s) ignored
+  state 2026-11-30T02:09 (0h)   0 real change(s), 0 permutation(s) ignored
 
   LINEUP IS OPTIMAL — nobody on the bench outscores a starter.
 
 ================================================================================================
 BSB · WIRE   pool 7317 · phantoms removed 2 · near-misses kept 282
 ================================================================================================
-  PHANTOM removed: brandon allen == braelon allen ("brandon"/"braelon" share 3 leading chars, ratio 0.71)
   PHANTOM removed: devin smith == devonta smith ("devin"/"devonta" share 3 leading chars, ratio 0.67)
+  PHANTOM removed: brandon allen == braelon allen ("brandon"/"braelon" share 3 leading chars, ratio 0.71)
   ** 2 DEFs rostered (Vikings, 49ers) for one DEF slot — the spare is 49ers (7.4/g over 9 games); the other is a registry hold
   ** Josh Jacobs [O] holds a roster spot — HOLD: HOLD, and START when active: a top-10 RB in the #9 December environment for the 
 
   best available (✓ = week-1 usage verified; sorted usage-first):
-    QB  Baker Mayfield TB 20.2/350 ✓ | Jalen Hurts PHI 0.0/387 | Justin Herbert LAC 0.0/378
+    QB  Baker Mayfield TB 20.3/350 ✓ | Jalen Hurts PHI 0.0/387 | Justin Herbert LAC 0.0/378
     RB  De'Von Achane MIA 0.0/264 | Jonathon Brooks CAR 3.1/153 | Rachaad White WAS 5.0/150
     WR  Puka Nacua LAR 0.0/321 | Terry McLaurin WAS 0.0/204 | Jayden Reed GB 0.0/191
     TE  Jake Ferguson DAL 0.0/160 | Hunter Henry NE 10.2/150 | Dalton Schultz HOU 8.7/150
@@ -42,7 +43,7 @@ BSB · WIRE   pool 7317 · phantoms removed 2 · near-misses kept 282
          ok G4-horizon   horizon=season, correct for a add at QB
          ok G5-sources   4 independent families: ['fftoday', 'market', 'rotowire', 'usage']  (['fftoday', 'kalshi', 'sleeper', 'usage'])
          ok G6-magnitude 350.40000000000003 within QB season bounds
-         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 0h · BSB log 0h
+         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 4h · BSB log 0h
          ok G9-reversal  no conflicting prior call on record
          ok G12-state    checked against live state: state 0h old, within the 30h limit for add_drop
          ok G10-mech     legal under BSB rules
@@ -52,7 +53,7 @@ BSB · WIRE   pool 7317 · phantoms removed 2 · near-misses kept 282
          ok G4-horizon   horizon=season, correct for a drop at QB
          XX G5-sources   SINGLE SOURCE: ['rotowire'] (['sleeper'])
          ok G6-magnitude 347.25 within QB season bounds
-         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 0h · BSB log 0h
+         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 4h · BSB log 0h
          ok G9-reversal  no conflicting prior call on record
          ok G12-state    checked against live state: state 0h old, within the 30h limit for add_drop
          ok G10-mech     legal under BSB rules
@@ -67,32 +68,32 @@ BSB · WIRE   pool 7317 · phantoms removed 2 · near-misses kept 282
 ================================================================================================
 HH · WIRE   pool 7291 · phantoms removed 4 · near-misses kept 311
 ================================================================================================
-  PHANTOM removed: danthony jones == dan jones ("danthony"/"dan" share 3 leading chars, ratio 0.55)
-  PHANTOM removed: brandon allen == braelon allen ("brandon"/"braelon" share 3 leading chars, ratio 0.71)
-  PHANTOM removed: markus jones == marcus jones ("markus"/"marcus" share 3 leading chars, ratio 0.83)
   PHANTOM removed: devin smith == devonta smith ("devin"/"devonta" share 3 leading chars, ratio 0.67)
+  PHANTOM removed: markus jones == marcus jones ("markus"/"marcus" share 3 leading chars, ratio 0.83)
+  PHANTOM removed: brandon allen == braelon allen ("brandon"/"braelon" share 3 leading chars, ratio 0.71)
+  PHANTOM removed: danthony jones == dan jones ("danthony"/"dan" share 3 leading chars, ratio 0.55)
   ** 2 DEFs rostered — second one is a HOLD in a capped league: Texans (registry hold)
 
   best available (✓ = week-1 usage verified; sorted usage-first):
-    QB  Baker Mayfield TB 31.3 ✓ | Tommy DeVito NE 31.0 | Josh Johnson ARI 31.0
+    QB  Baker Mayfield TB 31.4 ✓ | Tommy DeVito NE 31.0 | Josh Johnson ARI 31.0
     RB  Kaleb Johnson GB 6.6 ✓ | Omarion Hampton LAC 12.1 | Aaron Jones Sr. MIN 10.6
-    WR  Jakobi Meyers JAX 12.5 | Jalen Coker CAR 10.2 | Malik Washington MIA 9.6
+    WR  Jakobi Meyers JAX 12.5 | Jalen Coker CAR 10.0 | Malik Washington MIA 9.6
     TE  Mike Gesicki CIN 8.6 | Dalton Schultz HOU 8.5 | Kyle Pitts Sr. ATL 7.7
     DL  Boye Mafe CIN 13.3 | Dexter Lawrence II CIN 13.0 | Carl Granderson NO 12.5
     LB  Barrett Carter CIN 21.2 | Demario Davis NYJ 20.2 | Nate Landman LAR 20.1
     DB  Antonio Johnson JAX 16.4 | Xavier McKinney GB 16.2 | Bryan Cook CIN 16.1
     K   Cairo Santos CHI 13.2 | Drew Stevens WAS 12.5 | Dominic Zvada NYG 12.4
-    DEF Cleveland Browns CLE 26.6 | Washington Command WAS 26.3 | Tampa Bay Buccanee TB 25.3
+    DEF Washington Command WAS 26.3 | Cleveland Browns CLE 26.2 | Tampa Bay Buccanee TB 25.3
 
   ROSTER CONSTRUCTION (bench spots vs the wire, usage-gated):
 
-    DROP Matthew Stafford → ADD Baker Mayfield   +16.1 (week)   ledger blocked
+    DROP Matthew Stafford → ADD Baker Mayfield   +16.2 (week)   ledger blocked
        PASS  ADD: add Baker Mayfield
          ok G1-owner     unrostered, checked against every roster in the league
          ok G2-desig     designation read, clear
          ok G4-horizon   horizon=season, correct for a add at QB
          ok G5-sources   3 independent families: ['market', 'rotowire', 'usage']  (['kalshi', 'sleeper', 'usage'])
-         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 0h · BSB log 0h
+         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 4h · BSB log 0h
          ok G9-reversal  no conflicting prior call on record
          ok G12-state    checked against live state: state 0h old, within the 30h limit for add_drop
          ok G10-mech     legal under HH rules
@@ -102,7 +103,7 @@ HH · WIRE   pool 7291 · phantoms removed 4 · near-misses kept 311
          ok G4-horizon   horizon=season, correct for a drop at QB
          XX G5-sources   SINGLE SOURCE: ['rotowire'] (['sleeper'])
          XX G6-magnitude 15.15 below QB season bounds [60,600] — bad read, not a bold number
-         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 0h · BSB log 0h
+         ok G8-fresh     inputs per the manifest: rosters BSB 0h/HH 0h · Kalshi 0h · Sleeper 4h · BSB log 0h
          ok G9-reversal  no conflicting prior call on record
          ok G12-state    checked against live state: state 0h old, within the 30h limit for add_drop
          ok G10-mech     legal under HH rules
@@ -180,17 +181,17 @@ HH · SEASON   December environment (wk 15-17), IDP judged on OPPONENT
 ========================================================================================
 BREAKOUTS — role before price
 ========================================================================================
-BREAKOUT SCAN — BSB — week 11 usage pulled Sun 11-29 17:30 ET
+BREAKOUT SCAN — BSB — week 11 usage pulled Sun 11-29 17:34 ET
   T player                pos tm    snap   tgt   air   tch   wk1   pre  crowd    nxt boom  market
   B Darius Cooper         WR  PHI    92%   24%   46%    0%   9.9   und      0    2.9  29%  no market line yet (Sleeper receiving yds 13)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Jack Bech             WR  LV     79%   24%   55%    0%  22.8    92      0    7.5  13%  Kalshi receiving yds 33 vs Sleeper 29 (+15%) — a part-time line, under the 35 starter floor
+  B Jack Bech             WR  LV     79%   24%   55%    0%  22.8    92      0    6.8  21%  no market line yet (Sleeper receiving yds 29)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
   B Mason Taylor          TE  NYJ    83%   10%   23%    0%   4.5    33      0    7.2  23%  no market line yet (Sleeper receiving yds 26)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Tai Felton            WR  MIN    72%   28%   10%    0%  10.2   124 105504    7.3  18%  no market line yet (Sleeper receiving yds 32)
+  B Tai Felton            WR  MIN    72%   28%   10%    0%  10.2   124  97752    7.3  18%  no market line yet (Sleeper receiving yds 32)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  W Ted Hurst III         WR  TB     64%   21%   43%    0%  22.6   120      0    6.5  20%  Kalshi receiving yds 30 vs Sleeper 10 (+191%) — a part-time line, under the 35 starter floor
+  W Ted Hurst III         WR  TB     64%   21%   43%    0%  22.6   120      0    6.6  20%  Kalshi receiving yds 30 vs Sleeper 10 (+198%) — a part-time line, under the 35 starter floor
       -> NONE: watch next pull  [64% snaps, 21% targets, 43% air yds]
   W Harrison Wallace III  WR  ARI    67%   23%   35%    0%   9.7   und      0    2.0  18%  no market line yet (Sleeper receiving yds 9)
       -> NONE: watch next pull  [67% snaps, 23% targets, 35% air yds]
@@ -200,7 +201,7 @@ BREAKOUT SCAN — BSB — week 11 usage pulled Sun 11-29 17:30 ET
       -> NONE: watch next pull  [69% snaps, 14% targets, 29% air yds]
   W Tre' Harris           WR  LAC    68%   10%   32%    0%   4.8    80      0    6.9   5%  no market line yet (Sleeper receiving yds 37)
       -> NONE: watch next pull  [68% snaps, 10% targets, 32% air yds]
-  W Jalen Nailor          WR  LV     83%   14%    9%    0%   2.6    63      0    4.4  15%  Kalshi receiving yds 21 vs Sleeper 20 (+5%) — a part-time line, under the 35 starter floor
+  W Jalen Nailor          WR  LV     83%   14%    9%    0%   2.6    63      0    4.4  19%  no market line yet (Sleeper receiving yds 20)
       -> NONE: watch next pull  [83% snaps, 14% targets, 9% air yds]
   W Jauan Jennings        WR  MIN    78%   14%   11%    0%   5.0    73      0    4.6  21%  no market line yet (Sleeper receiving yds 19)
       -> NONE: watch next pull  [78% snaps, 14% targets, 11% air yds]
@@ -210,11 +211,11 @@ BREAKOUT SCAN — BSB — week 11 usage pulled Sun 11-29 17:30 ET
   tiers: A=0 B=4 C=0 W=17   pre=preseason rank at position ('und' = not in the season blend)
   note: 'starter ahead is out' is not a feed yet: verified injuries live in roles.json add_yes/why
 
-BREAKOUT SCAN — HH — week 11 usage pulled Sun 11-29 17:30 ET
+BREAKOUT SCAN — HH — week 11 usage pulled Sun 11-29 17:34 ET
   T player                pos tm    snap   tgt   air   tch   wk1   pre  crowd    nxt boom  market
   B Darius Cooper         WR  PHI    92%   24%   46%    0%   9.9   und      0    2.6  27%  no market line yet (Sleeper receiving yds 13)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Jack Bech             WR  LV     79%   24%   55%    0%  22.8    92      0    7.1  12%  Kalshi receiving yds 33 vs Sleeper 29 (+15%) — a part-time line, under the 35 starter floor
+  B Jack Bech             WR  LV     79%   24%   55%    0%  22.8    92      0    6.3  19%  no market line yet (Sleeper receiving yds 29)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
   B Rashod Bateman        WR  BAL    91%   16%   42%    0%  14.7    60      0    5.5  11%  no market line yet (Sleeper receiving yds 31)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
@@ -222,52 +223,52 @@ BREAKOUT SCAN — HH — week 11 usage pulled Sun 11-29 17:30 ET
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
   B Caleb Douglas         WR  MIA    75%   30%   35%    0%   5.0    70      0    9.4  14%  no market line yet (Sleeper receiving yds 48)
       -> WAIT: no drop worth less than him  [two straight weeks of starter usage (wk10: 84% snaps, 24% targets, 37% air yds), but the cheapest clean drop (]
-  B Malik Washington      WR  MIA    88%   18%   34%    0%   7.1    64  44664    9.6  11%  no market line yet (Sleeper receiving yds 42)
+  B Malik Washington      WR  MIA    88%   18%   34%    0%   7.1    64      0    9.6  11%  no market line yet (Sleeper receiving yds 42)
       -> WAIT: no drop worth less than him  [two straight weeks of starter usage (wk10: 86% snaps, 9% targets, 27% air yds), but the cheapest clean drop (J]
-  B Jalen Coker           WR  CAR    85%   23%   21%    0%   8.7    53      0   10.2  14%  Kalshi receiving yds 49 vs Sleeper 52 (-6%)
+  B Jalen Coker           WR  CAR    85%   23%   21%    0%   8.7    53      0   10.0  14%  Kalshi receiving yds 48 vs Sleeper 52 (-7%)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Chimere Dike          WR  TEN    78%   23%   18%    0%  13.3   121  85626    8.0  14%  no market line yet (Sleeper receiving yds 36)
+  B Tre Tucker            WR  LV     80%   27%   17%    0%   7.0    58      0    8.2  15%  no market line yet (Sleeper receiving yds 43)
+      -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
+  B Chimere Dike          WR  TEN    78%   23%   18%    0%  13.3   121  80901    8.0  14%  no market line yet (Sleeper receiving yds 36)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
   B Mason Taylor          TE  NYJ    83%   10%   23%    0%   4.5    33      0    6.7  21%  no market line yet (Sleeper receiving yds 26)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Samaje Perine         RB  CIN    50%   10%   11%   42%  13.7    57  78732    8.9  28%  no market line yet (Sleeper rushing yds 36)
+  B Samaje Perine         RB  CIN    50%   10%   11%   42%  13.7    57  74684    8.9  28%  no market line yet (Sleeper rushing yds 36)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Jacory Croskey-MerrittRB  WAS    41%    9%    0%   62%  15.7    40  77049    9.0  19%  no market line yet (Sleeper rushing yds 48)
-      -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
-  B Tai Felton            WR  MIN    72%   28%   10%    0%  10.2   124 105504    6.9  16%  no market line yet (Sleeper receiving yds 32)
+  B Jacory Croskey-MerrittRB  WAS    41%    9%    0%   62%  15.7    40  85815    9.0  19%  no market line yet (Sleeper rushing yds 48)
       -> WAIT: next usage pull (Tuesday) — add then if the snaps hold or the market moves toward him  [one game of starter usage; no market confirmation yet and the spot would cost a real player]
   SUMMARY: 1 to act on: Omarion Hampton over Kam Curl. free agent — immediate, counts 1 of 7 weekly acquisitions.
-  tiers: A=0 B=19 C=4 W=28   pre=preseason rank at position ('und' = not in the season blend)
+  tiers: A=0 B=20 C=4 W=27   pre=preseason rank at position ('und' = not in the season blend)
   note: 'starter ahead is out' is not a feed yet: verified injuries live in roles.json add_yes/why
 
 
 ========================================================================================
 WIN PROBABILITY and FAB
 ========================================================================================
-WIN PROBABILITY — BSB — vs Regulators and vs the league median  (6000 samples; 39 players sampled from Kalshi ladders, 168 from assumed spreads)
-  current lineup: 114.5 ± 7.0   P(beat opp) 96%   P(beat median) 16%
-  mean-optimal                                  114.5  opp 96%  med 16%  Δ +0.000
+WIN PROBABILITY — BSB — vs Regulators and vs the league median  (6000 samples; 36 players sampled from Kalshi ladders, 172 from assumed spreads)
+  current lineup: 120.8 ± 0.0   P(beat opp) 99%   P(beat median) 30%
+  mean-optimal                                  120.8  opp 99%  med 30%  Δ +0.000
   -> current lineup is within noise of the best: no change
   note: same-game correlation modelled for QB/RB/WR/TE (game sd 0.15, team sd 0.25); DEF, K and IDP independent; treat a 2-3 point probability edge as noise
   note: 35 finished players carry their actual score; other teams' finished players still use projections in the median
 
-WIN PROBABILITY — HH — vs Grey Poop On Bijan Mustard  (6000 samples; 37 players sampled from Kalshi ladders, 180 from assumed spreads)
-  current lineup: 264.6 ± 12.8   P(beat opp) 67%   P(beat median) n/a
-  mean-optimal                                  264.6  opp 67%  med n/a  Δ +0.000
+WIN PROBABILITY — HH — vs Grey Poop On Bijan Mustard  (6000 samples; 40 players sampled from Kalshi ladders, 178 from assumed spreads)
+  current lineup: 285.7 ± 7.7   P(beat opp) 100%   P(beat median) n/a
+  mean-optimal                                  285.7  opp 100%  med n/a  Δ +0.000
   -> current lineup is within noise of the best: no change
   note: same-game correlation modelled for QB/RB/WR/TE (game sd 0.15, team sd 0.25); DEF, K and IDP independent; treat a 2-3 point probability edge as noise
-  note: 43 finished players carry their actual score; other teams' finished players still use projections in the median
+  note: 44 finished players carry their actual score; other teams' finished players still use projections in the median
 
 FAB LADDER — 102 winning bids across 19 run(s): $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $0, $1, $1, $1, $1, $1, $1, $1, $1, $2, $2, $2, $2, $2, $2, $2, $2, $2, $2, $2, $3, $3, $3, $3, $3, $3, $3, $3, $3, $4, $4, $5, $5, $5, $5, $5, $5, $5, $5, $5, $6, $6, $6, $6, $7, $7, $7, $7, $7, $8, $10, $10, $11, $11, $12, $13, $15, $15, $15, $16, $17, $24, $25, $26, $26, $27, $28, $31, $33, $55, $66
   bands: Tier B $1 · Tier A $56 · contested $67   (median winning bid $2; whale Rayland $66)
   spent / remaining: Regulators $100/0, Rayland $100/0, FWU $94/6, Phish Phanatics $78/22, Ain’t No Waller-Back Girl $55/45, OVERKILL $50/50, Ex-Presidents $45/55, Short Bus $37/63, WINdianapolis $30/70, Sycawhores $25/75, Bad News Bears $25/75, Deadites $20/80, 65 SOUTH $4/96
 
 STEAM — what the market learned between pulls
-  baseline Tue 9:26 AM ET · previous pull Sun 3:23 PM ET · threshold 15%
+  baseline Tue 9:26 AM ET · previous pull Sun 5:32 PM ET · threshold 15%
   no rostered player's ladder moved more than the threshold
 
 NEXT MAN UP — BSB (depth charts from week-11 usage, two pulls blended)
-  opponent WR2     Chris Godwin Jr.         active       -> Emeka Egbuka 47% (owned by Ain’t No Waller-Back Girl, 10.3) · Ted Hurst III 43% (on waivers (dropped Fri 3:18 PM), 6.5)
+  opponent WR2     Chris Godwin Jr.         active       -> Emeka Egbuka 47% (owned by Ain’t No Waller-Back Girl, 10.5) · Ted Hurst III 43% (on waivers (dropped Fri 3:18 PM), 6.6)
 
 STASH WATCH — BSB: free agents with a real season number and NO projection in the last two weeks (hurt or suspended; verify before adding)
   Jalen Hurts              QB  PHI  season  386.6 (22.7/wk)  last projected wk -  zero for 4 wk(s)
@@ -280,7 +281,7 @@ STASH WATCH — BSB: free agents with a real season number and NO projection in 
   -> the engine cannot see WHY. Verify the injury/suspension and the return date; a verified role is a registry add_yes and the planner prices him.
 
 NEXT MAN UP — HH (depth charts from week-11 usage, two pulls blended)
-  opponent W/R     Tetairoa McMillan        active       -> John Metchie III 31% (free agent, 2.9) · Brycen Tremayne 22% (free agent, 0.5)
+  opponent W/R     Tetairoa McMillan        active       -> John Metchie III 31% (free agent, 3.1) · Brycen Tremayne 22% (free agent, 0.5)
 
 STASH WATCH — HH: free agents with a real season number and NO projection in the last two weeks (hurt or suspended; verify before adding)
   Jalen Hurts              QB  PHI  season  386.6 (22.7/wk)  last projected wk -  zero for 4 wk(s)
@@ -292,64 +293,64 @@ STASH WATCH — HH: free agents with a real season number and NO projection in t
   Wan'Dale Robinson        WR  TEN  season  172.6 (10.2/wk)  last projected wk 10  zero for 3 wk(s)
   -> the engine cannot see WHY. Verify the injury/suspension and the return date; a verified role is a registry add_yes and the planner prices him.
 
-PLAYOFF LEVERAGE — BSB: P(playoffs) 100% · win 100% / lose 100% → this game is worth +0% · +5 pts/week of roster strength → 100%
-  top-3 seed: 98% · win 99% / lose 92% → +7% · +5/wk → 99%
-  4000 seasons from week 12 through 14; 6 of 12 qualify. Opponents after this week are drawn at random (the league schedule is not on file); BSB divisions are not modelled; the vs-median result is. Strength = each roster's optimal lineup on individual per-week values, byes zeroed by week.
+PLAYOFF LEVERAGE — BSB: P(playoffs) 100% · win 100% / lose 100% → next week's game (opponent not on file) is worth +0% · +5 pts/week of roster strength → 100%
+  top-3 seed: 99% · win 100% / lose 96% → +4% · +5/wk → 99%
+  4000 seasons from week 13 through 14; 6 of 12 qualify. Opponents after this week are drawn at random (the league schedule is not on file); BSB divisions are not modelled; the vs-median result is. Strength = each roster's optimal lineup on individual per-week values, byes zeroed by week.
   playoffs  top-3  team                        wins    PF     strength
-      100%    96%  Ain’t No Waller-Back Girl  17.0      0.0   127.8/wk
-      100%    98%  OVERKILL                   17.0      0.0   125.5/wk
-      100%    76%  Deadites                   16.0      0.0   119.7/wk
-       89%     9%  Phish Phanatics            14.0      0.0   117.9/wk
-       88%    13%  FWU                        13.0      0.0   127.2/wk
-       84%     8%  Short Bus                  12.0      0.0   128.3/wk
-       39%     0%  65 SOUTH                   10.0      0.0   125.6/wk
-        1%     0%  Ex-Presidents               7.0      0.0   126.5/wk
-        0%     0%  Sycawhores                  7.0      0.0   117.5/wk
+      100%    99%  Ain’t No Waller-Back Girl  17.0      0.0   127.8/wk
+      100%    88%  Deadites                   16.0      0.0   119.7/wk
+      100%    99%  OVERKILL                   17.0      0.0   125.5/wk
+       95%     6%  Phish Phanatics            14.0      0.0    91.4/wk
+       90%     7%  FWU                        13.0      0.0   118.6/wk
+       80%     2%  Short Bus                  12.0      0.0   112.8/wk
+       35%     0%  65 SOUTH                   10.0      0.0   118.5/wk
+        0%     0%  Ex-Presidents               7.0      0.0   126.5/wk
         0%     0%  Rayland                     6.0      0.0   122.0/wk
-        0%     0%  Regulators                  8.0      0.0    94.4/wk
-        0%     0%  WINdianapolis               5.0      0.0   100.2/wk
+        0%     0%  Regulators                  8.0      0.0    74.1/wk
+        0%     0%  Sycawhores                  7.0      0.0   107.7/wk
+        0%     0%  WINdianapolis               5.0      0.0    92.0/wk
 
 PLAYOFF LEVERAGE — HH: P(playoffs) 100% · win 100% / lose 100% → this game is worth +0% · +5 pts/week of roster strength → 100%
   top-4 seed: 98% · win 100% / lose 96% → +4% · +5/wk → 99%
   4000 seasons from week 12 through 14; 8 of 10 qualify. Opponents after this week are drawn at random (the league schedule is not on file). Strength = each roster's optimal lineup on individual per-week values, byes zeroed by week.
   playoffs  top-4  team                        wins    PF     strength
-      100%    73%  Grey Poop On Bijan Mustard  7.0      0.0   309.8/wk
+      100%    73%  Grey Poop On Bijan Mustard  7.0      0.0   309.7/wk
       100%    33%  Maker's Mark                6.0      0.0   319.1/wk
-      100%    96%  My Team is on IR            9.0      0.0   288.1/wk
-      100%    98%  Tecmo Bowlers               9.0      0.0   311.0/wk
+      100%    96%  My Team is on IR            9.0      0.0   287.6/wk
+      100%    98%  Tecmo Bowlers               9.0      0.0   310.9/wk
       100%    98%  The STRIB Club              9.0      0.0   307.8/wk
       100%     2%  T-rex                       5.0      0.0   295.2/wk
       100%     0%  JETS                        5.0      0.0   269.0/wk
-       96%     0%  Eatin Pigskins              3.0      0.0   274.2/wk
+       96%     0%  Eatin Pigskins              3.0      0.0   273.6/wk
         4%     0%  Pound the Rock              2.0      0.0   249.2/wk
         0%     0%  Fumbling Idiot              0.0      0.0   234.0/wk
 
 RIVALS — BSB: 449 logged transactions (Sep 2 → Nov 28)
-  Regulators               adds 24 (claims 15, FA 9, last 7d 2)  FAB $100/0 left, max $26, median $2           streams DEF: yes  thin at: RB (weakest starter 8.6 vs league median 11.7), TE (weakest starter 7.5 vs league median 9.7)
+  Regulators               adds 24 (claims 15, FA 9, last 7d 2)  FAB $100/0 left, max $26, median $2           streams DEF: yes  thin at: RB (weakest starter 8.6 vs league median 11.8), TE (weakest starter 7.5 vs league median 9.7)
   Rayland                  adds  9 (claims 4, FA 5, last 7d 1)  FAB $100/0 left, max $66, median $17          streams DEF: no  thin at: DEF (weakest starter 6.0 vs league median 7.7)
   FWU                      adds 49 (claims 24, FA 25, last 7d 3)  FAB $94/6 left, max $31, median $0            streams DEF: yes  thin at: none
   Phish Phanatics          adds 44 (claims 18, FA 26, last 7d 11)  FAB $78/22 left, max $27, median $2           streams DEF: yes  thin at: TE (weakest starter 0.0 vs league median 9.7)
   Ain’t No Waller-Back Gir adds  8 (claims 1, FA 7, last 7d 0)  FAB $55/45 left, max $55, median $55          streams DEF: no  thin at: none
-  OVERKILL                 adds 18 (claims 7, FA 11, last 7d 1)  FAB $50/50 left, max $26, median $3           streams DEF: yes  thin at: RB (weakest starter 6.7 vs league median 11.7), QB (weakest starter 18.3 vs league median 23.5)
-  Ex-Presidents            adds 14 (claims 5, FA 9, last 7d 1)  FAB $45/55 left, max $28, median $7           streams DEF: no  thin at: WR (weakest starter 5.0 vs league median 7.8), QB (weakest starter 17.6 vs league median 23.5)
-  Short Bus                adds 13 (claims 4, FA 9, last 7d 2)  FAB $37/63 left, max $25, median $6           streams DEF: yes  thin at: DEF (weakest starter 2.5 vs league median 7.7), RB (weakest starter 8.6 vs league median 11.7), TE (weakest starter 7.3 vs league median 9.7)
-  WINdianapolis            adds 12 (claims 8, FA 4, last 7d 2)  FAB $30/70 left, max $15, median $2           streams DEF: yes  thin at: TE (weakest starter 7.1 vs league median 9.7)
+  OVERKILL                 adds 18 (claims 7, FA 11, last 7d 1)  FAB $50/50 left, max $26, median $3           streams DEF: yes  thin at: QB (weakest starter 18.3 vs league median 23.5), RB (weakest starter 6.7 vs league median 11.8)
+  Ex-Presidents            adds 14 (claims 5, FA 9, last 7d 1)  FAB $45/55 left, max $28, median $7           streams DEF: no  thin at: QB (weakest starter 17.6 vs league median 23.5), WR (weakest starter 5.0 vs league median 7.8)
+  Short Bus                adds 13 (claims 4, FA 9, last 7d 2)  FAB $37/63 left, max $25, median $6           streams DEF: yes  thin at: RB (weakest starter 8.7 vs league median 11.8), DEF (weakest starter 2.5 vs league median 7.7), TE (weakest starter 7.3 vs league median 9.7)
+  WINdianapolis            adds 12 (claims 8, FA 4, last 7d 2)  FAB $30/70 left, max $15, median $2           streams DEF: yes  thin at: TE (weakest starter 7.2 vs league median 9.7)
   Sycawhores               adds 15 (claims 7, FA 8, last 7d 0)  FAB $25/75 left, max $8, median $4            streams DEF: yes  thin at: none
   Bad News Bears           adds  6 (claims 4, FA 2, last 7d 0)  FAB $25/75 left, max $15, median $5           streams DEF: yes  thin at: none
   Deadites                 adds 12 (claims 3, FA 9, last 7d 1)  FAB $20/80 left, max $13, median $7           streams DEF: no  thin at: WR (a starter is out)
   65 SOUTH                 adds 11 (claims 2, FA 9, last 7d 1)  FAB $4/96 left, max $2, median $2             streams DEF: yes  thin at: none
 
 RIVALS — HH: 399 logged transactions (Sep 17 → Nov 29)
-  The STRIB Club           adds 53 (claims 2, FA 51, last 7d 4)                                                streams DEF: yes  thin at: none
+  The STRIB Club           adds 53 (claims 2, FA 51, last 7d 4)                                                streams DEF: yes  thin at: TE (weakest starter 9.3 vs league median 11.8)
   T-rex                    adds 33 (claims 1, FA 32, last 7d 2)                                                streams DEF: no  thin at: WR (weakest starter 5.1 vs league median 12.9)
-  JETS                     adds 30 (claims 0, FA 30, last 7d 0)                                                streams DEF: yes  thin at: WR (weakest starter 10.0 vs league median 12.9), TE (weakest starter 0.0 vs league median 10.9)
+  JETS                     adds 30 (claims 0, FA 30, last 7d 0)                                                streams DEF: yes  thin at: WR (weakest starter 10.0 vs league median 12.9), TE (weakest starter 0.0 vs league median 11.8)
   My Team is on IR         adds 19 (claims 1, FA 18, last 7d 2)                                                streams DEF: yes  thin at: none
   Pound the Rock           adds 18 (claims 0, FA 18, last 7d 3)                                                streams DEF: yes  thin at: none
   Tecmo Bowlers            adds 17 (claims 1, FA 16, last 7d 1)                                                streams DEF: yes  thin at: LB (weakest starter 11.2 vs league median 16.0)
   Grey Poop On Bijan Musta adds 13 (claims 0, FA 13, last 7d 0)                                                streams DEF: no  thin at: WR (weakest starter 7.6 vs league median 12.9), LB (a starter is out)
   Maker's Mark             adds 12 (claims 0, FA 12, last 7d 0)                                                streams DEF: no  thin at: none
   Eatin Pigskins           adds  5 (claims 0, FA 5, last 7d 0)                                                streams DEF: yes  thin at: DB (weakest starter 10.4 vs league median 14.0)
-  Fumbling Idiot           adds  0 (claims 0, FA 0, last 7d 0)                                                streams DEF: no  thin at: WR (a starter is out), DB (weakest starter 0.0 vs league median 14.0), DL (weakest starter 5.5 vs league median 17.4), LB (a starter is out), TE (weakest starter 0.0 vs league median 10.9), QB (a starter is out)
+  Fumbling Idiot           adds  0 (claims 0, FA 0, last 7d 0)                                                streams DEF: no  thin at: QB (a starter is out), WR (a starter is out), DB (weakest starter 0.0 vs league median 14.0), LB (a starter is out), DL (weakest starter 5.5 vs league median 17.4), TE (a starter is out)
 
 CALIBRATION — paired pregame numbers vs actuals (league scoring)
   weeks: BSB wk3, BSB wk4, BSB wk5, BSB wk6, BSB wk7, BSB wk8, BSB wk9, BSB wk10, BSB wk11, HH wk3, HH wk4, HH wk5, HH wk6, HH wk7, HH wk8, HH wk9, HH wk10, HH wk11 · 3554 scored player-weeks · actuals {'sleeper': 2695, 'no stat row (did not play)': 533, 'yahoo': 326}
@@ -390,14 +391,14 @@ CALIBRATION — paired pregame numbers vs actuals (league scoring)
 ================================================================================================
 PLANNER (shadow) — plan vs the live card
 ================================================================================================
-PLAN DIFF — week 12 — Sun Nov 29, 5:33 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
+PLAN DIFF — week 12 — Sun Nov 29, 9:10 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
 objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d_bench_boom - acq ({'HH': 1.0, 'BSB': 0.0}) - 0.1*bid - 0.5*txns; ship at J >= 3.0
 
 == BSB ================================================================================
   card Decide calls vs the plan:
     (the card has no Decide call in this league)
   budgets: {"acq_used": 1, "acq_left": null, "acq_reset": null, "acq_reset_verified": null, "fab_left": 50, "ir_free": 0, "open_spots": 0}
-  final lineup week 12: 114.5 pts (optimal before moves 114.5) · P(beat opp) 96% · P(beat median) 16%
+  final lineup week 12: 120.8 pts (optimal before moves 120.8) · P(beat opp) 99% · P(beat median) 30%
   considered and rejected (15):
     - Baker Mayfield: no roster spot exists
     - Corey Kiner: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
@@ -420,41 +421,42 @@ objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d
 == HH ================================================================================
   card Decide calls vs the plan:
     CARD ONLY breakout B: add Omarion Hampton drop Kam Curl
-              planner: J -15.21 < 3.0 at its best spot (Carson Schwesinger) — J -15.21 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-0.76 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
+              planner: no roster spot exists
   budgets: {"acq_used": 1, "acq_left": 6, "acq_reset": "2026-11-24T07:00-05:00", "acq_reset_verified": false, "fab_left": null, "ir_free": 2, "open_spots": 0}
-  final lineup week 12: 264.8 pts (optimal before moves 264.8) · P(beat opp) 67%
-  considered and rejected (24):
-    - Wil Lutz: J -11.90 < 3.0 at its best spot (Carson Schwesinger) — J -11.90 = 1.0x+0.00 (wk W) + 0.8x-5.09 (W+1) + 0.8x-3.60 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Cairo Santos: J -12.74 < 3.0 at its best spot (Carson Schwesinger) — J -12.74 = 1.0x+0.00 (wk W) + 0.8x-6.11 (W+1) + 0.8x-3.63 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Mason Taylor: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Baker Mayfield: J -14.74 < 3.0 at its best spot (Carson Schwesinger) — J -14.74 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x+3.96 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Washington Commanders: J -15.13 < 3.0 at its best spot (Carson Schwesinger) — J -15.13 = 1.0x+0.00 (wk W) + 0.8x-6.12 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Omarion Hampton: J -15.21 < 3.0 at its best spot (Carson Schwesinger) — J -15.21 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-0.76 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Samaje Perine: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jordan Mason: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (10.3) this week
-    - Jacory Croskey-Merritt: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Zonovan Knight: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (8.1) this week
-    - Jakobi Meyers: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Tyler Allgeier: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.7) this week
-    - Jalen Coker: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Caleb Douglas: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.4) this week
-    - Devaughn Vele: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Chimere Dike: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Malik Washington: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.6) this week
-    - Tai Felton: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Kaleb Johnson: J -15.37 < 3.0 at its best spot (Carson Schwesinger) — J -15.37 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-2.36 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Khalil Shakir: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jack Bech: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Rashod Bateman: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Darius Cooper: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+  final lineup week 12: 285.8 pts (optimal before moves 285.8) · P(beat opp) 100%
+  considered and rejected (25):
+    - Washington Commanders: no roster spot exists
+    - Baker Mayfield: no roster spot exists
+    - Cairo Santos: no roster spot exists
+    - Caleb Douglas: no roster spot exists
+    - Chimere Dike: no roster spot exists
+    - Darius Cooper: no roster spot exists
+    - Devaughn Vele: no roster spot exists
+    - Jack Bech: no roster spot exists
+    - Jacory Croskey-Merritt: no roster spot exists
+    - Jakobi Meyers: no roster spot exists
+    - Jalen Coker: no roster spot exists
+    - Jordan Mason: no roster spot exists
     - Justice Hill: sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 6.6 under your weakest 6.6
-  not a clean drop: Dak Prescott (his game is final / live — finished and live players never move); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (his game is final / live — finished and live players never move); Blake Corum (you added him 2026-11-29 (<= 7 days) — your decision, not the spot); Brandon Aubrey (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
+    - Kaleb Johnson: no roster spot exists
+    - Khalil Shakir: no roster spot exists
+    - Malik Washington: no roster spot exists
+    - Mason Taylor: no roster spot exists
+    - Omarion Hampton: no roster spot exists
+    - Rashod Bateman: no roster spot exists
+    - Samaje Perine: no roster spot exists
+    - Tai Felton: no roster spot exists
+    - Tre Tucker: no roster spot exists
+    - Tyler Allgeier: no roster spot exists
+    - Wil Lutz: no roster spot exists
+    - Zonovan Knight: sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 0.0 under your weakest 6.6
+  not a clean drop: Dak Prescott (his game is final / live — finished and live players never move); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (his game is final / live — finished and live players never move); Blake Corum (you added him 2026-11-29 (<= 7 days) — your decision, not the spot); Brandon Aubrey (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (his game is final / live — finished and live players never move); Carson Schwesinger (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
   UNVERIFIED mechanics: 7 acquisitions per week, counted from the most recent Tuesday 07:00 ET | A player dropped To Waivers sits on waivers 1 day | An O tag is IR-eligible | A benched player whose game is over cannot be dropped before the week rolls
 
 plan simulation (sanity check 11): clean — legal at every step, each spot once, budgets held
 
 
-  card written: /home/claude/bsb2/lineup-card.html (101751 bytes) — sanity read clean
+  card written: /home/claude/bsb2/lineup-card.html (98028 bytes) — sanity read clean
   markdown card written: /home/claude/bsb2/data/CARD.md
   markdown card written: /home/claude/ffdata_repo/docs/CARD.md
 run exit 0

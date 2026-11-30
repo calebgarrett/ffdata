@@ -1,6 +1,6 @@
 # Lineup Card — week 12
 
-_Sun Nov 29, 5:33 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Sun Nov 29, 9:10 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
@@ -8,7 +8,7 @@ _Sun Nov 29, 5:33 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 ## BSB — OVERKILL
 
-17-5-0, 1st, PF — · projected 115 · 96% to beat Regulators · 16% vs the league median
+17-5-0, 1st, PF — · projected 121 · 99% to beat Regulators · 30% vs the league median
 - Q/D: Malik Washington
 
 <details><summary>Lineup after the moves</summary>
@@ -28,9 +28,8 @@ _Sun Nov 29, 5:33 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 ## HH — Tecmo Bowlers
 
-9-2-0, 1st, PF — · projected 265 · 67% to beat Grey Poop On Bijan Mustard
+9-2-0, 1st, PF — · projected 286 · 100% to beat Grey Poop On Bijan Mustard
 - Q/D: Cooper DeJean
-- Next lock: Sun Nov 29, 8:20 pm ET — Carson Schwesinger
 
 <details><summary>Lineup after the moves</summary>
 
@@ -69,20 +68,20 @@ _Sun Nov 29, 5:33 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 </details>
 
-<details><summary>HH: considered, not moves (24)</summary>
+<details><summary>HH: considered, not moves (25)</summary>
 
-- Washington Commanders: J -15.13 < 3.0 at its best spot (Carson Schwesinger) — J -15.13 = 1.0x+0.00 (wk W) + 0.8x-6.12 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-
-- Baker Mayfield: J -14.74 < 3.0 at its best spot (Carson Schwesinger) — J -14.74 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-
-- Cairo Santos: J -12.74 < 3.0 at its best spot (Carson Schwesinger) — J -12.74 = 1.0x+0.00 (wk W) + 0.8x-6.11 (W+1) + 0.8x-3.63 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-
-- Caleb Douglas: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.4) this week
-- Chimere Dike: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Darius Cooper: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Devaughn Vele: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jack Bech: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jacory Croskey-Merritt: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jakobi Meyers: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jalen Coker: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jordan Mason: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (10.3) this week
+- Washington Commanders: no roster spot exists
+- Baker Mayfield: no roster spot exists
+- Cairo Santos: no roster spot exists
+- Caleb Douglas: no roster spot exists
+- Chimere Dike: no roster spot exists
+- Darius Cooper: no roster spot exists
+- Devaughn Vele: no roster spot exists
+- Jack Bech: no roster spot exists
+- Jacory Croskey-Merritt: no roster spot exists
+- Jakobi Meyers: no roster spot exists
+- Jalen Coker: no roster spot exists
+- Jordan Mason: no roster spot exists
 
 </details>
 
@@ -94,4 +93,4 @@ _Sun Nov 29, 5:33 pm ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 </details>
 
-_Engine stamp Sun Nov 29, 5:33 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Sun Nov 29, 9:10 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._

@@ -1,11 +1,11 @@
-PLAN DIFF — week 12 — Sun Nov 29, 5:33 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
+PLAN DIFF — week 12 — Sun Nov 29, 9:10 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
 objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d_bench_boom - acq ({'HH': 1.0, 'BSB': 0.0}) - 0.1*bid - 0.5*txns; ship at J >= 3.0
 
 == BSB ================================================================================
   card Decide calls vs the plan:
     (the card has no Decide call in this league)
   budgets: {"acq_used": 1, "acq_left": null, "acq_reset": null, "acq_reset_verified": null, "fab_left": 50, "ir_free": 0, "open_spots": 0}
-  final lineup week 12: 114.5 pts (optimal before moves 114.5) · P(beat opp) 96% · P(beat median) 16%
+  final lineup week 12: 120.8 pts (optimal before moves 120.8) · P(beat opp) 99% · P(beat median) 30%
   considered and rejected (15):
     - Baker Mayfield: no roster spot exists
     - Corey Kiner: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
@@ -28,35 +28,36 @@ objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d
 == HH ================================================================================
   card Decide calls vs the plan:
     CARD ONLY breakout B: add Omarion Hampton drop Kam Curl
-              planner: J -15.21 < 3.0 at its best spot (Carson Schwesinger) — J -15.21 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-0.76 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn
+              planner: no roster spot exists
   budgets: {"acq_used": 1, "acq_left": 6, "acq_reset": "2026-11-24T07:00-05:00", "acq_reset_verified": false, "fab_left": null, "ir_free": 2, "open_spots": 0}
-  final lineup week 12: 264.8 pts (optimal before moves 264.8) · P(beat opp) 67%
-  considered and rejected (24):
-    - Wil Lutz: J -11.90 < 3.0 at its best spot (Carson Schwesinger) — J -11.90 = 1.0x+0.00 (wk W) + 0.8x-5.09 (W+1) + 0.8x-3.60 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Cairo Santos: J -12.74 < 3.0 at its best spot (Carson Schwesinger) — J -12.74 = 1.0x+0.00 (wk W) + 0.8x-6.11 (W+1) + 0.8x-3.63 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Mason Taylor: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Baker Mayfield: J -14.74 < 3.0 at its best spot (Carson Schwesinger) — J -14.74 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x+3.96 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Washington Commanders: J -15.13 < 3.0 at its best spot (Carson Schwesinger) — J -15.13 = 1.0x+0.00 (wk W) + 0.8x-6.12 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-3.26 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Omarion Hampton: J -15.21 < 3.0 at its best spot (Carson Schwesinger) — J -15.21 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-0.76 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Samaje Perine: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jordan Mason: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (10.3) this week
-    - Jacory Croskey-Merritt: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Zonovan Knight: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (8.1) this week
-    - Jakobi Meyers: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Tyler Allgeier: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.7) this week
-    - Jalen Coker: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Caleb Douglas: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.4) this week
-    - Devaughn Vele: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Chimere Dike: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Malik Washington: best spot Carson Schwesinger: Tier B held, but Carson Schwesinger (25.3) projects at or above him (9.6) this week
-    - Tai Felton: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Kaleb Johnson: J -15.37 < 3.0 at its best spot (Carson Schwesinger) — J -15.37 = 1.0x+0.00 (wk W) + 0.8x-6.54 (W+1) + 0.8x-6.61 (rest, mean of wks 14-17) + 0.60x-6.54 (wks 15-17, P(playoffs) 100%) + 0.1x-2.36 (bench boom) + 0.2x+0.00 (depth) - 0
-    - Khalil Shakir: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jack Bech: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Rashod Bateman: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Darius Cooper: best spot Carson Schwesinger: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+  final lineup week 12: 285.8 pts (optimal before moves 285.8) · P(beat opp) 100%
+  considered and rejected (25):
+    - Washington Commanders: no roster spot exists
+    - Baker Mayfield: no roster spot exists
+    - Cairo Santos: no roster spot exists
+    - Caleb Douglas: no roster spot exists
+    - Chimere Dike: no roster spot exists
+    - Darius Cooper: no roster spot exists
+    - Devaughn Vele: no roster spot exists
+    - Jack Bech: no roster spot exists
+    - Jacory Croskey-Merritt: no roster spot exists
+    - Jakobi Meyers: no roster spot exists
+    - Jalen Coker: no roster spot exists
+    - Jordan Mason: no roster spot exists
     - Justice Hill: sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 6.6 under your weakest 6.6
-  not a clean drop: Dak Prescott (his game is final / live — finished and live players never move); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (his game is final / live — finished and live players never move); Blake Corum (you added him 2026-11-29 (<= 7 days) — your decision, not the spot); Brandon Aubrey (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
+    - Kaleb Johnson: no roster spot exists
+    - Khalil Shakir: no roster spot exists
+    - Malik Washington: no roster spot exists
+    - Mason Taylor: no roster spot exists
+    - Omarion Hampton: no roster spot exists
+    - Rashod Bateman: no roster spot exists
+    - Samaje Perine: no roster spot exists
+    - Tai Felton: no roster spot exists
+    - Tre Tucker: no roster spot exists
+    - Tyler Allgeier: no roster spot exists
+    - Wil Lutz: no roster spot exists
+    - Zonovan Knight: sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 0.0 under your weakest 6.6
+  not a clean drop: Dak Prescott (his game is final / live — finished and live players never move); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (his game is final / live — finished and live players never move); Blake Corum (you added him 2026-11-29 (<= 7 days) — your decision, not the spot); Brandon Aubrey (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (his game is final / live — finished and live players never move); Carson Schwesinger (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
   UNVERIFIED mechanics: 7 acquisitions per week, counted from the most recent Tuesday 07:00 ET | A player dropped To Waivers sits on waivers 1 day | An O tag is IR-eligible | A benched player whose game is over cannot be dropped before the week rolls
 
 plan simulation (sanity check 11): clean — legal at every step, each spot once, budgets held
