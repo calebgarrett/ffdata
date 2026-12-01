@@ -1,6 +1,6 @@
 # Lineup Card — week 12
 
-_Mon Nov 30, 7:12 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Mon Nov 30, 10:02 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
@@ -8,8 +8,8 @@ _Mon Nov 30, 7:12 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 ## BSB — OVERKILL
 
-17-5-0, 1st, PF — · projected 121 · 99% to beat Regulators · 30% vs the league median
-- Q/D: Malik Washington
+17-5-0, 1st, PF — · projected 121 · 100% to beat Regulators · 33% vs the league median
+- **OUT in the lineup:** Malik Washington
 
 <details><summary>Lineup after the moves</summary>
 
@@ -51,24 +51,24 @@ _Mon Nov 30, 7:12 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 </details>
 
-<details><summary>BSB: considered, not moves (15)</summary>
+<details><summary>BSB: considered, not moves (16)</summary>
 
 - Baker Mayfield: no roster spot exists
 - Corey Kiner: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
 - Dalton Schultz: no roster spot exists
 - Darius Cooper: no roster spot exists
+- Devin Singletary: you dropped him in HH on 2026-11-29 (<= 7 days, either league)
 - DK Metcalf: G15: dropped by WINdianapolis on 2026-11-25 — a manager let a 190-point role go after his last game; find out why before claiming (a verified role is a registry
 - Hunter Henry: no roster spot exists
 - Jack Bech: no roster spot exists
 - Jason Myers: no roster spot exists
-- Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
+- Joe Milton: no roster spot exists
 - Mason Taylor: no roster spot exists
 - Michael Pittman Jr.: no roster spot exists
-- Pat Freiermuth: G15: dropped by WINdianapolis on 2026-11-27 — a manager let a 134-point role go after his last game; find out why before claiming (a verified role is a registry
 
 </details>
 
-<details><summary>HH: considered, not moves (25)</summary>
+<details><summary>HH: considered, not moves (26)</summary>
 
 - Washington Commanders: no roster spot exists
 - Baker Mayfield: no roster spot exists
@@ -88,9 +88,10 @@ _Mon Nov 30, 7:12 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 <details><summary>Flags</summary>
 
 - 2 DEFs rostered (Vikings, 49ers) for one DEF slot — the spare is 49ers (7.4/g over 9 games); the other is a registry hold
+- Malik Washington [O] holds a roster spot — why and for how long is NOT on record; not a drop until it is
 - Josh Jacobs [O] holds a roster spot — HOLD: HOLD, and START when active: a top-10 RB in the #9 December environment for the 
 - 2 DEFs rostered — second one is a HOLD in a capped league: Texans (registry hold)
 
 </details>
 
-_Engine stamp Mon Nov 30, 7:12 am ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Mon Nov 30, 10:02 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._
