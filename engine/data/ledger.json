@@ -16152,10 +16152,11 @@
   ],
   "verdict": "PASS",
   "week": 12,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-01T15:54-05:00"
  },
  {
   "id": "30c5e866",
@@ -16209,10 +16210,11 @@
   ],
   "verdict": "PASS",
   "week": 12,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-01T15:54-05:00"
  },
  {
   "id": "9d9b1b15",
@@ -16266,10 +16268,11 @@
   ],
   "verdict": "WARN",
   "week": 12,
-  "status": "proposed",
+  "status": "expired",
   "provisional": true,
   "resolves_at": "2026-11-27T15:00-05:00",
-  "reverses": "9d9b1b15"
+  "reverses": "9d9b1b15",
+  "status_ts": "2026-12-01T15:54-05:00"
  },
  {
   "id": "6f292939",
@@ -16286,10 +16289,11 @@
   ],
   "verdict": "BLOCK",
   "week": 12,
-  "status": "blocked",
+  "status": "superseded",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "superseded_by": "ade2587a"
  },
  {
   "id": "23d5fe6d",
@@ -16305,9 +16309,232 @@
   ],
   "verdict": "WARN",
   "week": 12,
+  "status": "expired",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null,
+  "status_ts": "2026-12-01T15:54-05:00"
+ },
+ {
+  "id": "045b5c64",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "BSB",
+  "kind": "start",
+  "subject": "Sam Darnold",
+  "call": "start Sam Darnold at QB",
+  "detail": "over Matthew Stafford +9.39",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 13,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-07T20:15-05:00",
+  "reverses": null
+ },
+ {
+  "id": "3d2074a3",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "BSB",
+  "kind": "start",
+  "subject": "Josh Jacobs",
+  "call": "start Josh Jacobs at RB2",
+  "detail": "over Austin Ekeler +5.70",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 13,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-06T13:00-05:00",
+  "reverses": null
+ },
+ {
+  "id": "ade2587a",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.52/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "6f292939",
+  "superseded_by": "1d50cb9f"
+ },
+ {
+  "id": "dccb4da5",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Joe Milton",
+  "call": "add Joe Milton (QB) over Matthew Stafford",
+  "detail": "+3.37/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "1d50cb9f",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "ade2587a",
+  "superseded_by": "516de859"
+ },
+ {
+  "id": "24c0676e",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Blake Corum",
+  "call": "start Blake Corum at W/R",
+  "detail": "over Rashee Rice +4.82",
+  "evidence": [
+   "kalshi",
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-03T20:15-05:00",
+  "reverses": null
+ },
+ {
+  "id": "3bd1ae6b",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Jalen Ramsey",
+  "call": "start Jalen Ramsey at DB",
+  "detail": "over Nick Cross +1.16",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 13,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-06T20:20-05:00",
+  "reverses": null
+ },
+ {
+  "id": "978fb889",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Xavier McKinney",
+  "call": "add Xavier McKinney (DB) over Nick Cross",
+  "detail": "+3.20/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "7bd5e0b6",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Kevin Winston Jr.",
+  "call": "add Kevin Winston Jr. (DB) over Nick Cross",
+  "detail": "+2.38/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "3ae45231",
+  "ts": "2026-12-01T15:54-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Riley Patterson",
+  "call": "bye cover: Riley Patterson for week 14, drop Brandon Aubrey",
+  "detail": "K: Brandon Aubrey on bye week 14; BAL 27.2 is the best free K on posted lines",
+  "evidence": [
+   "vegas"
+  ],
+  "verdict": "PASS",
+  "week": 13,
   "status": "proposed",
   "provisional": false,
   "resolves_at": null,
   "reverses": null
+ },
+ {
+  "id": "516de859",
+  "ts": "2026-12-01T15:55-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.52/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "1d50cb9f",
+  "superseded_by": "01c0c528"
+ },
+ {
+  "id": "01c0c528",
+  "ts": "2026-12-01T15:55-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "516de859"
  }
 ]
