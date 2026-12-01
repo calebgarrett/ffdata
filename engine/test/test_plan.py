@@ -217,6 +217,7 @@ f, st, pr = league('BSB', r4, fas=[(kfa, 'K', 'NE', 9.0)], kicks={'SEA': PAST}, 
 p = PL.plan_facts(f, {})
 km = [m for m in moves_of(p) if m['add_key'] == NK(kfa)]
 case('started (week-locked) sole K on bye next week: the swap is Tuesday (week-lock)', len(km) == 1 and km[0]['when'].startswith('Tuesday'), p.summary())
+case('a held-through-this-week move names its date (12-01: bare "Tuesday" on a Tuesday card read as today)', len(km) == 1 and 'after this week' in km[0]['when'] and any(ch.isdigit() for ch in km[0]['when']), km and km[0]['when'])
 case('...and in BSB the Tuesday add is a claim with a bid', km and any(t['op'] == 'claim' for t in km[0]['txns']) and '$' in km[0]['when'])
 case('...and it drops the locked K only after the week rolls (no W points lost)', km and km[0]['value_terms']['dS_W'] == 0.0 and km[0]['eff'] == 'W+1')
 
@@ -522,7 +523,8 @@ try:
     p = PL.plan_facts(f, {})
     km = [m for m in moves_of(p) if m['add_key'] == NK(kb)]
     bid = km and next((t.get('bid') for t in km[0]['txns'] if t['op'] == 'claim'), None)
-    case('...never below $1, never above what is left', bid == 1, (bid, p.summary()))
+    _want8b = max(1, min(10, max(1, 5 - _res8b)))                      # $5 left: $1 while a reserve stands, the $5 itself once it is gone (week 13 on)
+    case('...never below $1, never above what is left', bid == _want8b, (bid, _want8b, p.summary()))
 finally:
     _FAB.model = _real_model
 
@@ -629,7 +631,13 @@ f, st, pr = league('BSB', r8h, fas=[(qb2, 'QB', 'TB', 17.0), ('Dallas Cowboys', 
 p = PL.plan_facts(f, dict(p_playoffs=1.0))
 m8h = next((m for m in moves_of(p) if m['add_key'] == NK(qb2)), None)
 _ins_terms = m8h['value_terms'] if m8h else next((r.get('terms') or {} for r in p.rejected if r['key'] == NK(qb2)), {})
-case('QB2 insurance: the term is explicit and positive for a one-QB roster', (_ins_terms.get('d_ins') or 0) > 0, _ins_terms)
+# late in the year the term alone is a near-miss (week 13: J +1.60), and a rejected record carries the
+# term in its reason text, not in a terms dict — read it from either
+import re as _re8h
+_rej8h = next((r for r in p.rejected if r['key'] == NK(qb2)), {})
+_m_ins8h = _re8h.search(r'\+ \+?([0-9.]+) \(QB2 insurance\)', _rej8h.get('reason') or '')
+_ins8h = (_ins_terms.get('d_ins') or 0) or (float(_m_ins8h.group(1)) if _m_ins8h else 0.0)
+case('QB2 insurance: the term is explicit and positive for a one-QB roster', _ins8h > 0, (_ins_terms, _rej8h.get('reason')))
 if _qb_bye:
     case('QB2 insurance: with the starter\'s bye ahead, a one-QB roster adds the best free QB as a backup', m8h is not None, p.summary())
     case('...the spot is the weakest bench skill player, never the spare DEF', m8h is not None and m8h.get('spot_kind') == 'drop' and m8h.get('drop_name') in {r[1] for r in junk}, m8h and (m8h.get('spot_kind'), m8h.get('drop_name')))
@@ -980,6 +988,7 @@ try:
 finally:
     for k, v in _saved22.items(): G22.ROLES[k] = v
 case('gate: a registry entry missing usage_wk1 / call is read, not a KeyError', _ok22, _err22)
+case('breakout: a drop_ok entry without a call field is read from its why (12-01: Malik Washington, torn ACL, crashed the drop list)', ".get('call') or w.drop_ok[r['key']].get('why')" in open('/home/claude/bsb2/lib/breakout.py').read())
 case('run: a refused card exits non-zero (the runner never stamps the last card as this pull\'s)', 'if cmd_card(run) is None: sys.exit(3)' in open('/home/claude/bsb2/ff.py').read())
 case('run: a planner failure refuses the card', 'planner failed' in open('/home/claude/bsb2/ff.py').read())
 

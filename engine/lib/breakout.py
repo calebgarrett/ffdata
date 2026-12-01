@@ -200,7 +200,7 @@ def _drop_candidates(state, lineup, w, use, reserve_open=0):
         # the drop through a zeroed projection (Pierce 09-23).
         val = w.season.get(r['key'], {}).get('pts') or r.get('pts') or 0.0
         why = ('dead spot — verified in the registry' if dead else
-               (f'cheapest clean drop on season value; {r["designation"]} tag not counted' + (f' ({usage_txt.split(" — ")[0].lower()} usage last week)' if usage_txt else '')) if tagged and r['key'] not in w.drop_ok and fam not in ('DEF', 'K') else w.drop_ok[r['key']]['call'][:60] if r['key'] in w.drop_ok
+               (f'cheapest clean drop on season value; {r["designation"]} tag not counted' + (f' ({usage_txt.split(" — ")[0].lower()} usage last week)' if usage_txt else '')) if tagged and r['key'] not in w.drop_ok and fam not in ('DEF', 'K') else str(w.drop_ok[r['key']].get('call') or w.drop_ok[r['key']].get('why') or 'registry drop_ok')[:60] if r['key'] in w.drop_ok
                else (f'spare {fam} — the lower season value of your two ({w.season.get(r["key"], {}).get("pts") or 0:.0f} vs {max((w.season.get(x["key"], {}).get("pts") or 0) for x in rows if _fam(x["pos"]) == fam and x["key"] != r["key"]):.0f})' + (' — he is in the slot now, so the other one starts' if r['slot'] != 'BN' else '')) if fam in ('DEF', 'K')
                else ('lowest-valued bench player' + (f' ({usage_txt.split(" — ")[0].lower()} usage last week)' if usage_txt else ', no usage row')))
         out.append(dict(row=r, tier=tier, val=val, why=why, gate=g, vor=_vor(w, r['key'], fam)))

@@ -168,9 +168,9 @@ class Mechanics:
             run = RU.waiver_run_at(f.week + 1)
             bid = self.bid(c, tier)
             return dict(kind='claim', eff='W+1', at=run, deadline=_tue_night(run), bid=bid,
-                        label=f'Tuesday (week-lock) — claim by Tue night (${bid})',
+                        label=f'{_next_tue(f)} — claim by Tue night (${bid})',
                         why='after the week rolls every unrostered player who played is a claim until the Wednesday run', verified=True)
-        return dict(kind='fa', eff='W+1', at=f.week_start_next, deadline=None, bid=None, label='Tuesday (week-lock)',
+        return dict(kind='fa', eff='W+1', at=f.week_start_next, deadline=None, bid=None, label=_next_tue(f),
                     why='after the week rolls (counts against next week\'s 7)', verified=False)
 
     def release(self, d):
@@ -178,7 +178,7 @@ class Mechanics:
         if d is None: return dict(ok_now=True, at=None, lock_at=None, label='')
         if d.locked or d.final or d.live:
             return dict(ok_now=False, at=self.f.week_start_next, lock_at=None,
-                        label='Tuesday (week-lock)', why=f'{d.name} has played or kicked off this week — Yahoo locks him until the week rolls')
+                        label=_next_tue(self.f), why=f'{d.name} has played or kicked off this week — Yahoo locks him until the week rolls')
         return dict(ok_now=True, at=None, lock_at=d.lock_at, label='')
 
     def bid(self, c, tier):
@@ -976,10 +976,19 @@ def _eval_pair(f, mech, obj, c, s, repl):
     return best
 
 
+def _next_tue(f):
+    """'Tuesday Dec 8, after this week's games' — the day a held-through-this-week move is made.
+    The bare 'Tuesday (week-lock)' read as TODAY on a Tuesday card (12-01: the week-14 kicker
+    cover printed 'Tuesday' on Tuesday of week 13, a week before it is due)."""
+    d = f.week_start_next
+    try: return f"Tuesday {d.strftime('%b')} {d.day}, after this week's games"
+    except Exception: return "Tuesday, after this week's games"
+
+
 def _timing(f, x, d, a, rel, how, s):
     now = f.now
     if how == 'deferred':
-        lab = a['label'] if f.league == 'BSB' else 'Tuesday (week-lock)'
+        lab = a['label'] if f.league == 'BSB' else _next_tue(f)
         return dict(label=lab, at=C.iso(a['at']) if a.get('at') else None,
                     deadline=C.iso(a['deadline']) if a.get('deadline') else None,
                     why=(rel.get('why') or 'held through this week: he plays for you first, the swap is after the week rolls'))

@@ -31,7 +31,7 @@
   },
   {
    "player": "Jared Goff",
-   "reason": "gate: G6-magnitude 40.36306203658898 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
+   "reason": "gate: G6-magnitude 40.32030003307821 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Rome Odunze",
@@ -39,7 +39,7 @@
   },
   {
    "player": "Matthew Stafford",
-   "reason": "gate: G6-magnitude 30.070424963867563 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is b"
+   "reason": "gate: G6-magnitude 30.127763659464875 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is b"
   },
   {
    "player": "Braelon Allen",
@@ -68,16 +68,16 @@
    "DL": "tj watt",
    "K": "brandon aubrey",
    "LB": "foyesade oluokun",
-   "Q/W/R/T": "dak prescott",
-   "QB": "jared goff",
-   "RB": "jaylen warren",
+   "Q/W/R/T": "jared goff",
+   "QB": "dak prescott",
+   "RB": "blake corum",
    "S": "budda baker",
    "TE": "trey mcbride",
-   "W/R": "blake corum",
-   "W/R/T": "jamarr chase",
-   "WR": "drake london"
+   "W/R": "drake london",
+   "W/R/T": "jaylen warren",
+   "WR": "jamarr chase"
   },
-  "optimal_before_moves": 302.19,
+  "optimal_before_moves": 302.63,
   "slots": {
    "CB": "Cooper DeJean",
    "D": "Carson Schwesinger",
@@ -86,18 +86,18 @@
    "DL": "T.J. Watt",
    "K": "Brandon Aubrey",
    "LB": "Foyesade Oluokun",
-   "Q/W/R/T": "Dak Prescott",
-   "QB": "Jared Goff",
-   "RB": "Jaylen Warren",
+   "Q/W/R/T": "Jared Goff",
+   "QB": "Dak Prescott",
+   "RB": "Blake Corum",
    "S": "Budda Baker",
    "TE": "Trey McBride",
-   "W/R": "Blake Corum",
-   "W/R/T": "Ja'Marr Chase",
-   "WR": "Drake London"
+   "W/R": "Drake London",
+   "W/R/T": "Jaylen Warren",
+   "WR": "Ja'Marr Chase"
   },
-  "total": 302.19
+  "total": 302.63
  },
- "made": "2026-12-01T15:56-05:00",
+ "made": "2026-12-01T16:14-05:00",
  "mechanics": [
   {
    "rule": "Free agents are immediate unless his game is in progress",
@@ -224,7 +224,7 @@
      "w1": 0.0
     }
    },
-   "when": "Tuesday (week-lock)"
+   "when": "Tuesday Dec 8, after this week's games"
   },
   {
    "J": 4.88,
@@ -310,16 +310,16 @@
      "w1_src": "rest-of-season per-week (no week-14 projection on disk \u2014 approximation)"
     },
     "drop": {
-     "ros": 26.72931579643531,
-     "ros_src": "10-game realized 27.0/g blended with preseason 25.8/wk (3-game prior)",
-     "w": 24.22277791461805,
+     "ros": 26.7105258993358,
+     "ros_src": "10-game realized 27.0/g blended with preseason 25.7/wk (3-game prior)",
+     "w": 24.241676394271426,
      "w1": 23.60598205515433
     }
    },
    "when": "before kickoff Sun Dec 6, 8:20 pm ET"
   },
   {
-   "J": 4.82,
+   "J": 4.821,
    "add_key": null,
    "add_name": null,
    "at": null,
@@ -332,16 +332,16 @@
     "add": null,
     "drop": null
    },
-   "id": "HH:lineup:W/R",
+   "id": "HH:lineup:RB",
    "kind": "lineup",
    "league": "HH",
    "phase": "early",
    "provisional": false,
    "reasons": [
-    "+4.82 this week (Drake London slides to WR)"
+    "+4.82 this week (Jaylen Warren slides to W/R/T)"
    ],
    "sit": "Rashee Rice",
-   "slot": "W/R",
+   "slot": "RB",
    "spot_id": null,
    "spot_kind": null,
    "spot_label": null,
@@ -357,7 +357,7 @@
      "key": "blake corum",
      "op": "start",
      "player": "Blake Corum",
-     "slot": "W/R"
+     "slot": "RB"
     },
     {
      "key": "rashee rice",
@@ -366,8 +366,8 @@
     }
    ],
    "value_terms": {
-    "J": 4.82,
-    "dS_W": 4.82
+    "J": 4.821,
+    "dS_W": 4.821
    },
    "when": "before kickoff Thu Dec 3, 8:15 pm ET"
   },
@@ -430,19 +430,19 @@
  "notes": [],
  "rejected": [
   {
-   "J": 0.131,
+   "J": 0.122,
    "key": "DST:GB",
    "name": "Green Bay Packers",
-   "reason": "J +0.13 < 3.0 at its best spot (Steelers) \u2014 J +0.13 = 1.0x+1.39 (wk W) + 0.8x+0.62 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.12 < 3.0 at its best spot (Steelers) \u2014 J +0.12 = 1.0x+1.38 (wk W) + 0.8x+0.62 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 DEF stream: Green Bay Packers 24.8 vs your best 24.2 (W line re-scored on the week-14 opponent implied total 24.0)"
    ]
   },
   {
-   "J": 0.533,
+   "J": 0.544,
    "key": "DST:PHI",
    "name": "Philadelphia Eagles",
-   "reason": "J +0.53 < 3.0 at its best spot (Steelers) \u2014 J +0.53 = 1.0x+1.36 (wk W) + 0.8x+1.15 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +0.54 < 3.0 at its best spot (Steelers) \u2014 J +0.54 = 1.0x+1.37 (wk W) + 0.8x+1.15 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 DEF stream: Philadelphia Eagles 25.4 vs your best 24.2 (W line re-scored on the week-14 opponent implied total 20.5)"
    ]
@@ -457,12 +457,12 @@
    ]
   },
   {
-   "J": -2.283,
+   "J": -2.286,
    "key": "brenton strange",
    "name": "Brenton Strange",
-   "reason": "jointly with the rest of the plan it adds only J -2.28 (< 3.0) \u2014 J -2.28 = 1.0x+0.00 (wk W) + 0.8x-0.91 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.57 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -2.29 (< 3.0) \u2014 J -2.29 = 1.0x+0.00 (wk W) + 0.8x-0.91 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.57 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Brenton Strange 8.5 is the best free TE on week-14 values"
+    "week-14 hole at TE (Trey McBride on bye); Brenton Strange 8.4 is the best free TE on week-14 values"
    ]
   },
   {
@@ -484,7 +484,7 @@
    ]
   },
   {
-   "J": -1.751,
+   "J": -1.752,
    "key": "cam dicker",
    "name": "Cameron Dicker",
    "reason": "jointly with the rest of the plan it adds only J -1.75 (< 3.0) \u2014 J -1.75 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
@@ -496,7 +496,7 @@
    "J": null,
    "key": "chimere dike",
    "name": "Chimere Dike",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.7 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.6 under your weakest 11.0",
    "reasons": [
     "breakout tier B: 94% snaps, 22% targets, 0% air yds; no market line yet (Sleeper receiving yds 45); held (wk11: 78% snaps, 23% targets, 18% air yds)"
    ]
@@ -538,7 +538,7 @@
    ]
   },
   {
-   "J": -1.443,
+   "J": -1.446,
    "key": "dylan sampson",
    "name": "Dylan Sampson",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -547,12 +547,12 @@
    ]
   },
   {
-   "J": 3.103,
+   "J": 3.029,
    "key": "gunnar helm",
    "name": "Gunnar Helm",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 86% snaps, 11% targets, 17% air yds; Kalshi receiving yds 24 vs Sleeper 21 (+14%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 86% snaps, 11% targets, 17% air yds; Kalshi receiving yds 24 vs Sleeper 21 (+13%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
@@ -562,23 +562,23 @@
    "reason": "J -1.41 < 3.0 at its best spot (Steelers) \u2014 J -1.41 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+3.47 (bench boom) + 0.2x-1.26 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier A: 43% snaps, 50% of RB touches; Kalshi rushing yds 59 vs Sleeper 50 (+17%); held (wk11: 41% snaps, 62% of RB touches)",
-    "depth: Jacory Croskey-Merritt 12.3/wk rest-of-season vs your weakest bench RB 8.9 (W projection 12.3 (usage says starter; the preseason number is stale))"
+    "depth: Jacory Croskey-Merritt 12.2/wk rest-of-season vs your weakest bench RB 8.9 (W projection 12.2 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": -4.363,
+   "J": -4.029,
    "key": "jake elliott",
    "name": "Jake Elliott",
-   "reason": "jointly with the rest of the plan it adds only J -4.36 (< 3.0) \u2014 J -4.36 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-2.27 (bench boom) + 0.2x-13.18 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -4.03 (< 3.0) \u2014 J -4.03 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-1.69 (bench boom) + 0.2x-11.80 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Jake Elliott 11.8 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -1.564,
+   "J": -1.534,
    "key": "jakobi meyers",
    "name": "Jakobi Meyers",
-   "reason": "J -1.56 < 3.0 at its best spot (Rashee Rice) \u2014 J -1.56 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.15 (bench boom) + 0.2x-0.24 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.53 < 3.0 at its best spot (Rashee Rice) \u2014 J -1.53 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.05 (bench boom) + 0.2x-0.14 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier B: 88% snaps, 26% targets, 35% air yds; no market line yet (Sleeper receiving yds 59); held (wk11: 83% snaps, 21% targets, 31% air yds)"
    ]
@@ -593,10 +593,10 @@
    ]
   },
   {
-   "J": -5.043,
+   "J": -5.189,
    "key": "jason sanders",
    "name": "Jason Sanders",
-   "reason": "jointly with the rest of the plan it adds only J -5.04 (< 3.0) \u2014 J -5.04 = 1.0x+0.00 (wk W) + 0.8x+2.13 (W+1) + 0.8x-1.16 (rest, mean of wks 15-17) + 0.60x-1.16 (wks 15-17, P(playoffs) 100%) + 0.1x-3.10 (bench boom) + 0.2x-16.54 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -5.19 (< 3.0) \u2014 J -5.19 = 1.0x+0.00 (wk W) + 0.8x+2.13 (W+1) + 0.8x-1.25 (rest, mean of wks 15-17) + 0.60x-1.25 (wks 15-17, P(playoffs) 100%) + 0.1x-3.12 (bench boom) + 0.2x-16.63 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Jason Sanders 14.6 is the best free K on week-14 values",
     "week-14 K stream: Jason Sanders 14.6 vs your best 0.0 (rest-of-season per-week (no week-14 projection on disk \u2014 approximation))"
@@ -612,10 +612,10 @@
    ]
   },
   {
-   "J": -33.554,
+   "J": -4.363,
    "key": "justin tucker",
    "name": "Justin Tucker",
-   "reason": "jointly with the rest of the plan it adds only J -33.55 (< 3.0) \u2014 J -33.55 = 1.0x+0.00 (wk W) + 0.8x-14.57 (W+1) + 0.8x-14.57 (rest, mean of wks 15-17) + 0.60x-14.57 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -4.36 (< 3.0) \u2014 J -4.36 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-2.27 (bench boom) + 0.2x-13.18 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Justin Tucker 12.2 is the best free K on week-14 values"
    ]
@@ -658,10 +658,10 @@
    ]
   },
   {
-   "J": -14.307,
+   "J": -14.32,
    "key": "kyle pitts",
    "name": "Kyle Pitts Sr.",
-   "reason": "jointly with the rest of the plan it adds only J -14.31 (< 3.0) \u2014 J -14.31 = 1.0x+0.00 (wk W) + 0.8x-12.42 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-2.32 (bench boom) + 0.2x-13.18 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -14.32 (< 3.0) \u2014 J -14.32 = 1.0x+0.00 (wk W) + 0.8x-12.44 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-2.34 (bench boom) + 0.2x-13.18 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier B: 84% snaps, 24% targets, 8% air yds; Kalshi receiving yds 41 vs Sleeper 36 (+14%)",
     "week-14 hole at TE (Trey McBride on bye); Kyle Pitts Sr. 9.3 is the best free TE on week-14 values"
@@ -695,19 +695,19 @@
    ]
   },
   {
-   "J": 3.62,
+   "J": 3.618,
    "key": "mason taylor",
    "name": "Mason Taylor",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
-    "breakout tier B: 78% snaps, 14% targets, 21% air yds; no market line yet, and no Sleeper line either; held (wk11: 83% snaps, 10% targets, 20% air yds)"
+    "breakout tier B: 78% snaps, 14% targets, 21% air yds; no market line yet, and no Sleeper line either; held (wk11: 83% snaps, 10% targets, 23% air yds)"
    ]
   },
   {
-   "J": -37.888,
+   "J": -33.554,
    "key": "matt gay",
    "name": "Matt Gay",
-   "reason": "jointly with the rest of the plan it adds only J -37.89 (< 3.0) \u2014 J -37.89 = 1.0x+0.00 (wk W) + 0.8x-16.54 (W+1) + 0.8x-16.54 (rest, mean of wks 15-17) + 0.60x-16.54 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -33.55 (< 3.0) \u2014 J -33.55 = 1.0x+0.00 (wk W) + 0.8x-14.57 (W+1) + 0.8x-14.57 (rest, mean of wks 15-17) + 0.60x-14.57 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Matt Gay 13.1 is the best free K on week-14 values"
    ]
@@ -736,16 +736,16 @@
    "J": -2.637,
    "key": "pat freiermuth",
    "name": "Pat Freiermuth",
-   "reason": "jointly with the rest of the plan it adds only J -2.64 (< 3.0) \u2014 J -2.64 = 1.0x+0.00 (wk W) + 0.8x-1.39 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.24 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -2.64 (< 3.0) \u2014 J -2.64 = 1.0x+0.00 (wk W) + 0.8x-1.39 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.25 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Pat Freiermuth 7.7 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": -36.106,
+   "J": -38.086,
    "key": "ryan fitzgerald",
    "name": "Ryan Fitzgerald",
-   "reason": "jointly with the rest of the plan it adds only J -36.11 (< 3.0) \u2014 J -36.11 = 1.0x+0.00 (wk W) + 0.8x-15.73 (W+1) + 0.8x-15.73 (rest, mean of wks 15-17) + 0.60x-15.73 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -38.09 (< 3.0) \u2014 J -38.09 = 1.0x+0.00 (wk W) + 0.8x-16.63 (W+1) + 0.8x-16.63 (rest, mean of wks 15-17) + 0.60x-16.63 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Ryan Fitzgerald 13.5 is the best free K on week-14 values",
     "week-14 K stream: Ryan Fitzgerald 13.5 vs your best 0.0 (W projection x own implied total 23.0/19.5)"
@@ -779,19 +779,19 @@
    ]
   },
   {
-   "J": -4.03,
+   "J": -36.106,
    "key": "trey smack",
    "name": "Trey Smack",
-   "reason": "jointly with the rest of the plan it adds only J -4.03 (< 3.0) \u2014 J -4.03 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-1.69 (bench boom) + 0.2x-11.80 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "jointly with the rest of the plan it adds only J -36.11 (< 3.0) \u2014 J -36.11 = 1.0x+0.00 (wk W) + 0.8x-15.73 (W+1) + 0.8x-15.73 (rest, mean of wks 15-17) + 0.60x-15.73 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Trey Smack 11.8 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -3.844,
+   "J": -3.845,
    "key": "tyler allgeier",
    "name": "Tyler Allgeier",
-   "reason": "J -3.84 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.84 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.16 (bench boom) + 0.2x-11.80 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -3.85 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.85 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.16 (bench boom) + 0.2x-11.80 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier B: 76% snaps, 69% of RB touches; no market line yet (Sleeper rushing yds 51); held (wk11: 56% snaps, 47% of RB touches)"
    ]
@@ -910,9 +910,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 302.7456766259071,
+  "mean": 303.2108769756754,
   "note": "sampled on the planner's final lineup",
   "p_med": null,
-  "p_opp": 0.6838333333333333
+  "p_opp": 0.6945
  }
 }
