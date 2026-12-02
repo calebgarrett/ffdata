@@ -44,6 +44,15 @@ class Windows:
         vals = {x: v for x, v in vals.items() if v is not None}
         order = sorted(vals, key=lambda x: -vals[x])
         return (order.index(team(t)) + 1) if team(t) in vals else None, len(vals)
+    def def_rank(self, t, weeks=PLAY):
+        """Rank of a team DEFENSE's schedule over `weeks`: 1 = the LOWEST opponent implied total
+        (the best D/ST matchup). rank(idp=True) is the opposite scale — it puts the highest-scoring
+        opponents first, right for a tackler and backwards for a unit (12-01: the playoff stash
+        list led with Miami, whose weeks 15-17 opponents carry the highest totals on the board)."""
+        vals = {x: self._avg(self.opp, weeks, x) for x in self.teams}
+        vals = {x: v for x, v in vals.items() if v is not None}
+        order = sorted(vals, key=lambda x: vals[x])
+        return (order.index(team(t)) + 1) if team(t) in vals else None, len(vals)
     def bye(self, t):
         return [w for w in self.weeks if team(t) not in self.own.get(w, {})]
     def byes(self, w):

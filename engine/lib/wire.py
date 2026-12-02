@@ -41,8 +41,11 @@ class Wire:
         R = roles()
         self.blocked = set(R.get('unavailable', {})) | {k for k in R.get('add_no', {}) if not k.startswith('_')}
         self.verified = {k: v for k, v in R.get('add_yes', {}).items() if not k.startswith('_')}
-        self.hold = R.get('hold', {})
-        self.drop_ok = R.get('drop_ok', {})
+        # a registry entry that names a league applies in that league only (12-01: the Steelers
+        # are a playoff-schedule HOLD in Heritage House and a streamable spare in BSB)
+        _mine = lambda d: {k: v for k, v in d.items() if not (isinstance(v, dict) and v.get('league') and v.get('league') != self.league)}
+        self.hold = _mine(R.get('hold', {}))
+        self.drop_ok = _mine(R.get('drop_ok', {}))
 
         # candidate universe: everyone with a weekly line or a season projection
         cands = {}

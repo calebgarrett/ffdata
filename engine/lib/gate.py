@@ -286,7 +286,7 @@ def check(kind, subject, *, player=None, designation='__UNREAD__', sources=(),
         elif pk in ROLES.get('unavailable', {}) and kind == 'add':
             r.add('G11-role-registry', BLOCK,
                   f'VERIFIED UNAVAILABLE — {ROLES["unavailable"][pk]}')
-        elif pk in ROLES.get('hold', {}) and kind == 'drop':
+        elif pk in ROLES.get('hold', {}) and kind == 'drop' and (not ROLES['hold'][pk].get('league') or ROLES['hold'][pk].get('league') == league):
             h = ROLES['hold'][pk]
             r.add('G11-role-registry', BLOCK, f"HOLD ON RECORD — {h.get('call') or (h.get('why') or '')[:120]}")
         elif pk in ROLES.get('add_yes', {}):

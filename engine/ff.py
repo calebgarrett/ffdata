@@ -336,10 +336,11 @@ def build(week=None):
                 for c in w.by_fam.get(fam, []):
                     e = WNd.env(c['tm'], WN.PLAY, idp=idp)
                     if e is None: continue
-                    rk, n = WNd.rank(c['tm'], WN.PLAY, idp=idp)
+                    rk, n = WNd.def_rank(c['tm'], WN.PLAY) if fam == 'DEF' else WNd.rank(c['tm'], WN.PLAY, idp=idp)
+                    if rk is None: continue
                     rows.append(dict(name=c['name'], tm=c['tm'], env=e, rank=rk, key=c['key']))
                 rows.sort(key=lambda x: x['rank'])
-                mine = [(r['player'], WNd.rank(r['tm'], WN.PLAY, idp=idp)[0]) for r in st.mine if W._fam(r['pos']) == fam]
+                mine = [(r['player'], (WNd.def_rank(r['tm'], WN.PLAY) if fam == 'DEF' else WNd.rank(r['tm'], WN.PLAY, idp=idp))[0]) for r in st.mine if W._fam(r['pos']) == fam]
                 po.append(dict(fam=fam, wire=rows[:5], mine=mine))
             R['stash'] = po
         R['stream'] = w.stream_board(week + 1, WNd)

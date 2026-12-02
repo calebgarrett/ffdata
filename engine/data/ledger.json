@@ -16328,10 +16328,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "executed",
   "provisional": true,
   "resolves_at": "2026-12-07T20:15-05:00",
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-02T11:44-05:00"
  },
  {
   "id": "3d2074a3",
@@ -16346,10 +16347,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "executed",
   "provisional": true,
   "resolves_at": "2026-12-06T13:00-05:00",
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-02T11:44-05:00"
  },
  {
   "id": "ade2587a",
@@ -16922,10 +16924,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "superseded",
   "provisional": false,
   "resolves_at": "2026-12-03T20:15-05:00",
-  "reverses": "24c0676e"
+  "reverses": "24c0676e",
+  "superseded_by": "777c963c"
  },
  {
   "id": "4d0f170e",
@@ -16960,9 +16963,280 @@
   ],
   "verdict": "BLOCK",
   "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "4d0f170e",
+  "superseded_by": "3b3215cd"
+ },
+ {
+  "id": "3b3215cd",
+  "ts": "2026-12-01T16:37-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "06bb7005",
+  "superseded_by": "1c81e537"
+ },
+ {
+  "id": "1c81e537",
+  "ts": "2026-12-01T16:37-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "3b3215cd",
+  "superseded_by": "d265e6cf"
+ },
+ {
+  "id": "d265e6cf",
+  "ts": "2026-12-01T16:38-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "1c81e537",
+  "superseded_by": "850785d5"
+ },
+ {
+  "id": "850785d5",
+  "ts": "2026-12-01T16:38-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "d265e6cf",
+  "superseded_by": "79467e69"
+ },
+ {
+  "id": "79467e69",
+  "ts": "2026-12-01T16:40-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "850785d5",
+  "superseded_by": "692c3a95"
+ },
+ {
+  "id": "692c3a95",
+  "ts": "2026-12-01T16:40-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "79467e69",
+  "superseded_by": "7ad711a5"
+ },
+ {
+  "id": "7ad711a5",
+  "ts": "2026-12-01T16:40-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "692c3a95",
+  "superseded_by": "418ee4f4"
+ },
+ {
+  "id": "418ee4f4",
+  "ts": "2026-12-01T16:40-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "7ad711a5",
+  "superseded_by": "2ddf2992"
+ },
+ {
+  "id": "2ddf2992",
+  "ts": "2026-12-01T16:42-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "418ee4f4",
+  "superseded_by": "74bb4995"
+ },
+ {
+  "id": "74bb4995",
+  "ts": "2026-12-01T16:42-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "2ddf2992",
+  "superseded_by": "9576f782"
+ },
+ {
+  "id": "9576f782",
+  "ts": "2026-12-01T16:42-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "add Baker Mayfield (QB) over Matthew Stafford",
+  "detail": "+3.45/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 13,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "74bb4995",
+  "superseded_by": "165cf6f7"
+ },
+ {
+  "id": "165cf6f7",
+  "ts": "2026-12-01T16:42-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Baker Mayfield",
+  "call": "drop Sam Darnold -> add Baker Mayfield",
+  "detail": "+3.2 season",
+  "evidence": [
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 13,
   "status": "blocked",
   "provisional": false,
   "resolves_at": null,
-  "reverses": "4d0f170e"
+  "reverses": "9576f782"
+ },
+ {
+  "id": "d89c2767",
+  "ts": "2026-12-02T11:44-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "Los Angeles Chargers",
+  "call": "stream Los Angeles Chargers for week 14, drop 49ers",
+  "detail": "DEF: LAC 19.0 vs yours Steelers 23.8 \u2014 edge 4.8 implied pts",
+  "evidence": [
+   "vegas"
+  ],
+  "verdict": "WARN",
+  "week": 13,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "777c963c",
+  "ts": "2026-12-02T11:44-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Blake Corum",
+  "call": "start Blake Corum at W/R",
+  "detail": "over Rashee Rice +4.73",
+  "evidence": [
+   "kalshi",
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 13,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-03T20:15-05:00",
+  "reverses": "92f26a78"
  }
 ]

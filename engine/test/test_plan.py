@@ -1021,6 +1021,36 @@ case('loader: a live team-page score overlays a matchup row still showing the ki
      and abs(_fl24.game_frac(_m24[0]['game']) - 0.6931) < 0.01 and _m24[0]['pulled_at'] == 't1', str(_m24[0]))
 case('loader: finals and unplayed games are left as the matchup page has them', _m24[1]['pulled_at'] == 't0' and _m24[2]['fan_pts'] == '–')
 
+
+# ---------------------------------------------------------------- 25. a team DEFENSE's playoff schedule ranks LOW opponent totals first (12-01: the stash list led with Miami)
+from lib import windows as WN25
+_w25 = WN25.Windows()
+_v25 = {t: _w25.env(t, WN25.PLAY, idp=True) for t in _w25.teams}
+_v25 = {t: v for t, v in _v25.items() if v is not None}
+if _v25:
+    _lo25, _hi25 = min(_v25, key=_v25.get), max(_v25, key=_v25.get)
+    case('windows: the defense facing the lowest opponent totals in weeks 15-17 ranks #1', _w25.def_rank(_lo25)[0] == 1, (_lo25, _w25.def_rank(_lo25)))
+    case('windows: ...and the one facing the highest ranks last', _w25.def_rank(_hi25)[0] == _w25.def_rank(_hi25)[1], (_hi25, _w25.def_rank(_hi25)))
+    case('run: the playoff stash list ranks DEF with def_rank', "WNd.def_rank(c['tm'], WN.PLAY) if fam == 'DEF'" in open('/home/claude/bsb2/ff.py').read())
+
+
+# ---------------------------------------------------------------- 26. a registry hold that names a league holds in that league only (12-01: Steelers, HH hold / BSB spare)
+_src26w, _src26g = open('/home/claude/bsb2/lib/wire.py').read(), open('/home/claude/bsb2/lib/gate.py').read()
+case('registry: wire scopes hold / drop_ok entries to the league they name', "v.get('league') != self.league" in _src26w)
+from lib import gate as G26
+_sv26 = dict(G26.ROLES.get('hold') or {})
+try:
+    G26.ROLES.setdefault('hold', {})['zz leaguehold'] = dict(why='hold (test)', call='HOLD (test)', league='HH')
+    def _blk26(lg):
+        r = G26.check('drop', 'drop Zz Leaguehold', player='Zz Leaguehold', designation='none', horizon='season', sources=['sleeper', 'market'], value=120.0, pos='WR',
+                      pulled=C.today().isoformat(), league=lg)
+        return any(g.startswith('G11') and s_ == 'BLOCK' and 'HOLD ON RECORD' in m for g, s_, m in r.checks)
+    _hh26, _bsb26 = _blk26('HH'), _blk26('BSB')
+finally:
+    G26.ROLES['hold'] = _sv26
+case('gate: an HH-only hold blocks the drop in HH', _hh26)
+case('gate: ...and does not block it in BSB', not _bsb26)
+
 print('=' * 88)
 print(f'{total - bad}/{total} behaved as required.' + ('  PLANNER IS SOUND.' if not bad else '  PLANNER FAILED.'))
 sys.exit(1 if bad else 0)
