@@ -1051,6 +1051,31 @@ finally:
 case('gate: an HH-only hold blocks the drop in HH', _hh26)
 case('gate: ...and does not block it in BSB', not _bsb26)
 
+
+# ---------------------------------------------------------------- 27. PLAYOFF-FIRST once the team is in (Caleb 12-02: "one and done ... every bit of strategy should be towards maximizing those weeks")
+class _F27: pass
+def _ww27(week, q, pb, lev=None, rest=None):
+    f_ = _F27(); f_.week = week; f_.p_playoffs = q; f_.rest_weeks = list(rest if rest is not None else range(week + 2, 18))
+    if pb is not None: f_.p_bye = pb; f_.bye_leverage = lev
+    o_ = PL.Objective.__new__(PL.Objective); o_.f = f_
+    return o_.week_weights()
+case('playoff-first: not clinched -> the older objective (no week weights)', _ww27(13, 0.90, 0.5) is None)
+case('playoff-first: clinched but no bye read -> the older objective', _ww27(13, 1.0, None) is None)
+_bye27 = _ww27(13, 1.0, 1.0, 0.0)
+case('playoff-first: with the bye locked, week 15 carries no weight and week 16 the full round', _bye27 is not None and _bye27[15] == 0 and abs(_bye27[16] - PL.W_ROUND) < 1e-6
+     and abs(_bye27[17] - PL.W_ROUND * PL.P_ADVANCE) < 1e-6, _bye27)
+case('playoff-first: ...and what is left of the regular season is worth the seed floor only', _bye27 is not None and _bye27[13] == PL.SEED_FLOOR and _bye27[14] == PL.SEED_FLOOR, _bye27)
+_nb27 = _ww27(13, 1.0, 0.0)
+case('playoff-first: no bye (eight-team bracket) -> week 15 is the full round, each later round discounted', _nb27 is not None and abs(_nb27[15] - PL.W_ROUND) < 1e-6
+     and abs(_nb27[16] - PL.W_ROUND * PL.P_ADVANCE) < 1e-6 and abs(_nb27[17] - PL.W_ROUND * PL.P_ADVANCE ** 2) < 1e-6, _nb27)
+_lev27 = _ww27(13, 1.0, 0.6, 0.5)
+case('playoff-first: a live bye race keeps the regular season in play (weight = SEED_K x the win/lose swing)', _lev27 is not None and abs(_lev27[13] - PL.SEED_K * 0.5) < 1e-6
+     and abs(_lev27[15] - PL.W_ROUND * 0.4) < 1e-6, _lev27)
+_in27 = _ww27(16, 1.0, 1.0, None, rest=[])
+case('playoff-first: alive in week 16 -> this week is certain, the final discounted once', _in27 is not None and abs(_in27[16] - PL.W_ROUND) < 1e-6 and abs(_in27[17] - PL.W_ROUND * PL.P_ADVANCE) < 1e-6, _in27)
+from lib import leagues as LG27
+case('leagues: BSB seeds 1-2 have a bye, Heritage House has none', LG27.BSB.bye_seeds == 2 and LG27.HH.bye_seeds == 0)
+
 print('=' * 88)
 print(f'{total - bad}/{total} behaved as required.' + ('  PLANNER IS SOUND.' if not bad else '  PLANNER FAILED.'))
 sys.exit(1 if bad else 0)

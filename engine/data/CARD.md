@@ -1,17 +1,15 @@
 # Lineup Card — week 13
 
-_Wed Dec 2, 11:45 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Thu Dec 3, 12:28 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
-- HH: **Add Cairo Santos** · drop Brandon Aubrey — Tuesday Dec 8, after this week's games
-- HH: **Add AJ Barner** · drop Nick Cross — before kickoff Sun Dec 6, 1:00 pm ET
-- HH: **Start Blake Corum at W/R** over Rashee Rice — before kickoff Thu Dec 3, 8:15 pm ET
-- HH: **Start Jalen Ramsey at DB** — before kickoff Sun Dec 6, 8:20 pm ET
+- HH: **Start Blake Corum at RB** over Rashee Rice — before kickoff Thu Dec 3, 8:15 pm ET
+- HH: **Start Jalen Ramsey at DB** over Nick Cross _(provisional)_ — before kickoff Sun Dec 6, 1:00 pm ET
 
 ## BSB — OVERKILL
 
-19-5-0, 1st, PF — · projected 151 · 71% to beat WINdianapolis · 81% vs the league median
+19-5-0, 1st, PF — · projected 147 · 69% to beat WINdianapolis · 77% vs the league median
 - Q/D: Josh Jacobs
 - Next lock: Sun Dec 6, 1:00 pm ET — 4 starters
 
@@ -20,83 +18,83 @@ _Wed Dec 2, 11:45 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 - DEF: Vikings
 - K: Tyler Bass
 - QB: Sam Darnold
-- RB1: Josh Jacobs
-- RB2: James Cook III
+- RB1: James Cook III
+- RB2: Josh Jacobs
 - TE: Isaiah Likely
 - W/R/T: Sam LaPorta
-- WR1: Drake London
-- WR2: Jaxon Smith-Njigba
+- WR1: Jaxon Smith-Njigba
+- WR2: Drake London
 - WR3: Makai Lemon
 
 </details>
 
 ## HH — Tecmo Bowlers
 
-10-2-0, 1st, PF — · projected 303 · 66% to beat JETS
+10-2-0, 1st, PF — · projected 305 · 66% to beat JETS
 - Q/D: Cooper DeJean
 - Next lock: Thu Dec 3, 8:15 pm ET — Rashee Rice
 
 <details><summary>Lineup after the moves</summary>
 
 - CB: Cooper DeJean
-- D: Carson Schwesinger
+- D: Foyesade Oluokun
 - DB: Jalen Ramsey
 - DEF: Texans
 - DL: T.J. Watt
 - K: Brandon Aubrey
-- LB: Foyesade Oluokun
+- LB: Carson Schwesinger
 - Q/W/R/T: Dak Prescott
 - QB: Jared Goff
-- RB: Jaylen Warren
+- RB: Blake Corum
 - S: Budda Baker
 - TE: Trey McBride
-- W/R: Blake Corum
-- W/R/T: Drake London
+- W/R: Drake London
+- W/R/T: Jaylen Warren
 - WR: Ja'Marr Chase
 
 </details>
 
-<details><summary>BSB: considered, not moves (17)</summary>
+<details><summary>BSB: considered, not moves (16)</summary>
 
-- Detroit Lions: G15: dropped by Rayland on 2026-11-25 — a manager let a 102-point role go after his last game; find out why before claiming (a verified role is a registry add_y
-- Baker Mayfield: J +0.05 < 3.0 at its best spot (49ers) — J +0.05 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs)
-- Cade Otton: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 7.1 under your weakest 11.5
-- Dalton Schultz: J -0.66 < 3.0 at its best spot (49ers) — J -0.66 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs)
-- Gunnar Helm: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 5.9 under your weakest 11.5
-- Hunter Henry: J -0.67 < 3.0 at its best spot (49ers) — J -0.67 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs)
-- Jason Sanders: J -0.29 < 3.0 at its best spot (49ers) — J -0.29 = 1.0x+0.00 (wk W) + 0.8x+0.64 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs)
+- Cade Otton: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 7.5 under your weakest 11.7
+- Dalton Schultz: J -0.66 < 3.0 at its best spot (49ers) — J -0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00
+- Gunnar Helm: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 6.0 under your weakest 11.7
+- Hunter Henry: J -0.66 < 3.0 at its best spot (49ers) — J -0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00
+- Jason Sanders: J -0.45 < 3.0 at its best spot (Tyler Bass) — J -0.45 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.64 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x
 - Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
-- Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 6.6
+- Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 6.3
 - Malik Washington: you dropped him in BSB on 2026-12-01 (<= 7 days, either league)
-- Mason Taylor: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 0.0 under your weakest 11.5
-- Michael Pittman Jr.: J -0.51 < 3.0 at its best spot (DeMario Douglas) — J -0.51 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P
+- Mason Taylor: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 0.0 under your weakest 11.7
+- Pat Freiermuth: G15: dropped by WINdianapolis on 2026-11-27 — a manager let a 134-point role go after his last game; find out why before claiming (a verified role is a registry
+- Rachaad White: G15: dropped by Short Bus on 2026-11-26 — a manager let a 150-point role go after his last game; find out why before claiming (a verified role is a registry add
+- Romeo Doubs: J +1.59 < 3.0 at its best spot (DeMario Douglas) — J +1.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.79 (wk 14) + 0.04x+0.79 (wk 15) + 1.49x+0.79 (wk 16) + 
 
 </details>
 
-<details><summary>HH: considered, not moves (39)</summary>
+<details><summary>HH: considered, not moves (41)</summary>
 
-- Green Bay Packers: J -1.15 < 3.0 at its best spot (Nick Cross) — J -1.15 = 1.0x+1.16 (wk W) + 0.8x-0.72 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(play
-- Philadelphia Eagles: J -0.51 < 3.0 at its best spot (Nick Cross) — J -0.51 = 1.0x+1.32 (wk W) + 0.8x-0.13 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(play
+- Green Bay Packers: J -1.66 < 3.0 at its best spot (Nick Cross) — J -1.66 = playoff-first: 0.10x+1.03 (wk 13) + 0.10x-0.32 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x
+- Philadelphia Eagles: J -1.56 < 3.0 at its best spot (Nick Cross) — J -1.56 = playoff-first: 0.10x+1.35 (wk 13) + 0.10x+0.29 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x
+- AJ Barner: J -0.85 < 3.0 at its best spot (Nick Cross) — J -0.85 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+6.96 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x
 - Cade Otton: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.0 under your weakest 10.8
-- Cameron Dicker: jointly with the rest of the plan it adds only J -4.35 (< 3.0) — J -4.35 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00
-- Chimere Dike: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 10.0 under your weakest 10.8
-- Courtland Sutton: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.6 under your weakest 10.8
-- Dalton Schultz: jointly with the rest of the plan it adds only J -3.39 (< 3.0) — J -3.39 = 1.0x+0.00 (wk W) + 0.8x+0.57 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00
-- Darren Waller: its best spot (Nick Cross) went to AJ Barner at higher value
-- Devaughn Vele: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.1 under your weakest 10.8
-- Gunnar Helm: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Jacory Croskey-Merritt: J -2.39 < 3.0 at its best spot (Nick Cross) — J -2.39 = 1.0x+0.00 (wk W) + 0.8x-1.28 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(play
+- Cairo Santos: J -0.28 < 3.0 at its best spot (Brandon Aubrey) — J -0.28 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.23 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
+- Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.5 under your weakest 10.7
+- Cameron Dicker: J -0.28 < 3.0 at its best spot (Brandon Aubrey) — J -0.28 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.25 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
+- Chimere Dike: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 10.1 under your weakest 10.7
+- Courtland Sutton: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.8 under your weakest 10.7
+- Dalton Schultz: J -0.79 < 3.0 at its best spot (Nick Cross) — J -0.79 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+7.59 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x
+- Darren Waller: J -0.88 < 3.0 at its best spot (Nick Cross) — J -0.88 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+6.61 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x
+- Devaughn Vele: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.4 under your weakest 10.7
 
 </details>
 
 <details><summary>Flags</summary>
 
 - 3 DEFs rostered (Vikings, 49ers, Steelers) for one DEF slot — the spare is 49ers (8.2/g over 10 games); the DEF1 is Vikings (11.0/g over 10 games, registry hold); a third unit is a dead roster spot — any add may take the spare
-- Josh Jacobs is Q at RB2 — if he is out, Austin Ekeler (7.5) takes the slot; decide before Sun Dec 6, 1:00 pm ET
+- Josh Jacobs is Q at RB2 — if he is out, MarShawn Lloyd (2.1) takes the slot; decide before Sun Dec 6, 1:00 pm ET
 - 2 DEFs rostered — second one is a HOLD in a capped league: Texans (registry hold); Steelers (registry hold)
-- Cooper DeJean is Q at CB — if he is out, Jalen Ramsey (15.7) takes the slot; decide before Sun Dec 6, 4:05 pm ET
+- Cooper DeJean is Q at CB — if he is out, Jalen Ramsey (15.6) takes the slot; decide before Sun Dec 6, 4:05 pm ET
 
 </details>
 
-_Engine stamp Wed Dec 2, 11:45 am ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Thu Dec 3, 12:28 am ET. The HTML card is the full record; this page is the private, phone-readable twin._

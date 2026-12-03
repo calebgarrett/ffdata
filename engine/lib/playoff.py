@@ -130,10 +130,13 @@ def simulate(state, strengths_, week, opp=None, seed=11, boost=0.0, n=N):
     made = rank < cfg.playoff_teams
     top = rank < max(1, cfg.playoff_teams // 2)          # the top half of the bracket: the seed worth having
     p = {o: float(made[:, i].mean()) for o, i in idx.items()}
+    nb = int(getattr(cfg, 'bye_seeds', 0) or 0)
+    bye = rank < nb
     p_top = {o: float(top[:, i].mean()) for o, i in idx.items()}
     res = dict(p=p, mine=p[state.me], p_top=p_top, mine_top=p_top[state.me], top_k=max(1, cfg.playoff_teams // 2), n=n, weeks=weeks, playoff_teams=cfg.playoff_teams,
                wins_now={o: float(W0[i]) for o, i in idx.items()}, pf_now={o: float(PF0[i]) for o, i in idx.items()},
                strength={o: float(mean[i, 0]) for o, i in idx.items()})
+    res['bye_seeds'] = nb; res['mine_bye'] = float(bye[:, me].mean()) if nb else 0.0
     if my_first is not None:
         won = my_first >= 1.0; lost = my_first <= 0.0
         res['p_win'] = float(made[won, me].mean()) if won.any() else None
@@ -142,6 +145,10 @@ def simulate(state, strengths_, week, opp=None, seed=11, boost=0.0, n=N):
         res['top_win'] = float(top[won, me].mean()) if won.any() else None
         res['top_loss'] = float(top[lost, me].mean()) if lost.any() else None
         res['top_leverage'] = (res['top_win'] - res['top_loss']) if res['top_win'] is not None and res['top_loss'] is not None else None
+        if nb:
+            res['bye_win'] = float(bye[won, me].mean()) if won.any() else None
+            res['bye_loss'] = float(bye[lost, me].mean()) if lost.any() else None
+            res['bye_leverage'] = (res['bye_win'] - res['bye_loss']) if res['bye_win'] is not None and res['bye_loss'] is not None else None
     return res
 
 def evaluate(state, proj, week, opp=None, season=None, windows=None):
@@ -164,6 +171,11 @@ def fmt(res, league):
          + (f" · win {res['p_win']:.0%} / lose {res['p_loss']:.0%} → {g} is worth {res['leverage']:+.0%}" if res.get('leverage') is not None else '')
          + f" · +5 pts/week of roster strength → {res['p_plus5']:.0%}"]
     L.append(f"  top-{res['top_k']} seed: {res['mine_top']:.0%}" + (f" · win {res['top_win']:.0%} / lose {res['top_loss']:.0%} → {res['top_leverage']:+.0%}" if res.get('top_leverage') is not None else '') + f" · +5/wk → {res['top_plus5']:.0%}")
+    if res.get('bye_seeds'):
+        L.append(f"  first-round bye (top-{res['bye_seeds']} seed, sits out week 15): {res['mine_bye']:.0%}"
+                 + (f" · win {res['bye_win']:.0%} / lose {res['bye_loss']:.0%} → {res['bye_leverage']:+.0%}" if res.get('bye_leverage') is not None else ''))
+    else:
+        L.append(f"  no byes in this league: all {res['playoff_teams']} playoff teams play week 15")
     L.append('  ' + res['note'])
     L.append(f"  {'playoffs':>8} {'top-'+str(res['top_k']):>6}  team                        wins    PF     strength")
     for r in res['race']:

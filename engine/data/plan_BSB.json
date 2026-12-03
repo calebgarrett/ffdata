@@ -52,30 +52,30 @@
    "DEF": "DST:MIN",
    "K": "tyler bass",
    "QB": "sam darnold",
-   "RB1": "josh jacobs",
-   "RB2": "james cook",
+   "RB1": "james cook",
+   "RB2": "josh jacobs",
    "TE": "isaiah likely",
    "W/R/T": "sam laporta",
-   "WR1": "drake london",
-   "WR2": "jaxon smith njigba",
+   "WR1": "jaxon smith njigba",
+   "WR2": "drake london",
    "WR3": "makai lemon"
   },
-  "optimal_before_moves": 151.33,
+  "optimal_before_moves": 146.95,
   "slots": {
    "DEF": "Vikings",
    "K": "Tyler Bass",
    "QB": "Sam Darnold",
-   "RB1": "Josh Jacobs",
-   "RB2": "James Cook III",
+   "RB1": "James Cook III",
+   "RB2": "Josh Jacobs",
    "TE": "Isaiah Likely",
    "W/R/T": "Sam LaPorta",
-   "WR1": "Drake London",
-   "WR2": "Jaxon Smith-Njigba",
+   "WR1": "Jaxon Smith-Njigba",
+   "WR2": "Drake London",
    "WR3": "Makai Lemon"
   },
-  "total": 151.33
+  "total": 146.95
  },
- "made": "2026-12-02T11:45-05:00",
+ "made": "2026-12-03T00:28-05:00",
  "mechanics": [
   {
    "rule": "A never-rostered free agent is free until his game kicks off",
@@ -118,36 +118,18 @@
  "rejected": [
   {
    "J": null,
-   "key": "DST:DET",
-   "name": "Detroit Lions",
-   "reason": "G15: dropped by Rayland on 2026-11-25 \u2014 a manager let a 102-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)",
-   "reasons": [
-    "week-14 DEF stream: Detroit Lions 6.9 vs your best 6.5 (W line re-scored on the week-14 opponent implied total 20.0)"
-   ]
-  },
-  {
-   "J": 0.047,
-   "key": "baker mayfield",
-   "name": "Baker Mayfield",
-   "reason": "J +0.05 < 3.0 at its best spot (49ers) \u2014 J +0.05 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+8.39 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
-   "reasons": [
-    "registry add_yes (priority 2): BSB QB2 (Caleb 10-24: \"given how important QB is, is it not worth keeping a backup?\"). Ins"
-   ]
-  },
-  {
-   "J": null,
    "key": "cade otton",
    "name": "Cade Otton",
-   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 7.1 under your weakest 11.5",
+   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 7.5 under your weakest 11.7",
    "reasons": [
-    "breakout tier B: 83% snaps, 17% targets, 16% air yds; no market line yet (Sleeper receiving yds 30)"
+    "breakout tier B: 83% snaps, 17% targets, 16% air yds; Kalshi receiving yds 34 vs Sleeper 30 (+13%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
-   "J": -0.663,
+   "J": -0.656,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "J -0.66 < 3.0 at its best spot (49ers) \u2014 J -0.66 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.29 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.66 < 3.0 at its best spot (49ers) \u2014 J -0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+1.36 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Dalton Schultz 8.7/wk rest-of-season vs your weakest bench player 2.4 (10-game realized 8.6/g blended with preseason 8.8/wk (6-game prior))"
    ]
@@ -156,25 +138,25 @@
    "J": null,
    "key": "gunnar helm",
    "name": "Gunnar Helm",
-   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 5.9 under your weakest 11.5",
+   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 6.0 under your weakest 11.7",
    "reasons": [
-    "breakout tier B: 86% snaps, 11% targets, 17% air yds; Kalshi receiving yds 24 vs Sleeper 22 (+10%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 86% snaps, 11% targets, 17% air yds; Kalshi receiving yds 24 vs Sleeper 22 (+12%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
-   "J": -0.665,
+   "J": -0.657,
    "key": "hunter henry",
    "name": "Hunter Henry",
-   "reason": "J -0.67 < 3.0 at its best spot (49ers) \u2014 J -0.67 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.27 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.66 < 3.0 at its best spot (49ers) \u2014 J -0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+1.35 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Hunter Henry 8.8/wk rest-of-season vs your weakest bench player 2.4 (10-game realized 8.8/g blended with preseason 8.8/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.291,
+   "J": -0.447,
    "key": "jason sanders",
    "name": "Jason Sanders",
-   "reason": "J -0.29 < 3.0 at its best spot (49ers) \u2014 J -0.29 = 1.0x+0.00 (wk W) + 0.8x+0.64 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+0.00 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
+   "reason": "J -0.45 < 3.0 at its best spot (Tyler Bass) \u2014 J -0.45 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.64 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn",
    "reasons": [
     "week-14 K stream: Jason Sanders 10.4 vs your best 9.7 (rest-of-season per-week (no week-14 projection on disk \u2014 approximation))"
    ]
@@ -192,7 +174,7 @@
    "J": null,
    "key": "mack hollins",
    "name": "Mack Hollins",
-   "reason": "sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 6.6",
+   "reason": "sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 6.3",
    "reasons": [
     "breakout tier B: 77% snaps, 14% targets, 39% air yds; no market line yet, and no Sleeper line either"
    ]
@@ -210,18 +192,9 @@
    "J": null,
    "key": "mason taylor",
    "name": "Mason Taylor",
-   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 0.0 under your weakest 11.5",
+   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 0.0 under your weakest 11.7",
    "reasons": [
     "breakout tier B: 78% snaps, 14% targets, 21% air yds; no market line yet, and no Sleeper line either; held (wk11: 83% snaps, 10% targets, 23% air yds)"
-   ]
-  },
-  {
-   "J": -0.512,
-   "key": "mike pittman",
-   "name": "Michael Pittman Jr.",
-   "reason": "J -0.51 < 3.0 at its best spot (DeMario Douglas) \u2014 J -0.51 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x-0.12 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
-   "reasons": [
-    "depth: Michael Pittman Jr. 8.1/wk rest-of-season vs your weakest bench WR 2.4 (3-game realized 2.9/g blended with preseason 10.7/wk (6-game prior))"
    ]
   },
   {
@@ -243,30 +216,48 @@
    ]
   },
   {
-   "J": 2.406,
+   "J": 1.592,
    "key": "romeo doubs",
    "name": "Romeo Doubs",
-   "reason": "J +2.41 < 3.0 at its best spot (DeMario Douglas) \u2014 J +2.41 = 1.0x+0.00 (wk W) + 0.8x+1.29 (W+1) + 0.8x+1.29 (rest, mean of wks 15-17) + 0.60x+1.29 (wks 15-17, P(playoffs) 100%) + 0.1x+0.76 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +1.59 < 3.0 at its best spot (DeMario Douglas) \u2014 J +1.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.79 (wk 14) + 0.04x+0.79 (wk 15) + 1.49x+0.79 (wk 16) + 0.89x+0.79 (wk 17) + 0.1x+0.99 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Romeo Doubs 10.5/wk rest-of-season vs your weakest bench WR 2.4 (5-game realized 11.6/g blended with preseason 9.6/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.672,
+   "J": -0.719,
    "key": "simi fehoko",
    "name": "Simi Fehoko",
-   "reason": "J -0.67 < 3.0 at its best spot (49ers) \u2014 J -0.67 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+1.20 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.72 < 3.0 at its best spot (49ers) \u2014 J -0.72 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+0.73 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "breakout tier B: 92% snaps, 26% targets, 38% air yds; no market line yet (Sleeper receiving yds 32)"
+   ]
+  },
+  {
+   "J": null,
+   "key": "spencer shrader",
+   "name": "Spencer Shrader",
+   "reason": "G15: dropped by Sycawhores on 2026-12-02 \u2014 a manager let a 145-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)",
+   "reasons": [
+    "week-14 K stream: Spencer Shrader 11.3 vs your best 9.7 (rest-of-season per-week (no week-14 projection on disk \u2014 approximation))"
    ]
   },
   {
    "J": -0.582,
    "key": "ty tracy",
    "name": "Tyrone Tracy Jr.",
-   "reason": "J -0.58 < 3.0 at its best spot (49ers) \u2014 J -0.58 = 1.0x+0.00 (wk W) + 0.8x+0.00 (W+1) + 0.8x+0.00 (rest, mean of wks 15-17) + 0.60x+0.00 (wks 15-17, P(playoffs) 100%) + 0.1x+2.11 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.58 < 3.0 at its best spot (49ers) \u2014 J -0.58 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.04x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+2.11 (bench boom) + 0.2x-1.46 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Tyrone Tracy Jr. 5.4/wk rest-of-season vs your weakest bench RB 2.4 (6-game realized 5.4/g blended with preseason 5.3/wk (6-game prior))"
+   ]
+  },
+  {
+   "J": null,
+   "key": "xavier worthy",
+   "name": "Xavier Worthy",
+   "reason": "G15: dropped by FWU on 2026-12-02 \u2014 a manager let a 163-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)",
+   "reasons": [
+    "depth: Xavier Worthy 8.2/wk rest-of-season vs your weakest bench WR 2.4 (10-game realized 7.4/g blended with preseason 9.6/wk (6-game prior))"
    ]
   }
  ],
@@ -351,9 +342,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 151.14244394318945,
+  "mean": 146.81427307085184,
   "note": "sampled on the planner's final lineup",
-  "p_med": 0.8143333333333334,
-  "p_opp": 0.7091666666666666
+  "p_med": 0.7758333333333334,
+  "p_opp": 0.6931666666666667
  }
 }

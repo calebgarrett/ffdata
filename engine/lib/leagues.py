@@ -27,6 +27,7 @@ BSB = League(
     base={'RB1':'RB','RB2':'RB','WR1':'WR','WR2':'WR','WR3':'WR'},
     bench=8, ir_slots=0, acq_cap=None, fab=100,
     waivers='Wednesday morning', playoff_teams=6, playoff_weeks=(15,16,17),
+    bye_seeds=2,                 # six teams over three weeks: seeds 1 and 2 sit out week 15 (12-02)
     # Yahoo 'vs Median' is ON (seen 09-17 on the team page: 'Loss Week 1 vs Median',
     # record 0-2-0 after one week). Two results a week: head-to-head AND vs the
     # league median score. Half the record is pure scoring, no matchup luck.
@@ -58,6 +59,7 @@ HH = League(
     bench=8, ir_slots=3, acq_cap=7, fab=None,
     waivers='1-day, rolling by standings; free agents available immediately',
     playoff_teams=8, playoff_weeks=(15,16,17),
+    bye_seeds=0,                 # eight teams over three weeks: nobody has a bye (league profile)
     ppr=0.9, pass_yd=50.0, pass_td=5, pass_int=-1.5, rush_yd=20.0, rush_td=5,
     rec_yd=12.0, rec_td=5, fum=-1, two_pt=2,
     pass_att=0.15, pass_cmp=0.7, pass_inc=-0.1, sack_taken=-0.25, pick_six=-2.5,

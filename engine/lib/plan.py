@@ -74,6 +74,19 @@ W_NOW, W_NEXT, W_REST, W_BOOM = 1.0, 0.8, 0.8, 0.1
 K_DEPTH = 0.2                     # per point/wk of rest-of-season value a cut BENCH player carried (depth lost, 10-18)
 W_PLAY = 0.6                      # x P(playoffs): extra weight on weeks 15-17 — a team that is in only wins by being strongest THEN (10-18)
 PLAYOFF_WEEKS = (15, 16, 17)
+# PLAYOFF-FIRST (Caleb, 12-02: "every roster move should be supporting our playoffs chances right
+# now because it's one and done ... every bit of strategy should be towards maximizing those weeks").
+# Once the team is IN (P(playoffs) >= CLINCH_P) a roster move is judged on the weeks it can lose the
+# title in, each weighted by the chance of playing it: a round you are sure to play counts W_ROUND,
+# later rounds are discounted by P_ADVANCE per round already survived, and a first-round bye removes
+# week 15. What is left of the regular season is worth only what it does to the seed: SEED_K x the
+# win/lose swing in P(bye), never below SEED_FLOOR (a full lineup is still worth fielding).
+# Lineups are not roster moves: every week's start/sit is still set to win that week.
+CLINCH_P = 0.995
+W_ROUND = 1.5
+P_ADVANCE = 0.6
+SEED_K = 0.67
+SEED_FLOOR = 0.10
 K_ACQ = {'HH': 1.0, 'BSB': 0.0}
 K_FAB = 0.1                       # per dollar that eats into the FAB reserve (rules.fab_reserve)
 K_FAB_TIE = 0.01                  # per dollar above it: a tie-break, not a cost
@@ -609,6 +622,31 @@ class Objective:
             tot += INS_P_MISS * max(0.0, v - repl)
         return tot
 
+    def week_weights(self):
+        """{week: weight} for the playoff-first objective, or None while the team is not clinched
+        (or the run did not say whether there is a bye — tests of the older objective)."""
+        f = self.f
+        q = float(getattr(f, 'p_playoffs', 0.0) or 0.0)
+        pb = getattr(f, 'p_bye', None)
+        if q < CLINCH_P or pb is None: return None
+        pb = float(pb); first = PLAYOFF_WEEKS[0]
+        if f.week <= first:
+            r = {first: 1.0 - pb}
+            nxt = pb + (1.0 - pb) * P_ADVANCE
+        else:
+            r = {}; nxt = 1.0                                              # alive in a later round: this week is certain
+        for t in PLAYOFF_WEEKS[1:]:
+            if t < f.week: continue
+            if t == f.week: r[t] = 1.0; nxt = P_ADVANCE; continue
+            r[t] = nxt; nxt *= P_ADVANCE
+        lev = getattr(f, 'bye_leverage', None)
+        seed_w = max(SEED_FLOOR, min(1.0, SEED_K * abs(float(lev)))) if lev is not None else SEED_FLOOR
+        out = {}
+        for t in [f.week, f.week + 1] + list(f.rest_weeks or []):
+            if t > PLAYOFF_WEEKS[-1]: continue
+            out[t] = round(W_ROUND * r.get(t, 0.0), 3) if t in PLAYOFF_WEEKS else round(seed_w, 3)
+        return out
+
     def terms(self, changes, costs):
         """J and its terms for a set of changes against the current roster."""
         f = self.f
@@ -651,9 +689,18 @@ class Objective:
         acq = costs.get('acq', 0); bid = costs.get('bid', 0) or 0; txn = costs.get('txn', 0)
         pen_fab = self.mech.fab_cost(bid) if getattr(self, 'mech', None) is not None else K_FAB * bid
         pen_acq = K_ACQ.get(f.league, 0.0) * acq * RU.acq_price(f.now, getattr(f, 'acq_left', None))
-        J = (W_NOW * dW + W_NEXT * dW1 + W_REST * dR + W_PLAY * q * dP + W_BOOM * dB + K_DEPTH * dDepth + dIns
-             - pen_acq - pen_fab - K_CHURN * txn)
-        return dict(J=round(J, 3), dS_W=round(dW, 3), dS_W1=round(dW1, 3), dS_rest=round(dR, 3), dS_play=round(dP, 3), p_playoffs=round(q, 2),
+        ww = self.week_weights()
+        by_week = None
+        if ww is not None:
+            dmap = {W: dW, W1: dW1}
+            dmap.update({t: r for t, r in zip(f.rest_weeks, rest)})
+            by_week = [(t, ww[t], round(dmap.get(t, 0.0), 3)) for t in sorted(ww)]
+            J = (sum(w * d for _, w, d in by_week) + W_BOOM * dB + K_DEPTH * dDepth + dIns
+                 - pen_acq - pen_fab - K_CHURN * txn)
+        else:
+            J = (W_NOW * dW + W_NEXT * dW1 + W_REST * dR + W_PLAY * q * dP + W_BOOM * dB + K_DEPTH * dDepth + dIns
+                 - pen_acq - pen_fab - K_CHURN * txn)
+        return dict(J=round(J, 3), by_week=by_week, dS_W=round(dW, 3), dS_W1=round(dW1, 3), dS_rest=round(dR, 3), dS_play=round(dP, 3), p_playoffs=round(q, 2),
                     d_boom=round(dB, 3), d_depth=round(dDepth, 3), d_ins=round(dIns, 3),
                     acq=acq, bid=bid, txn=txn,
                     pen_acq=round(pen_acq, 3), pen_fab=round(pen_fab, 3), pen_churn=round(K_CHURN * txn, 3),
@@ -661,8 +708,12 @@ class Objective:
 
 
 def fmt_terms(t):
-    return (f"J {t['J']:+.2f} = {W_NOW:.1f}x{t['dS_W']:+.2f} (wk W) + {W_NEXT:.1f}x{t['dS_W1']:+.2f} (W+1) + {W_REST:.1f}x{t['dS_rest']:+.2f} (rest, mean of wks {t['rest_weeks']})"
-            + (f" + {W_PLAY * t.get('p_playoffs', 0):.2f}x{t.get('dS_play', 0.0):+.2f} (wks 15-17, P(playoffs) {t.get('p_playoffs', 0):.0%})" if t.get('p_playoffs') else '')
+    if t.get('by_week'):
+        head = (f"J {t['J']:+.2f} = playoff-first: " + ' + '.join(f"{w:.2f}x{d:+.2f} (wk {wk})" for wk, w, d in t['by_week']))
+    else:
+        head = (f"J {t['J']:+.2f} = {W_NOW:.1f}x{t['dS_W']:+.2f} (wk W) + {W_NEXT:.1f}x{t['dS_W1']:+.2f} (W+1) + {W_REST:.1f}x{t['dS_rest']:+.2f} (rest, mean of wks {t['rest_weeks']})"
+                + (f" + {W_PLAY * t.get('p_playoffs', 0):.2f}x{t.get('dS_play', 0.0):+.2f} (wks 15-17, P(playoffs) {t.get('p_playoffs', 0):.0%})" if t.get('p_playoffs') else ''))
+    return (head
             + f" + 0.1x{t['d_boom']:+.2f} (bench boom) + {K_DEPTH:.1f}x{t.get('d_depth', 0.0):+.2f} (depth)" + (f" + {t['d_ins']:+.2f} (QB2 insurance)" if t.get('d_ins') else '') + f" - {t['pen_acq']:.2f} acq - {t['pen_fab']:.2f} FAB(${t['bid'] or 0}) - {t['pen_churn']:.2f} churn")
 
 
@@ -819,6 +870,8 @@ def plan_facts(facts, ev=None):
     f = facts
     if ev.get('p_playoffs') is not None:
         f.p_playoffs = float(ev['p_playoffs'])
+    if ev.get('p_bye') is not None:
+        f.p_bye = float(ev['p_bye']); f.bye_leverage = ev.get('bye_leverage')
     mech = Mechanics(f)
     pool = SpotPool(f, mech)
     obj = Objective(f, mech)
@@ -1075,6 +1128,9 @@ def _marginals(f, obj, sel, pairs, live):
         part = obj.terms(rc, rcost)
         res[k] = {kk: (full[kk] if kk in ('p_playoffs', 'rest_weeks') else
                        round(full[kk] - part[kk], 3) if isinstance(full[kk], (int, float)) and not isinstance(full[kk], bool) else full[kk]) for kk in full}
+        if full.get('by_week') and part.get('by_week'):                    # the per-week terms are marginal too
+            pm = {t: d for t, _, d in part['by_week']}
+            res[k]['by_week'] = [(t, w, round(d - pm.get(t, 0.0), 3)) for t, w, d in full['by_week']]
     return res
 
 
@@ -1308,6 +1364,8 @@ def evidence_from_run(run, lg):
         ev['p_playoffs'] = float((po.get('p') or {}).get(R['state'].me, 0.0)) if po else None
     except Exception:
         ev['p_playoffs'] = None
+    if po:
+        ev['p_bye'] = float(po.get('mine_bye') or 0.0); ev['bye_leverage'] = po.get('bye_leverage')
     return ev
 
 
