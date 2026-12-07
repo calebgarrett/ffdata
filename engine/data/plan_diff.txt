@@ -1,28 +1,28 @@
-PLAN DIFF — week 13 — Sun Dec 6, 7:07 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
+PLAN DIFF — week 13 — Mon Dec 7, 3:52 am ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
 objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d_bench_boom - acq ({'HH': 1.0, 'BSB': 0.0}) - 0.1*bid - 0.5*txns; ship at J >= 3.0
 
 == BSB ================================================================================
   card Decide calls vs the plan:
     CARD ONLY stream: add Los Angeles Chargers (DEF), drop 49ers
-              planner: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn
+              planner: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 acq - 0.01 FAB($1) - 0.50 churn
   budgets: {"acq_used": 2, "acq_left": null, "acq_reset": null, "acq_reset_verified": null, "fab_left": 50, "ir_free": 0, "open_spots": 0}
-  final lineup week 13: 144.2 pts (optimal before moves 144.2) · P(beat opp) 84% · P(beat median) 86%
+  final lineup week 13: 139.3 pts (optimal before moves 139.3) · P(beat opp) 67% · P(beat median) 77%
   considered and rejected (19):
-    - Michael Pittman Jr.: J -0.56 < 3.0 at its best spot (Ryan Flournoy) — J -0.56 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-0.55 (bench boom) + 0.2x-0.00 (depth) - 0.00 a
+    - Michael Pittman Jr.: J -0.54 < 3.0 at its best spot (Ryan Flournoy) — J -0.54 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.34 (bench boom) + 0.2x-0.00 (depth) - 0.00 a
     - Simi Fehoko: best spot Ryan Flournoy: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Rachaad White: J -2.10 < 3.0 at its best spot (Ryan Flournoy) — J -2.10 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x+0.15 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
-    - Pat Freiermuth: J -2.12 < 3.0 at its best spot (Ryan Flournoy) — J -2.12 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-0.09 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
-    - Hunter Henry: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-0.21 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
-    - Dalton Schultz: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-0.33 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Pat Freiermuth: J -2.04 < 3.0 at its best spot (Ryan Flournoy) — J -2.04 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.73 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Rachaad White: J -2.10 < 3.0 at its best spot (Ryan Flournoy) — J -2.10 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.14 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Hunter Henry: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.21 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Dalton Schultz: J -2.19 < 3.0 at its best spot (Ryan Flournoy) — J -2.19 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.72 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
     - Cade Otton: best spot Ryan Flournoy: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jason Sanders: J -2.21 < 3.0 at its best spot (Ryan Flournoy) — J -2.21 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.56 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
-    - Los Angeles Chargers: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Jason Sanders: J -2.22 < 3.0 at its best spot (Ryan Flournoy) — J -2.22 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.55 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Los Angeles Chargers: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-1.53 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
     - Gunnar Helm: best spot Ryan Flournoy: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Kaleb Johnson: J -2.59 < 3.0 at its best spot (Ryan Flournoy) — J -2.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.89x+0.00 (wk 17) + 0.1x-0.99 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
-    - Chimere Dike: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.3
+    - Kaleb Johnson: J -2.59 < 3.0 at its best spot (Ryan Flournoy) — J -2.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.99 (bench boom) + 0.2x-8.04 (depth) - 0.00 a
+    - Chimere Dike: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.1
     - Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
     - Kenny Gainwell: G15: dropped by Short Bus on 2026-12-06 — a manager let a 151-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)
-    - Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.3
+    - Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.1
     - Malik Washington: you dropped him in BSB on 2026-12-01 (<= 7 days, either league)
     - Mason Taylor: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 0.0 under your weakest 5.3
     - Spencer Shrader: G15: dropped by Sycawhores on 2026-12-02 — a manager let a 145-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)
@@ -34,35 +34,37 @@ objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d
   card Decide calls vs the plan:
     CARD ONLY bye cover: add Riley Patterson (K), drop Brandon Aubrey (Tuesday)
               planner: not a planner candidate (no producer raised him)
+    CARD ONLY breakout B: add Omarion Hampton drop Jalen Ramsey
+              planner: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
   budgets: {"acq_used": 0, "acq_left": 7, "acq_reset": "2026-12-01T07:00-05:00", "acq_reset_verified": false, "fab_left": null, "ir_free": 2, "open_spots": 0}
-  final lineup week 13: 303.1 pts (optimal before moves 303.1) · P(beat opp) 3%
+  final lineup week 13: 299.1 pts (optimal before moves 299.1) · P(beat opp) 0%
   considered and rejected (42):
-    - Jason Sanders: J +2.94 < 3.0 at its best spot (Brandon Aubrey) — J +2.94 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+14.52 (wk 14) + 1.50x+0.74 (wk 15) + 0.90x+0.74 (wk 16) + 0.54x+0.74 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Ryan Fitzgerald: J +0.66 < 3.0 at its best spot (Brandon Aubrey) — J +0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.56 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Matt Gay: J +0.61 < 3.0 at its best spot (Brandon Aubrey) — J +0.61 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.07 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Cameron Dicker: J +0.54 < 3.0 at its best spot (Brandon Aubrey) — J +0.54 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Justin Tucker: J +0.50 < 3.0 at its best spot (Brandon Aubrey) — J +0.50 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.98 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Trey Smack: J +0.50 < 3.0 at its best spot (Brandon Aubrey) — J +0.50 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.97 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Cairo Santos: J +0.49 < 3.0 at its best spot (Brandon Aubrey) — J +0.49 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
-    - Jake Elliott: J +0.48 < 3.0 at its best spot (Brandon Aubrey) — J +0.48 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.85 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20
+    - Jason Sanders: J +2.15 < 3.0 at its best spot (Brandon Aubrey) — J +2.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+14.52 (wk 14) + 1.50x+0.75 (wk 15) + 0.90x+0.75 (wk 16) + 0.54x+0.75 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Ryan Fitzgerald: J -0.14 < 3.0 at its best spot (Brandon Aubrey) — J -0.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.56 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Matt Gay: J -0.19 < 3.0 at its best spot (Brandon Aubrey) — J -0.19 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.07 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Cameron Dicker: J -0.26 < 3.0 at its best spot (Brandon Aubrey) — J -0.26 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Justin Tucker: J -0.30 < 3.0 at its best spot (Brandon Aubrey) — J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.98 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Trey Smack: J -0.30 < 3.0 at its best spot (Brandon Aubrey) — J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.97 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Cairo Santos: J -0.30 < 3.0 at its best spot (Brandon Aubrey) — J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Jake Elliott: J -0.32 < 3.0 at its best spot (Brandon Aubrey) — J -0.32 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.85 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00
+    - Kyle Pitts Sr.: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Dalton Schultz: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - AJ Barner: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Pat Freiermuth: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Juwan Johnson: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Darren Waller: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Michael Mayer: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Mark Andrews: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
     - Gunnar Helm: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Cade Otton: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Mason Taylor: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
     - Chris Rodriguez Jr.: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Jacory Croskey-Merritt: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
     - Jordan Mason: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+    - Omarion Hampton: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
     - Aaron Jones Sr.: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Samaje Perine: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
-    - Will Shipley: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Emmett Johnson: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
-    - Dylan Sampson: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Jakobi Meyers: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
-    - Kyle Pitts Sr.: J -4.08 < 3.0 at its best spot (Jalen Ramsey) — J -4.08 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+7.25 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 ac
-    - Dalton Schultz: J -4.15 < 3.0 at its best spot (Jalen Ramsey) — J -4.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+6.49 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 ac
-    - AJ Barner: J -4.21 < 3.0 at its best spot (Jalen Ramsey) — J -4.21 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.93 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 ac
-    - Pat Freiermuth: J -4.24 < 3.0 at its best spot (Jalen Ramsey) — J -4.24 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.66 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 ac
-    - Juwan Johnson: J -4.25 < 3.0 at its best spot (Jalen Ramsey) — J -4.25 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.58 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 ac
-  not a clean drop: Dak Prescott (gate: G6-magnitude 37.14021884922365 below QB season bounds [60,600] —); Jaylen Warren (starter-level usage in his own right (67% snaps, 65% of RB touches)); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (starter-level usage in his own right (61% snaps, 50% of RB touches)); Blake Corum (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (registry HOLD — HOLD in Heritage House through the playoffs: the week-); Carson Schwesinger (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Kam Curl (his game is final / live — finished and live players never move)
+  not a clean drop: Dak Prescott (gate: G6-magnitude 37.22101809983216 below QB season bounds [60,600] —); Jaylen Warren (his game is final / live — finished and live players never move); Ja'Marr Chase (his game is final / live — finished and live players never move); Trey McBride (his game is final / live — finished and live players never move); Drake London (his game is final / live — finished and live players never move); Rashee Rice (his game is final / live — finished and live players never move); Jared Goff (his game is final / live — finished and live players never move); Rome Odunze (his game is final / live — finished and live players never move); Matthew Stafford (his game is final / live — finished and live players never move); Braelon Allen (starter-level usage in his own right (61% snaps, 50% of RB touches)); Blake Corum (his game is final / live — finished and live players never move); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (registry HOLD — HOLD in Heritage House through the playoffs: the week-); Carson Schwesinger (his game is final / live — finished and live players never move); Budda Baker (his game is final / live — finished and live players never move); T.J. Watt (his game is final / live — finished and live players never move); Foyesade Oluokun (his game is final / live — finished and live players never move); Cooper DeJean (his game is final / live — finished and live players never move); Nick Cross (his game is final / live — finished and live players never move); Myles Garrett (registry HOLD — HOLD, START when active); Jalen Ramsey (his game is final / live — finished and live players never move); Kam Curl (his game is final / live — finished and live players never move)
   UNVERIFIED mechanics: 7 acquisitions per week, counted from the most recent Tuesday 07:00 ET | A player dropped To Waivers sits on waivers 1 day | An O tag is IR-eligible | A benched player whose game is over cannot be dropped before the week rolls
 
 plan simulation (sanity check 11): clean — legal at every step, each spot once, budgets held

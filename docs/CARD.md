@@ -1,6 +1,6 @@
 # Lineup Card — week 13
 
-_Sun Dec 6, 7:07 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Mon Dec 7, 3:52 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
@@ -8,8 +8,8 @@ _Sun Dec 6, 7:07 pm ET. Decisions first; detail folded below. A PROVISIONAL call
 
 ## BSB — OVERKILL
 
-19-5-0, 1st, PF — · projected 144 · 84% to beat WINdianapolis · 86% vs the league median
-- Next lock: Mon Dec 7, 8:15 pm ET — Sam Darnold, Jaxon Smith-Njigba
+19-5-0, 1st, PF — · projected 139 · 67% to beat WINdianapolis · 77% vs the league median
+- Next lock: Mon Dec 7, 8:15 pm ET — Jaxon Smith-Njigba, Sam Darnold
 
 <details><summary>Lineup after the moves</summary>
 
@@ -28,9 +28,9 @@ _Sun Dec 6, 7:07 pm ET. Decisions first; detail folded below. A PROVISIONAL call
 
 ## HH — Tecmo Bowlers
 
-10-2-0, 1st, PF — · projected 303 · 3% to beat JETS
+10-2-0, 1st, PF — · projected 299 · 0% to beat JETS
 - **OUT in the lineup:** Carson Schwesinger
-- Next lock: Sun Dec 6, 8:20 pm ET — Texans, T.J. Watt, Jaylen Warren
+- Next lock: Mon Dec 7, 8:15 pm ET — Brandon Aubrey, Dak Prescott
 
 <details><summary>Lineup after the moves</summary>
 
@@ -54,35 +54,35 @@ _Sun Dec 6, 7:07 pm ET. Decisions first; detail folded below. A PROVISIONAL call
 
 <details><summary>BSB: considered, not moves (19)</summary>
 
-- Los Angeles Chargers: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.
+- Los Angeles Chargers: J -2.27 < 3.0 at its best spot (Ryan Flournoy) — J -2.27 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.01 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.
 - Cade Otton: best spot Ryan Flournoy: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Chimere Dike: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.3
-- Dalton Schultz: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.
+- Chimere Dike: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.1
+- Dalton Schultz: J -2.19 < 3.0 at its best spot (Ryan Flournoy) — J -2.19 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.
 - Gunnar Helm: best spot Ryan Flournoy: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Hunter Henry: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.
-- Jason Sanders: J -2.21 < 3.0 at its best spot (Ryan Flournoy) — J -2.21 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.56 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.
+- Hunter Henry: J -2.14 < 3.0 at its best spot (Ryan Flournoy) — J -2.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.
+- Jason Sanders: J -2.22 < 3.0 at its best spot (Ryan Flournoy) — J -2.22 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.55 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.
 - Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
-- Kaleb Johnson: J -2.59 < 3.0 at its best spot (Ryan Flournoy) — J -2.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.03x+0.00 (wk 15) + 1.49x+0.00 (wk 16) + 0.
+- Kaleb Johnson: J -2.59 < 3.0 at its best spot (Ryan Flournoy) — J -2.59 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.
 - Kenny Gainwell: G15: dropped by Short Bus on 2026-12-06 — a manager let a 151-point role go after his last game; find out why before claiming (a verified role is a registry add
-- Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.3
+- Mack Hollins: sits behind everyone: you carry 5 WRs for 3 slot(s) and he projects 0.0 under your weakest 5.1
 - Malik Washington: you dropped him in BSB on 2026-12-01 (<= 7 days, either league)
 
 </details>
 
 <details><summary>HH: considered, not moves (42)</summary>
 
-- Green Bay Packers: J -5.15 < 3.0 at its best spot (Jalen Ramsey) — J -5.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-1.05 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.5
-- Philadelphia Eagles: J -5.10 < 3.0 at its best spot (Jalen Ramsey) — J -5.10 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-0.58 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.5
+- Green Bay Packers: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
+- Philadelphia Eagles: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
 - Aaron Jones Sr.: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- AJ Barner: J -4.21 < 3.0 at its best spot (Jalen Ramsey) — J -4.21 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.93 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.5
+- AJ Barner: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
 - Cade Otton: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- Cairo Santos: J +0.49 < 3.0 at its best spot (Brandon Aubrey) — J +0.49 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
+- Cairo Santos: J -0.30 < 3.0 at its best spot (Brandon Aubrey) — J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
 - Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.0 under your weakest 8.5
-- Cameron Dicker: J +0.54 < 3.0 at its best spot (Brandon Aubrey) — J +0.54 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
+- Cameron Dicker: J -0.26 < 3.0 at its best spot (Brandon Aubrey) — J -0.26 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 
 - Chimere Dike: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 8.5
 - Chris Rodriguez Jr.: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
 - Courtland Sutton: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.8 under your weakest 8.5
-- Dalton Schultz: J -4.15 < 3.0 at its best spot (Jalen Ramsey) — J -4.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+6.49 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.5
+- Dalton Schultz: best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only
 
 </details>
 
@@ -94,4 +94,4 @@ _Sun Dec 6, 7:07 pm ET. Decisions first; detail folded below. A PROVISIONAL call
 
 </details>
 
-_Engine stamp Sun Dec 6, 7:07 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Mon Dec 7, 3:52 am ET. The HTML card is the full record; this page is the private, phone-readable twin._

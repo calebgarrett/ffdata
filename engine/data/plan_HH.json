@@ -11,11 +11,11 @@
  "excluded": [
   {
    "player": "Dak Prescott",
-   "reason": "gate: G6-magnitude 37.14021884922365 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
+   "reason": "gate: G6-magnitude 37.22101809983216 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Jaylen Warren",
-   "reason": "starter-level usage in his own right (67% snaps, 65% of RB touches)"
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Ja'Marr Chase",
@@ -70,6 +70,10 @@
    "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
+   "player": "T.J. Watt",
+   "reason": "his game is final / live \u2014 finished and live players never move"
+  },
+  {
    "player": "Foyesade Oluokun",
    "reason": "his game is final / live \u2014 finished and live players never move"
   },
@@ -84,6 +88,10 @@
   {
    "player": "Myles Garrett",
    "reason": "registry HOLD \u2014 HOLD, START when active"
+  },
+  {
+   "player": "Jalen Ramsey",
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
    "player": "Kam Curl",
@@ -109,7 +117,7 @@
    "W/R/T": "rashee rice",
    "WR": "jamarr chase"
   },
-  "optimal_before_moves": 303.12,
+  "optimal_before_moves": 299.15,
   "slots": {
    "CB": "Cooper DeJean",
    "D": "Carson Schwesinger",
@@ -127,9 +135,9 @@
    "W/R/T": "Rashee Rice",
    "WR": "Ja'Marr Chase"
   },
-  "total": 303.12
+  "total": 299.15
  },
- "made": "2026-12-06T19:08-05:00",
+ "made": "2026-12-07T03:52-05:00",
  "mechanics": [
   {
    "rule": "Free agents are immediate unless his game is in progress",
@@ -171,25 +179,25 @@
  "notes": [],
  "rejected": [
   {
-   "J": -5.148,
+   "J": -1.404,
    "key": "DST:GB",
    "name": "Green Bay Packers",
-   "reason": "J -5.15 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -5.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-1.05 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x-2.27 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
-    "week-14 DEF stream: Green Bay Packers 24.9 vs your best 23.9 (W line re-scored on the week-14 opponent implied total 24.0)"
+    "week-14 DEF stream: Green Bay Packers 24.9 vs your best 24.0 (W line re-scored on the week-14 opponent implied total 24.0)"
    ]
   },
   {
-   "J": -5.101,
+   "J": -1.357,
    "key": "DST:PHI",
    "name": "Philadelphia Eagles",
-   "reason": "J -5.10 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -5.10 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-0.58 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x-2.27 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
-    "week-14 DEF stream: Philadelphia Eagles 25.4 vs your best 23.9 (W line re-scored on the week-14 opponent implied total 20.5)"
+    "week-14 DEF stream: Philadelphia Eagles 25.4 vs your best 24.0 (W line re-scored on the week-14 opponent implied total 20.5)"
    ]
   },
   {
-   "J": -0.435,
+   "J": -1.235,
    "key": "aaron jones",
    "name": "Aaron Jones Sr.",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -198,17 +206,17 @@
    ]
   },
   {
-   "J": -4.21,
+   "J": -0.459,
    "key": "aj barner",
    "name": "AJ Barner",
-   "reason": "J -4.21 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.21 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.93 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "breakout tier B: 100% snaps, 21% targets, 9% air yds; Kalshi receiving yds 30 vs Sleeper 30 (-1%) \u2014 a part-time line, under the 35 starter floor",
     "week-14 hole at TE (Trey McBride on bye); AJ Barner 8.0 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": 0.158,
+   "J": -0.642,
    "key": "cade otton",
    "name": "Cade Otton",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -217,10 +225,10 @@
    ]
   },
   {
-   "J": 0.495,
+   "J": -0.305,
    "key": "cairo santos",
    "name": "Cairo Santos",
-   "reason": "J +0.49 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.49 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.30 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.95 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Cairo Santos 11.9 is the best free K on week-14 values"
    ]
@@ -235,10 +243,10 @@
    ]
   },
   {
-   "J": 0.539,
+   "J": -0.261,
    "key": "cam dicker",
    "name": "Cameron Dicker",
-   "reason": "J +0.54 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.54 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.26 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.26 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Cameron Dicker 12.4 is the best free K on week-14 values"
    ]
@@ -253,7 +261,7 @@
    ]
   },
   {
-   "J": -0.35,
+   "J": -1.15,
    "key": "chris rodriguez",
    "name": "Chris Rodriguez Jr.",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -272,19 +280,19 @@
    ]
   },
   {
-   "J": -4.154,
+   "J": -0.406,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "J -4.15 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+6.49 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Dalton Schultz 8.5 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": -4.253,
+   "J": -0.505,
    "key": "darren waller",
    "name": "Darren Waller",
-   "reason": "J -4.25 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.25 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.50 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Darren Waller 7.5 is the best free TE on week-14 values"
    ]
@@ -299,7 +307,7 @@
    ]
   },
   {
-   "J": -0.575,
+   "J": -1.375,
    "key": "dylan sampson",
    "name": "Dylan Sampson",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -308,7 +316,7 @@
    ]
   },
   {
-   "J": -0.54,
+   "J": -1.34,
    "key": "emmett johnson",
    "name": "Emmett Johnson",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -317,7 +325,7 @@
    ]
   },
   {
-   "J": 0.173,
+   "J": -0.627,
    "key": "gunnar helm",
    "name": "Gunnar Helm",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -326,7 +334,7 @@
    ]
   },
   {
-   "J": -0.395,
+   "J": -1.195,
    "key": "jacory croskey merritt",
    "name": "Jacory Croskey-Merritt",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -335,16 +343,16 @@
    ]
   },
   {
-   "J": 0.485,
+   "J": -0.315,
    "key": "jake elliott",
    "name": "Jake Elliott",
-   "reason": "J +0.48 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.48 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.85 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.32 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.32 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.85 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Jake Elliott 11.8 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -0.595,
+   "J": -1.395,
    "key": "jakobi meyers",
    "name": "Jakobi Meyers",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -353,17 +361,17 @@
    ]
   },
   {
-   "J": 2.942,
+   "J": 2.145,
    "key": "jason sanders",
    "name": "Jason Sanders",
-   "reason": "J +2.94 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +2.94 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+14.52 (wk 14) + 1.50x+0.74 (wk 15) + 0.90x+0.74 (wk 16) + 0.54x+0.74 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +2.15 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +2.15 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+14.52 (wk 14) + 1.50x+0.75 (wk 15) + 0.90x+0.75 (wk 16) + 0.54x+0.75 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Jason Sanders 14.5 is the best free K on week-14 values",
     "week-14 K stream: Jason Sanders 14.5 vs your best 0.0 (rest-of-season per-week (no week-14 projection on disk \u2014 approximation))"
    ]
   },
   {
-   "J": -0.425,
+   "J": -1.225,
    "key": "jordan mason",
    "name": "Jordan Mason",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -372,28 +380,28 @@
    ]
   },
   {
-   "J": 0.498,
+   "J": -0.302,
    "key": "justin tucker",
    "name": "Justin Tucker",
-   "reason": "J +0.50 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.50 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.98 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.30 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.98 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Justin Tucker 12.0 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -4.245,
+   "J": -0.497,
    "key": "juwan johnson",
    "name": "Juwan Johnson",
-   "reason": "J -4.25 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.25 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.58 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Juwan Johnson 7.6 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": -5.203,
+   "J": -1.455,
    "key": "kaleb johnson",
    "name": "Kaleb Johnson",
-   "reason": "J -5.20 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -5.20 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-2.05 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x-1.82 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "breakout tier A: 52% snaps, 56% of RB touches; no market line yet (Sleeper rushing yds 11)",
     "registry add_yes (priority 2): GB early-down back while Jacobs (finger) is out \u2014 not expected Wed 11-25, Dec 6 the realis"
@@ -409,10 +417,10 @@
    ]
   },
   {
-   "J": -4.078,
+   "J": -0.33,
    "key": "kyle pitts",
    "name": "Kyle Pitts Sr.",
-   "reason": "J -4.08 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.08 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+7.25 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "breakout tier B: 84% snaps, 24% targets, 8% air yds; no market line yet (Sleeper receiving yds 36)",
     "week-14 hole at TE (Trey McBride on bye); Kyle Pitts Sr. 9.3 is the best free TE on week-14 values"
@@ -446,16 +454,16 @@
    ]
   },
   {
-   "J": -4.263,
+   "J": -0.515,
    "key": "mark andrews",
    "name": "Mark Andrews",
-   "reason": "J -4.26 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.26 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.40 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Mark Andrews 7.5 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": 0.145,
+   "J": -0.655,
    "key": "mason taylor",
    "name": "Mason Taylor",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -464,55 +472,55 @@
    ]
   },
   {
-   "J": 0.607,
+   "J": -0.193,
    "key": "matt gay",
    "name": "Matt Gay",
-   "reason": "J +0.61 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.61 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.07 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.19 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.19 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.07 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Matt Gay 13.1 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -4.259,
+   "J": -0.511,
    "key": "mike mayer",
    "name": "Michael Mayer",
-   "reason": "J -4.26 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.26 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.44 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "breakout tier B: 76% snaps, 33% targets, 72% air yds; no market line yet, and no Sleeper line either",
     "week-14 hole at TE (Trey McBride on bye); Michael Mayer 7.5 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": -4.973,
+   "J": -1.225,
    "key": "omarion hampton",
    "name": "Omarion Hampton",
-   "reason": "J -4.97 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.97 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-2.05 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.48 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "breakout tier B: 68% snaps, 73% of RB touches; no market line yet (Sleeper rushing yds 57); held (wk11: 55% snaps, 60% of RB touches)",
     "depth: Omarion Hampton 13.1/wk rest-of-season vs your weakest bench RB 8.9 (W projection 13.1 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": -4.237,
+   "J": -0.489,
    "key": "pat freiermuth",
    "name": "Pat Freiermuth",
-   "reason": "J -4.24 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -4.24 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+5.66 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x+0.13 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "week-14 hole at TE (Trey McBride on bye); Pat Freiermuth 7.7 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": 0.656,
+   "J": -0.144,
    "key": "ryan fitzgerald",
    "name": "Ryan Fitzgerald",
-   "reason": "J +0.66 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.66 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.56 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.14 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.14 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+13.56 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Ryan Fitzgerald 13.6 is the best free K on week-14 values",
     "week-14 K stream: Ryan Fitzgerald 13.6 vs your best 0.0 (W projection x own implied total 23.0/19.5)"
    ]
   },
   {
-   "J": -0.51,
+   "J": -1.31,
    "key": "samaje perine",
    "name": "Samaje Perine",
    "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
@@ -530,25 +538,25 @@
    ]
   },
   {
-   "J": -5.248,
+   "J": -1.5,
    "key": "tony richardson",
    "name": "Anthony Richardson Sr.",
-   "reason": "J -5.25 < 3.0 at its best spot (Jalen Ramsey) \u2014 J -5.25 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x-2.05 (wk 14) + 1.50x-1.40 (wk 15) + 0.90x-1.40 (wk 16) + 0.54x-1.40 (wk 17) + 0.1x-2.27 (bench boom) + 0.2x+0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "best spot Brandon Aubrey: Brandon Aubrey is your only K: a one-for-one K swap only",
    "reasons": [
     "registry add_yes (priority 2): HH superflex: an unowned NFL starter. A fourth QB behind Dak, Goff and Stafford (Stafford "
    ]
   },
   {
-   "J": 0.497,
+   "J": -0.303,
    "key": "trey smack",
    "name": "Trey Smack",
-   "reason": "J +0.50 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.50 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.97 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 0.20 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.30 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.30 = playoff-first: 0.10x+0.00 (wk 13) + 0.10x+11.97 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-14 hole at K (Brandon Aubrey on bye); Trey Smack 12.0 is the best free K on week-14 values"
    ]
   },
   {
-   "J": -0.535,
+   "J": -1.335,
    "key": "will shipley",
    "name": "Will Shipley",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -564,20 +572,6 @@
    "label": "Brandon Aubrey",
    "taken_by": null,
    "tier": 2
-  },
-  {
-   "id": "drop:tj watt",
-   "kind": "drop",
-   "label": "T.J. Watt",
-   "taken_by": null,
-   "tier": 3
-  },
-  {
-   "id": "drop:jalen ramsey",
-   "kind": "drop",
-   "label": "Jalen Ramsey",
-   "taken_by": null,
-   "tier": 3
   }
  ],
  "week": 13,
@@ -596,9 +590,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 303.1311586491774,
+  "mean": 299.2242170696658,
   "note": "final lineup = current lineup (the engine's own number)",
   "p_med": null,
-  "p_opp": 0.034
+  "p_opp": 0.0036666666666666666
  }
 }
