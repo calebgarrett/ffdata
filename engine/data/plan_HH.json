@@ -1,7 +1,7 @@
 {
  "budgets": {
   "acq_left": 7,
-  "acq_reset": "2026-12-01T07:00-05:00",
+  "acq_reset": "2026-12-08T07:00-05:00",
   "acq_reset_verified": false,
   "acq_used": 0,
   "fab_left": null,
@@ -11,51 +11,43 @@
  "excluded": [
   {
    "player": "Dak Prescott",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "gate: G6-magnitude 0 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is bye-week and trade"
   },
   {
    "player": "Jaylen Warren",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (79% snaps, 81% of RB touches)"
   },
   {
    "player": "Ja'Marr Chase",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (88% snaps, 49% targets, 52% air yds)"
   },
   {
    "player": "Trey McBride",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (87% snaps, 17% targets, 39% air yds)"
   },
   {
    "player": "Drake London",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Rashee Rice",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (89% snaps, 27% targets, 40% air yds)"
   },
   {
    "player": "Jared Goff",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "gate: G6-magnitude 41.74533744245044 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Rome Odunze",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (72% snaps, 21% targets, 69% air yds)"
   },
   {
    "player": "Matthew Stafford",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "gate: G6-magnitude 33.55873757237336 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Braelon Allen",
-   "reason": "starter-level usage in his own right (61% snaps, 50% of RB touches)"
+   "reason": "gate: G3-role NFL depth-chart role not checked"
   },
   {
    "player": "Blake Corum",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Brandon Aubrey",
-   "reason": "his game is final / live \u2014 finished and live players never move"
+   "reason": "starter-level usage in his own right (83% snaps, 78% of RB touches)"
   },
   {
    "player": "Texans",
@@ -66,82 +58,50 @@
    "reason": "registry HOLD \u2014 HOLD in Heritage House through the playoffs: the week-16 and week-17 start by ma"
   },
   {
-   "player": "Carson Schwesinger",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Budda Baker",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "T.J. Watt",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Foyesade Oluokun",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Cooper DeJean",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Nick Cross",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
    "player": "Myles Garrett",
    "reason": "registry HOLD \u2014 HOLD, START when active"
-  },
-  {
-   "player": "Jalen Ramsey",
-   "reason": "his game is final / live \u2014 finished and live players never move"
-  },
-  {
-   "player": "Kam Curl",
-   "reason": "his game is final / live \u2014 finished and live players never move"
   }
  ],
  "league": "HH",
  "lineup_after": {
   "keys": {
-   "CB": "cooper dejean",
-   "D": "carson schwesinger",
-   "DB": "budda baker",
+   "CB": "jalen ramsey",
+   "D": "kam curl",
+   "DB": "cooper dejean",
    "DEF": "DST:HOU",
    "DL": "tj watt",
-   "K": "brandon aubrey",
+   "K": "jason sanders",
    "LB": "foyesade oluokun",
    "Q/W/R/T": "jared goff",
-   "QB": "dak prescott",
-   "RB": "jaylen warren",
+   "QB": "matt stafford",
+   "RB": "blake corum",
    "S": "nick cross",
    "TE": "trey mcbride",
    "W/R": "drake london",
-   "W/R/T": "rashee rice",
+   "W/R/T": "rome odunze",
    "WR": "jamarr chase"
   },
-  "optimal_before_moves": 276.65,
+  "optimal_before_moves": 255.16,
   "slots": {
-   "CB": "Cooper DeJean",
-   "D": "Carson Schwesinger",
-   "DB": "Budda Baker",
+   "CB": "Jalen Ramsey",
+   "D": "Kam Curl",
+   "DB": "Cooper DeJean",
    "DEF": "Texans",
    "DL": "T.J. Watt",
-   "K": "Brandon Aubrey",
+   "K": "Jason Sanders",
    "LB": "Foyesade Oluokun",
    "Q/W/R/T": "Jared Goff",
-   "QB": "Dak Prescott",
-   "RB": "Jaylen Warren",
+   "QB": "Matthew Stafford",
+   "RB": "Blake Corum",
    "S": "Nick Cross",
    "TE": "Trey McBride",
    "W/R": "Drake London",
-   "W/R/T": "Rashee Rice",
+   "W/R/T": "Rome Odunze",
    "WR": "Ja'Marr Chase"
   },
-  "total": 276.65
+  "total": 266.43
  },
- "made": "2026-12-08T03:09-05:00",
+ "made": "2026-12-08T15:50-05:00",
  "mechanics": [
   {
    "rule": "Free agents are immediate unless his game is in progress",
@@ -179,398 +139,938 @@
    "verified": false
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "J": 3.232,
+   "add_key": "jason sanders",
+   "add_name": "Jason Sanders",
+   "at": null,
+   "deadline": "2026-12-13T13:00-05:00",
+   "drop_name": "Brandon Aubrey",
+   "eff": "W",
+   "fam": "K",
+   "gates": {
+    "add": {
+     "checks": [
+      {
+       "gate": "G7-ready",
+       "msg": "NO player market posted for this game yet \u2014 call is PROVISIONAL, re-run when lines post",
+       "status": "WARN"
+      }
+     ],
+     "verdict": "WARN"
+    },
+    "drop": {
+     "checks": [
+      {
+       "gate": "G7-ready",
+       "msg": "market coverage for this game not established",
+       "status": "WARN"
+      }
+     ],
+     "verdict": "WARN"
+    }
+   },
+   "id": "HH:jason sanders",
+   "kind": "add",
+   "league": "HH",
+   "lineup": {
+    "gain": 11.26,
+    "over": "Brandon Aubrey (dropped)",
+    "slot": "K"
+   },
+   "provisional": false,
+   "reasons": [
+    "week-14 hole at K (Brandon Aubrey on bye); Jason Sanders 11.3 is the best free K on week-14 values",
+    "week-15 K stream: Jason Sanders 14.2 vs your best 13.1 (W projection x own implied total 21.5/17.0)",
+    "the spot: Brandon Aubrey \u2014 the only K"
+   ],
+   "spot_id": "drop:brandon aubrey",
+   "spot_kind": "swap",
+   "spot_label": "Brandon Aubrey",
+   "srcs": [
+    "hole",
+    "stream"
+   ],
+   "tier": null,
+   "timing_why": "free agent, immediate",
+   "tm": "NYJ",
+   "txns": [
+    {
+     "key": "jason sanders",
+     "op": "add",
+     "player": "Jason Sanders"
+    },
+    {
+     "key": "brandon aubrey",
+     "op": "drop",
+     "player": "Brandon Aubrey"
+    },
+    {
+     "key": "jason sanders",
+     "op": "start",
+     "player": "Jason Sanders",
+     "slot": "K"
+    }
+   ],
+   "value_terms": {
+    "J": 3.232,
+    "acq": 1,
+    "bid": 0,
+    "by_week": [
+     [
+      14,
+      0.1,
+      11.264
+     ],
+     [
+      15,
+      1.5,
+      1.126
+     ],
+     [
+      16,
+      0.9,
+      1.331
+     ],
+     [
+      17,
+      0.54,
+      1.331
+     ]
+    ],
+    "dS_W": 11.264,
+    "dS_W1": 1.126,
+    "dS_play": 1.331,
+    "dS_rest": 1.331,
+    "d_boom": 0.0,
+    "d_depth": -0.0,
+    "d_ins": 0.0,
+    "p_playoffs": 1.0,
+    "pen_acq": 1.0,
+    "pen_churn": 0.5,
+    "pen_fab": 0.0,
+    "rest_weeks": "16-17",
+    "txn": 1
+   },
+   "values": {
+    "add": {
+     "boom": null,
+     "ros": 14.450890857142857,
+     "ros_src": "11-game realized 14.9/g blended with the positional median (no preseason number) 12.9/wk (3-game prior)",
+     "w": 11.263932,
+     "w1": 14.24556105882353,
+     "w1_src": "W projection x own implied total 21.5/17.0"
+    },
+    "drop": {
+     "ros": 13.119739222125013,
+     "ros_src": "12-game realized 12.7/g blended with preseason 14.7/wk (3-game prior)",
+     "w": 0.0,
+     "w1": 13.119739222125013
+    }
+   },
+   "when": "before kickoff Sun Dec 13, 1:00 pm ET"
+  },
+  {
+   "J": 33.559,
+   "add_key": null,
+   "add_name": null,
+   "at": null,
+   "deadline": "2026-12-13T16:25-05:00",
+   "drop_name": null,
+   "eff": "W",
+   "fam": "QB",
+   "gain": 33.56,
+   "gates": {
+    "add": null,
+    "drop": null
+   },
+   "id": "HH:lineup:QB",
+   "kind": "lineup",
+   "league": "HH",
+   "phase": "early",
+   "provisional": false,
+   "reasons": [
+    "Dak Prescott has no game this week (bye) \u2014 the slot scores nothing until he is replaced"
+   ],
+   "sit": "Dak Prescott",
+   "slot": "QB",
+   "spot_id": null,
+   "spot_kind": null,
+   "spot_label": null,
+   "srcs": [
+    "lineup"
+   ],
+   "start": "Matthew Stafford",
+   "tier": null,
+   "timing_why": "",
+   "tm": "LAR",
+   "txns": [
+    {
+     "key": "matt stafford",
+     "op": "start",
+     "player": "Matthew Stafford",
+     "slot": "QB"
+    },
+    {
+     "key": "dak prescott",
+     "op": "bench",
+     "player": "Dak Prescott"
+    }
+   ],
+   "value_terms": {
+    "J": 33.559,
+    "dS_W": 33.559
+   },
+   "when": "before kickoff Sun Dec 13, 4:25 pm ET"
+  },
+  {
+   "J": 2.443,
+   "add_key": null,
+   "add_name": null,
+   "at": null,
+   "deadline": "2026-12-13T16:25-05:00",
+   "drop_name": null,
+   "eff": "W",
+   "fam": "RB",
+   "gain": 2.44,
+   "gates": {
+    "add": null,
+    "drop": null
+   },
+   "id": "HH:lineup:RB",
+   "kind": "lineup",
+   "league": "HH",
+   "phase": "early",
+   "provisional": true,
+   "reasons": [
+    "+2.44 this week",
+    "no player market posted yet for his game"
+   ],
+   "sit": "Jaylen Warren",
+   "slot": "RB",
+   "spot_id": null,
+   "spot_kind": null,
+   "spot_label": null,
+   "srcs": [
+    "lineup"
+   ],
+   "start": "Blake Corum",
+   "tier": null,
+   "timing_why": "",
+   "tm": "LAR",
+   "txns": [
+    {
+     "key": "blake corum",
+     "op": "start",
+     "player": "Blake Corum",
+     "slot": "RB"
+    },
+    {
+     "key": "jaylen warren",
+     "op": "bench",
+     "player": "Jaylen Warren"
+    }
+   ],
+   "value_terms": {
+    "J": 2.443,
+    "dS_W": 2.443
+   },
+   "when": "before kickoff Sun Dec 13, 4:25 pm ET"
+  },
+  {
+   "J": 3.155,
+   "add_key": null,
+   "add_name": null,
+   "at": null,
+   "deadline": "2026-12-13T13:00-05:00",
+   "drop_name": null,
+   "eff": "W",
+   "fam": "WR",
+   "gain": 3.16,
+   "gates": {
+    "add": null,
+    "drop": null
+   },
+   "id": "HH:lineup:W/R/T",
+   "kind": "lineup",
+   "league": "HH",
+   "phase": "early",
+   "provisional": true,
+   "reasons": [
+    "+3.16 this week",
+    "no player market posted yet for his game"
+   ],
+   "sit": "Rashee Rice",
+   "slot": "W/R/T",
+   "spot_id": null,
+   "spot_kind": null,
+   "spot_label": null,
+   "srcs": [
+    "lineup"
+   ],
+   "start": "Rome Odunze",
+   "tier": null,
+   "timing_why": "",
+   "tm": "CHI",
+   "txns": [
+    {
+     "key": "rome odunze",
+     "op": "start",
+     "player": "Rome Odunze",
+     "slot": "W/R/T"
+    },
+    {
+     "key": "rashee rice",
+     "op": "bench",
+     "player": "Rashee Rice"
+    }
+   ],
+   "value_terms": {
+    "J": 3.155,
+    "dS_W": 3.155
+   },
+   "when": "before kickoff Sun Dec 13, 1:00 pm ET"
+  },
+  {
+   "J": 13.08,
+   "add_key": null,
+   "add_name": null,
+   "at": null,
+   "deadline": "2026-12-13T13:00-05:00",
+   "drop_name": null,
+   "eff": "W",
+   "fam": "DB",
+   "gain": 13.08,
+   "gates": {
+    "add": null,
+    "drop": null
+   },
+   "id": "HH:lineup:D",
+   "kind": "lineup",
+   "league": "HH",
+   "phase": "early",
+   "provisional": false,
+   "reasons": [
+    "Carson Schwesinger is IR \u2014 the slot scores nothing until he is replaced"
+   ],
+   "sit": "Carson Schwesinger",
+   "slot": "D",
+   "spot_id": null,
+   "spot_kind": null,
+   "spot_label": null,
+   "srcs": [
+    "lineup"
+   ],
+   "start": "Kam Curl",
+   "tier": null,
+   "timing_why": "",
+   "tm": "LAR",
+   "txns": [
+    {
+     "key": "kam curl",
+     "op": "start",
+     "player": "Kam Curl",
+     "slot": "D"
+    },
+    {
+     "key": "carson schwesinger",
+     "op": "bench",
+     "player": "Carson Schwesinger"
+    }
+   ],
+   "value_terms": {
+    "J": 13.08,
+    "dS_W": 13.08
+   },
+   "when": "before kickoff Sun Dec 13, 1:00 pm ET"
+  },
+  {
+   "J": 15.16,
+   "add_key": null,
+   "add_name": null,
+   "at": null,
+   "deadline": "2026-12-14T20:15-05:00",
+   "drop_name": null,
+   "eff": "W",
+   "fam": "DB",
+   "gain": 15.16,
+   "gates": {
+    "add": null,
+    "drop": null
+   },
+   "id": "HH:lineup:CB",
+   "kind": "lineup",
+   "league": "HH",
+   "phase": "early",
+   "provisional": false,
+   "reasons": [
+    "Budda Baker has no game this week (bye) \u2014 the slot scores nothing until he is replaced (Cooper DeJean slides to DB)"
+   ],
+   "sit": "Budda Baker",
+   "slot": "CB",
+   "spot_id": null,
+   "spot_kind": null,
+   "spot_label": null,
+   "srcs": [
+    "lineup"
+   ],
+   "start": "Jalen Ramsey",
+   "tier": null,
+   "timing_why": "",
+   "tm": "PIT",
+   "txns": [
+    {
+     "key": "jalen ramsey",
+     "op": "start",
+     "player": "Jalen Ramsey",
+     "slot": "CB"
+    },
+    {
+     "key": "budda baker",
+     "op": "bench",
+     "player": "Budda Baker"
+    }
+   ],
+   "value_terms": {
+    "J": 15.16,
+    "dS_W": 15.16
+   },
+   "when": "before kickoff Mon Dec 14, 8:15 pm ET"
+  }
+ ],
  "notes": [],
  "rejected": [
   {
-   "J": null,
+   "J": -1.313,
+   "key": "DST:CLE",
+   "name": "Cleveland Browns",
+   "reason": "J -1.31 < 3.0 at its best spot (Nick Cross) \u2014 J -1.31 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.28 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-2.27 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "DEF weekly upgrade: Cleveland Browns 26.7 vs starter Texans 24.1",
+    "week-15 DEF stream: Cleveland Browns 24.9 vs your best 24.3 (W line re-scored on the week-15 opponent implied total 22.5)"
+   ]
+  },
+  {
+   "J": -1.5,
    "key": "DST:GB",
    "name": "Green Bay Packers",
-   "reason": "no roster spot exists",
+   "reason": "J -1.50 < 3.0 at its best spot (Nick Cross) \u2014 J -1.50 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.15 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-2.27 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 DEF stream: Green Bay Packers 24.9 vs your best 24.0 (W line re-scored on the week-14 opponent implied total 24.0)"
+    "week-15 DEF stream: Green Bay Packers 24.8 vs your best 24.3 (W line re-scored on the week-15 opponent implied total 17.5)"
    ]
   },
   {
-   "J": null,
-   "key": "DST:PHI",
-   "name": "Philadelphia Eagles",
-   "reason": "no roster spot exists",
-   "reasons": [
-    "week-14 DEF stream: Philadelphia Eagles 25.4 vs your best 24.0 (W line re-scored on the week-14 opponent implied total 20.5)"
-   ]
-  },
-  {
-   "J": null,
+   "J": -10.359,
    "key": "aaron jones",
    "name": "Aaron Jones Sr.",
-   "reason": "no roster spot exists",
+   "reason": "J -10.36 < 3.0 at its best spot (Budda Baker) \u2014 J -10.36 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-3.21 (wk 15) + 0.90x-2.83 (wk 16) + 0.54x-2.83 (wk 17) + 0.1x+0.32 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 41% snaps, 48% of RB touches; no market line yet (Sleeper rushing yds 52)"
+    "breakout tier B: 42% snaps, 45% of RB touches; Kalshi rushing yds 38 vs Sleeper 43 (-10%) \u2014 a part-time line, under the 40 starter floor; held (wk12: 41% snaps, 48% of RB touches)"
    ]
   },
   {
-   "J": null,
+   "J": -9.87,
    "key": "aj barner",
    "name": "AJ Barner",
-   "reason": "no roster spot exists",
+   "reason": "J -9.87 < 3.0 at its best spot (Budda Baker) \u2014 J -9.87 = playoff-first: 0.10x+6.04 (wk 14) + 1.50x-3.21 (wk 15) + 0.90x-2.83 (wk 16) + 0.54x-2.83 (wk 17) + 0.1x-0.84 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 100% snaps, 21% targets, 9% air yds; no market line yet (Sleeper receiving yds 30)",
-    "week-14 hole at TE (Trey McBride on bye); AJ Barner 7.6 is the best free TE on week-14 values"
+    "breakout tier B: 90% snaps, 14% targets, 30% air yds; no market line yet (Sleeper receiving yds 22); held (wk12: 100% snaps, 21% targets, 9% air yds)"
    ]
   },
   {
    "J": null,
+   "key": "alontae taylor",
+   "name": "Alontae Taylor",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "DB weekly upgrade: Alontae Taylor 15.6 vs starter Budda Baker 0.0"
+   ]
+  },
+  {
+   "J": null,
+   "key": "ameer abdullah",
+   "name": "Ameer Abdullah",
+   "reason": "sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 3.6 under your weakest 8.6",
+   "reasons": [
+    "breakout tier B: 48% snaps, 64% of RB touches; no market line yet (Sleeper rushing yds 15)"
+   ]
+  },
+  {
+   "J": null,
+   "key": "audric estime",
+   "name": "Audric Estime",
+   "reason": "sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 8.3 under your weakest 8.6",
+   "reasons": [
+    "breakout tier B: 49% snaps, 49% of RB touches; no market line yet (Sleeper rushing yds 37)"
+   ]
+  },
+  {
+   "J": -2.12,
    "key": "cade otton",
    "name": "Cade Otton",
-   "reason": "no roster spot exists",
+   "reason": "J -2.12 < 3.0 at its best spot (Nick Cross) \u2014 J -2.12 = playoff-first: 0.10x+0.68 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.19 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 83% snaps, 17% targets, 16% air yds; no market line yet (Sleeper receiving yds 30)"
+    "breakout tier B: 91% snaps, 14% targets, 30% air yds; no market line yet (Sleeper receiving yds 33); held (wk12: 83% snaps, 17% targets, 16% air yds)",
+    "week-14 hole at TE (Trey McBride on bye); Cade Otton 7.2 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": null,
+   "J": -0.138,
    "key": "cairo santos",
    "name": "Cairo Santos",
-   "reason": "no roster spot exists",
+   "reason": "J -0.14 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.14 = playoff-first: 0.10x+13.62 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Cairo Santos 11.9 is the best free K on week-14 values"
+    "K weekly upgrade: Cairo Santos 13.6 vs starter Brandon Aubrey 0.0",
+    "week-14 hole at K (Brandon Aubrey on bye); Cairo Santos 13.6 is the best free K on week-14 values"
    ]
   },
   {
    "J": null,
    "key": "caleb douglas",
    "name": "Caleb Douglas",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.0 under your weakest 8.5",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.8 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 86% snaps, 22% targets, 31% air yds; no market line yet (Sleeper receiving yds 41); held (wk11: 75% snaps, 30% targets, 35% air yds)"
+    "breakout tier B: 70% snaps, 24% targets, 41% air yds; no market line yet (Sleeper receiving yds 51); held (wk12: 86% snaps, 22% targets, 31% air yds)"
    ]
   },
   {
-   "J": null,
+   "J": 0.229,
    "key": "cam dicker",
    "name": "Cameron Dicker",
-   "reason": "no roster spot exists",
+   "reason": "J +0.23 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.23 = playoff-first: 0.10x+12.73 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.32 (wk 16) + 0.54x+0.32 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Cameron Dicker 12.4 is the best free K on week-14 values"
+    "K weekly upgrade: Cameron Dicker 12.7 vs starter Brandon Aubrey 0.0",
+    "week-14 hole at K (Brandon Aubrey on bye); Cameron Dicker 12.7 is the best free K on week-14 values"
    ]
   },
   {
    "J": null,
-   "key": "chimere dike",
-   "name": "Chimere Dike",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 8.5",
+   "key": "chris bell",
+   "name": "Chris Bell",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.3 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 94% snaps, 22% targets, 0% air yds; no market line yet, and no Sleeper line either; held (wk11: 78% snaps, 23% targets, 18% air yds)"
+    "breakout tier B: 74% snaps, 12% targets, 31% air yds; no market line yet (Sleeper receiving yds 27)"
    ]
   },
   {
-   "J": null,
-   "key": "chris rodriguez",
-   "name": "Chris Rodriguez Jr.",
-   "reason": "no roster spot exists",
+   "J": -0.784,
+   "key": "colby parkinson",
+   "name": "Colby Parkinson",
+   "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 44% snaps, 50% of RB touches; no market line yet (Sleeper rushing yds 62)",
-    "depth: Chris Rodriguez Jr. 12.4/wk rest-of-season vs your weakest bench RB 8.9 (W projection 12.4 (usage says starter; the preseason number is stale))"
+    "breakout tier B: 83% snaps, 18% targets, 18% air yds; no market line yet (Sleeper receiving yds 24)"
    ]
   },
   {
-   "J": null,
-   "key": "courtland sutton",
-   "name": "Courtland Sutton",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.8 under your weakest 8.5",
-   "reasons": [
-    "breakout tier B: 70% snaps, 20% targets, 4% air yds; no market line yet (Sleeper receiving yds 31)"
-   ]
-  },
-  {
-   "J": null,
+   "J": -2.101,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "no roster spot exists",
+   "reason": "J -2.10 < 3.0 at its best spot (Nick Cross) \u2014 J -2.10 = playoff-first: 0.10x+0.98 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.29 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Dalton Schultz 8.5 is the best free TE on week-14 values"
+    "TE weekly upgrade: Dalton Schultz 7.5 vs starter Trey McBride 0.0",
+    "week-14 hole at TE (Trey McBride on bye); Dalton Schultz 7.5 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": null,
+   "J": -2.037,
    "key": "darren waller",
    "name": "Darren Waller",
-   "reason": "no roster spot exists",
+   "reason": "J -2.04 < 3.0 at its best spot (Nick Cross) \u2014 J -2.04 = playoff-first: 0.10x+1.06 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.74 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Darren Waller 7.5 is the best free TE on week-14 values"
+    "TE weekly upgrade: Darren Waller 7.6 vs starter Trey McBride 0.0",
+    "week-14 hole at TE (Trey McBride on bye); Darren Waller 7.6 is the best free TE on week-14 values"
+   ]
+  },
+  {
+   "J": -10.362,
+   "key": "david montgomery",
+   "name": "David Montgomery",
+   "reason": "J -10.36 < 3.0 at its best spot (Budda Baker) \u2014 J -10.36 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-3.21 (wk 15) + 0.90x-2.83 (wk 16) + 0.54x-2.83 (wk 17) + 0.1x+0.28 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "breakout tier B: 45% snaps, 48% of RB touches; no market line yet (Sleeper rushing yds 32); held (wk12: 57% snaps, 53% of RB touches)"
    ]
   },
   {
    "J": null,
-   "key": "david montgomery",
-   "name": "David Montgomery",
-   "reason": "no roster spot exists",
+   "key": "demetrius knight",
+   "name": "Demetrius Knight Jr.",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
    "reasons": [
-    "breakout tier B: 57% snaps, 53% of RB touches; no market line yet (Sleeper rushing yds 34); held (wk11: 73% snaps, 81% of RB touches)"
+    "LB weekly upgrade: Demetrius Knight Jr. 20.6 vs starter Carson Schwesinger 0.0"
    ]
   },
   {
    "J": null,
    "key": "devaughn vele",
    "name": "Devaughn Vele",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.1 under your weakest 8.5",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.5 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 90% snaps, 21% targets, 16% air yds; no market line yet (Sleeper receiving yds 36); held (wk11: 89% snaps, 16% targets, 41% air yds)"
+    "breakout tier B: 93% snaps, 21% targets, 23% air yds; no market line yet (Sleeper receiving yds 34); held (wk12: 90% snaps, 21% targets, 16% air yds)"
    ]
   },
   {
    "J": null,
-   "key": "dylan sampson",
-   "name": "Dylan Sampson",
-   "reason": "no roster spot exists",
+   "key": "devin singletary",
+   "name": "Devin Singletary",
+   "reason": "sits behind everyone: you carry 3 RBs for 1 slot(s) and he projects 2.7 under your weakest 8.6",
    "reasons": [
-    "breakout tier B: 58% snaps, 36% of RB touches; no market line yet (Sleeper rushing yds 28)"
+    "breakout tier B: 78% snaps, 50% of RB touches; no market line yet (Sleeper rushing yds 11)"
    ]
   },
   {
-   "J": null,
+   "J": 1.999,
+   "key": "drew stevens",
+   "name": "Drew Stevens",
+   "reason": "J +2.00 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +2.00 = playoff-first: 0.10x+11.70 (wk 14) + 1.50x+0.49 (wk 15) + 0.90x+1.11 (wk 16) + 0.54x+1.11 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "week-14 hole at K (Brandon Aubrey on bye); Drew Stevens 11.7 is the best free K on week-14 values"
+   ]
+  },
+  {
+   "J": -2.15,
    "key": "gunnar helm",
    "name": "Gunnar Helm",
-   "reason": "no roster spot exists",
+   "reason": "J -2.15 < 3.0 at its best spot (Nick Cross) \u2014 J -2.15 = playoff-first: 0.10x+0.79 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.59 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 86% snaps, 11% targets, 17% air yds; no market line yet (Sleeper receiving yds 27)"
+    "week-14 hole at TE (Trey McBride on bye); Gunnar Helm 7.3 is the best free TE on week-14 values"
    ]
   },
   {
    "J": null,
+   "key": "harrison wallace",
+   "name": "Harrison Wallace III",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 11.0",
+   "reasons": [
+    "breakout tier B: 73% snaps, 42% targets, 30% air yds; no market line yet, and no Sleeper line either"
+   ]
+  },
+  {
+   "J": null,
+   "key": "isaac teslaa",
+   "name": "Isaac TeSlaa",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.3 under your weakest 11.0",
+   "reasons": [
+    "breakout tier B: 70% snaps, 3% targets, 37% air yds; no market line yet (Sleeper receiving yds 22)"
+   ]
+  },
+  {
+   "J": null,
+   "key": "jacoby brissett",
+   "name": "Jacoby Brissett",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "QB weekly upgrade: Jacoby Brissett 28.9 vs starter Dak Prescott 0.0"
+   ]
+  },
+  {
+   "J": -10.343,
    "key": "jacory croskey merritt",
    "name": "Jacory Croskey-Merritt",
-   "reason": "no roster spot exists",
+   "reason": "J -10.34 < 3.0 at its best spot (Budda Baker) \u2014 J -10.34 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-3.21 (wk 15) + 0.90x-2.83 (wk 16) + 0.54x-2.83 (wk 17) + 0.1x+0.47 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 43% snaps, 50% of RB touches; no market line yet (Sleeper rushing yds 51); held (wk11: 41% snaps, 62% of RB touches)"
-   ]
-  },
-  {
-   "J": null,
-   "key": "jake elliott",
-   "name": "Jake Elliott",
-   "reason": "no roster spot exists",
-   "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Jake Elliott 11.8 is the best free K on week-14 values"
+    "breakout tier B: 57% snaps, 75% of RB touches; no market line yet (Sleeper rushing yds 40); held (wk12: 43% snaps, 50% of RB touches)"
    ]
   },
   {
    "J": null,
    "key": "jakobi meyers",
    "name": "Jakobi Meyers",
-   "reason": "no roster spot exists",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.0 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 88% snaps, 26% targets, 35% air yds; no market line yet (Sleeper receiving yds 56); held (wk11: 83% snaps, 21% targets, 31% air yds)"
+    "breakout tier B: 92% snaps, 39% targets, 75% air yds; no market line yet (Sleeper receiving yds 42); held (wk12: 88% snaps, 26% targets, 35% air yds)"
    ]
   },
   {
    "J": null,
-   "key": "jason sanders",
-   "name": "Jason Sanders",
-   "reason": "no roster spot exists",
+   "key": "jaquan brisker",
+   "name": "Jaquan Brisker",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Jason Sanders 14.5 is the best free K on week-14 values",
-    "week-14 K stream: Jason Sanders 14.5 vs your best 0.0 (rest-of-season per-week (no week-14 projection on disk \u2014 approximation))"
+    "DB weekly upgrade: Jaquan Brisker 15.3 vs starter Budda Baker 0.0"
    ]
   },
   {
-   "J": null,
+   "J": 1.274,
+   "key": "joey slye",
+   "name": "Joey Slye",
+   "reason": "J +1.27 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +1.27 = playoff-first: 0.10x+12.30 (wk 14) + 1.50x+1.03 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "week-14 hole at K (Brandon Aubrey on bye); Joey Slye 12.3 is the best free K on week-14 values",
+    "week-15 K stream: Joey Slye 14.1 vs your best 13.1 (W projection x own implied total 23.0/20.0)"
+   ]
+  },
+  {
+   "J": -10.413,
    "key": "jordan mason",
    "name": "Jordan Mason",
-   "reason": "no roster spot exists",
+   "reason": "J -10.41 < 3.0 at its best spot (Budda Baker) \u2014 J -10.41 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-3.21 (wk 15) + 0.90x-2.83 (wk 16) + 0.54x-2.83 (wk 17) + 0.1x-0.23 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 52% snaps, 52% of RB touches; no market line yet (Sleeper rushing yds 63); held (wk11: 42% snaps, 55% of RB touches)"
+    "breakout tier B: 46% snaps, 52% of RB touches; Kalshi rushing yds 50 vs Sleeper 54 (-8%); held (wk12: 52% snaps, 52% of RB touches)"
    ]
   },
   {
-   "J": null,
-   "key": "justin tucker",
-   "name": "Justin Tucker",
-   "reason": "no roster spot exists",
-   "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Justin Tucker 12.0 is the best free K on week-14 values"
-   ]
-  },
-  {
-   "J": null,
-   "key": "juwan johnson",
-   "name": "Juwan Johnson",
-   "reason": "no roster spot exists",
-   "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Juwan Johnson 7.6 is the best free TE on week-14 values"
-   ]
-  },
-  {
-   "J": null,
+   "J": -2.262,
    "key": "kaleb johnson",
    "name": "Kaleb Johnson",
-   "reason": "no roster spot exists",
+   "reason": "J -2.26 < 3.0 at its best spot (Nick Cross) \u2014 J -2.26 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.92 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier A: 52% snaps, 56% of RB touches; no market line yet (Sleeper rushing yds 11)",
     "registry add_yes (priority 2): GB early-down back while Jacobs (finger) is out \u2014 not expected Wed 11-25, Dec 6 the realis"
+   ]
+  },
+  {
+   "J": null,
+   "key": "kevin winston",
+   "name": "Kevin Winston Jr.",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "DB weekly upgrade: Kevin Winston Jr. 17.9 vs starter Budda Baker 0.0"
+   ]
+  },
+  {
+   "J": null,
+   "key": "khalil shakir",
+   "name": "Khalil Shakir",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.9 under your weakest 11.0",
+   "reasons": [
+    "breakout tier B: 70% snaps, 23% targets, 26% air yds; no market line yet (Sleeper receiving yds 46)"
    ]
   },
   {
    "J": null,
    "key": "konata mumpfield",
    "name": "Konata Mumpfield",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.4 under your weakest 8.5",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.0 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 90% snaps, 22% targets, 73% air yds; no market line yet (Sleeper receiving yds 45)"
+    "breakout tier B: 92% snaps, 18% targets, 31% air yds; no market line yet (Sleeper receiving yds 46); held (wk12: 90% snaps, 22% targets, 73% air yds)"
    ]
   },
   {
-   "J": null,
+   "J": -2.101,
    "key": "kyle pitts",
    "name": "Kyle Pitts Sr.",
-   "reason": "no roster spot exists",
+   "reason": "J -2.10 < 3.0 at its best spot (Nick Cross) \u2014 J -2.10 = playoff-first: 0.10x+0.37 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.68 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 84% snaps, 24% targets, 8% air yds; no market line yet (Sleeper receiving yds 36)",
-    "week-14 hole at TE (Trey McBride on bye); Kyle Pitts Sr. 9.3 is the best free TE on week-14 values"
-   ]
-  },
-  {
-   "J": null,
-   "key": "mack hollins",
-   "name": "Mack Hollins",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 8.5",
-   "reasons": [
-    "breakout tier B: 77% snaps, 14% targets, 39% air yds; no market line yet, and no Sleeper line either"
-   ]
-  },
-  {
-   "J": null,
-   "key": "makai lemon",
-   "name": "Makai Lemon",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.5 under your weakest 8.5",
-   "reasons": [
-    "breakout tier B: 87% snaps, 19% targets, 15% air yds; no market line yet (Sleeper receiving yds 36)"
+    "breakout tier B: 74% snaps, 15% targets, 22% air yds; no market line yet (Sleeper receiving yds 27); held (wk12: 84% snaps, 24% targets, 8% air yds)",
+    "week-14 hole at TE (Trey McBride on bye); Kyle Pitts Sr. 6.9 is the best free TE on week-14 values"
    ]
   },
   {
    "J": null,
    "key": "malachi fields",
    "name": "Malachi Fields",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.7 under your weakest 8.5",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.5 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 88% snaps, 36% targets, 78% air yds; no market line yet (Sleeper receiving yds 41)"
+    "breakout tier B: 83% snaps, 21% targets, 10% air yds; no market line yet (Sleeper receiving yds 37); held (wk12: 88% snaps, 36% targets, 78% air yds)"
    ]
   },
   {
-   "J": null,
+   "J": -2.123,
    "key": "mark andrews",
    "name": "Mark Andrews",
-   "reason": "no roster spot exists",
+   "reason": "J -2.12 < 3.0 at its best spot (Nick Cross) \u2014 J -2.12 = playoff-first: 0.10x+0.53 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.06 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Mark Andrews 7.5 is the best free TE on week-14 values"
+    "week-14 hole at TE (Trey McBride on bye); Mark Andrews 7.0 is the best free TE on week-14 values"
    ]
   },
   {
-   "J": null,
-   "key": "mason taylor",
-   "name": "Mason Taylor",
-   "reason": "no roster spot exists",
+   "J": -1.662,
+   "key": "mason rudolph",
+   "name": "Mason Rudolph",
+   "reason": "J -1.66 < 3.0 at its best spot (Nick Cross) \u2014 J -1.66 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+4.08 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 78% snaps, 14% targets, 21% air yds; no market line yet, and no Sleeper line either; held (wk11: 83% snaps, 10% targets, 23% air yds)"
+    "QB weekly upgrade: Mason Rudolph 28.6 vs starter Dak Prescott 0.0"
    ]
   },
   {
-   "J": null,
+   "J": 0.113,
    "key": "matt gay",
    "name": "Matt Gay",
-   "reason": "no roster spot exists",
+   "reason": "J +0.11 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.11 = playoff-first: 0.10x+13.64 (wk 14) + 1.50x+0.17 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Matt Gay 13.1 is the best free K on week-14 values"
+    "K weekly upgrade: Matt Gay 13.6 vs starter Brandon Aubrey 0.0",
+    "week-14 hole at K (Brandon Aubrey on bye); Matt Gay 13.6 is the best free K on week-14 values"
    ]
   },
   {
-   "J": null,
-   "key": "mike mayer",
-   "name": "Michael Mayer",
-   "reason": "no roster spot exists",
-   "reasons": [
-    "breakout tier B: 76% snaps, 33% targets, 72% air yds; no market line yet, and no Sleeper line either",
-    "week-14 hole at TE (Trey McBride on bye); Michael Mayer 7.5 is the best free TE on week-14 values"
-   ]
-  },
-  {
-   "J": null,
+   "J": -1.982,
    "key": "omarion hampton",
    "name": "Omarion Hampton",
-   "reason": "no roster spot exists",
+   "reason": "J -1.98 < 3.0 at its best spot (Nick Cross) \u2014 J -1.98 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.88 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 68% snaps, 73% of RB touches; no market line yet (Sleeper rushing yds 57); held (wk11: 55% snaps, 60% of RB touches)",
-    "depth: Omarion Hampton 13.1/wk rest-of-season vs your weakest bench RB 8.9 (W projection 13.1 (usage says starter; the preseason number is stale))"
+    "breakout tier B: 54% snaps, 70% of RB touches; no market line yet (Sleeper rushing yds 71); held (wk12: 68% snaps, 73% of RB touches)",
+    "RB weekly upgrade: Omarion Hampton 13.5 vs starter Jaylen Warren 11.4",
+    "depth: Omarion Hampton 13.5/wk rest-of-season vs your weakest bench RB 8.9 (W projection 13.5 (usage says starter; the preseason number is stale))"
    ]
   },
   {
-   "J": null,
+   "J": -1.98,
    "key": "pat freiermuth",
    "name": "Pat Freiermuth",
-   "reason": "no roster spot exists",
+   "reason": "J -1.98 < 3.0 at its best spot (Nick Cross) \u2014 J -1.98 = playoff-first: 0.10x+0.78 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.12 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at TE (Trey McBride on bye); Pat Freiermuth 7.7 is the best free TE on week-14 values"
+    "breakout tier B: 75% snaps, 21% targets, 5% air yds; no market line yet (Sleeper receiving yds 26)",
+    "week-14 hole at TE (Trey McBride on bye); Pat Freiermuth 7.3 is the best free TE on week-14 values"
    ]
   },
   {
    "J": null,
+   "key": "quay walker",
+   "name": "Quay Walker",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "LB weekly upgrade: Quay Walker 19.7 vs starter Carson Schwesinger 0.0"
+   ]
+  },
+  {
+   "J": null,
+   "key": "quincy williams",
+   "name": "Quincy Williams",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "LB weekly upgrade: Quincy Williams 20.1 vs starter Carson Schwesinger 0.0"
+   ]
+  },
+  {
+   "J": -0.261,
    "key": "ryan fitzgerald",
    "name": "Ryan Fitzgerald",
-   "reason": "no roster spot exists",
+   "reason": "J -0.26 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.26 = playoff-first: 0.10x+12.39 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Ryan Fitzgerald 13.6 is the best free K on week-14 values",
-    "week-14 K stream: Ryan Fitzgerald 13.6 vs your best 0.0 (W projection x own implied total 23.0/19.5)"
+    "week-14 hole at K (Brandon Aubrey on bye); Ryan Fitzgerald 12.4 is the best free K on week-14 values"
    ]
   },
   {
    "J": null,
-   "key": "samaje perine",
-   "name": "Samaje Perine",
-   "reason": "no roster spot exists",
+   "key": "ryan flournoy",
+   "name": "Ryan Flournoy",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 49% snaps, 50% of RB touches; no market line yet (Sleeper rushing yds 37); held (wk11: 50% snaps, 42% of RB touches)"
+    "breakout tier B: 79% snaps, 19% targets, 22% air yds; no market line yet, and no Sleeper line either"
    ]
   },
   {
-   "J": null,
-   "key": "simi fehoko",
-   "name": "Simi Fehoko",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.5 under your weakest 8.5",
-   "reasons": [
-    "breakout tier B: 92% snaps, 26% targets, 38% air yds; no market line yet (Sleeper receiving yds 32)"
-   ]
-  },
-  {
-   "J": null,
+   "J": -2.199,
    "key": "tony richardson",
    "name": "Anthony Richardson Sr.",
-   "reason": "no roster spot exists",
+   "reason": "J -2.20 < 3.0 at its best spot (Nick Cross) \u2014 J -2.20 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.29 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
+    "QB weekly upgrade: Anthony Richardson Sr. 26.3 vs starter Dak Prescott 0.0",
     "registry add_yes (priority 2): HH superflex: an unowned NFL starter. A fourth QB behind Dak, Goff and Stafford (Stafford "
    ]
   },
   {
    "J": null,
-   "key": "trey smack",
-   "name": "Trey Smack",
-   "reason": "no roster spot exists",
+   "key": "treylon burks",
+   "name": "Treylon Burks",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.8 under your weakest 11.0",
    "reasons": [
-    "week-14 hole at K (Brandon Aubrey on bye); Trey Smack 12.0 is the best free K on week-14 values"
+    "breakout tier B: 79% snaps, 11% targets, 40% air yds; no market line yet (Sleeper receiving yds 44)"
+   ]
+  },
+  {
+   "J": -2.106,
+   "key": "tyler higbee",
+   "name": "Tyler Higbee",
+   "reason": "J -2.11 < 3.0 at its best spot (Nick Cross) \u2014 J -2.11 = playoff-first: 0.10x+0.96 (wk 14) + 1.50x-0.38 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.32 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "breakout tier B: 85% snaps, 14% targets, 35% air yds; no market line yet (Sleeper receiving yds 32)",
+    "TE weekly upgrade: Tyler Higbee 7.4 vs starter Trey McBride 0.0",
+    "week-14 hole at TE (Trey McBride on bye); Tyler Higbee 7.4 is the best free TE on week-14 values"
+   ]
+  },
+  {
+   "J": -0.347,
+   "key": "wil lutz",
+   "name": "Wil Lutz",
+   "reason": "J -0.35 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.35 = playoff-first: 0.10x+11.53 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "week-14 hole at K (Brandon Aubrey on bye); Wil Lutz 11.5 is the best free K on week-14 values"
    ]
   },
   {
    "J": null,
-   "key": "will shipley",
-   "name": "Will Shipley",
-   "reason": "no roster spot exists",
+   "key": "xavier hutchinson",
+   "name": "Xavier Hutchinson",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.3 under your weakest 11.0",
    "reasons": [
-    "breakout tier B: 83% snaps, 69% of RB touches; no market line yet (Sleeper rushing yds 29)"
+    "breakout tier B: 80% snaps, 18% targets, 46% air yds; no market line yet (Sleeper receiving yds 31)"
    ]
   }
  ],
- "spots": [],
- "week": 13,
+ "spots": [
+  {
+   "id": "drop:brandon aubrey",
+   "kind": "swap",
+   "label": "Brandon Aubrey",
+   "taken_by": "Jason Sanders",
+   "tier": 2
+  },
+  {
+   "id": "drop:tj watt",
+   "kind": "drop",
+   "label": "T.J. Watt",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:rashee rice",
+   "kind": "drop",
+   "label": "Rashee Rice",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:kam curl",
+   "kind": "drop",
+   "label": "Kam Curl",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:nick cross",
+   "kind": "drop",
+   "label": "Nick Cross",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:jalen ramsey",
+   "kind": "drop",
+   "label": "Jalen Ramsey",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:budda baker",
+   "kind": "drop",
+   "label": "Budda Baker",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:cooper dejean",
+   "kind": "drop",
+   "label": "Cooper DeJean",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:carson schwesinger",
+   "kind": "drop",
+   "label": "Carson Schwesinger",
+   "taken_by": null,
+   "tier": 3
+  },
+  {
+   "id": "drop:foyesade oluokun",
+   "kind": "drop",
+   "label": "Foyesade Oluokun",
+   "taken_by": null,
+   "tier": 3
+  }
+ ],
+ "week": 14,
  "weights": {
   "K_ACQ": 1.0,
   "K_CHURN": 0.5,
@@ -586,9 +1086,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 276.6500000000001,
-  "note": "final lineup = current lineup (the engine's own number)",
+  "mean": 266.2242227024554,
+  "note": "sampled on the planner's final lineup",
   "p_med": null,
-  "p_opp": 0.0
+  "p_opp": 0.289
  }
 }

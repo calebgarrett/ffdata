@@ -14440,11 +14440,12 @@
   ],
   "verdict": "WARN",
   "week": 10,
-  "status": "executed",
+  "status": "superseded",
   "provisional": true,
   "resolves_at": "2026-11-15T16:05-05:00",
   "reverses": "f90a33f3",
-  "status_ts": "2026-11-11T22:47-05:00"
+  "status_ts": "2026-11-11T22:47-05:00",
+  "superseded_by": "82b18eec"
  },
  {
   "id": "d91161cb",
@@ -15253,11 +15254,12 @@
   ],
   "verdict": "WARN",
   "week": 11,
-  "status": "executed",
+  "status": "superseded",
   "provisional": false,
   "resolves_at": "2026-11-22T13:00-05:00",
   "reverses": null,
-  "status_ts": "2026-11-17T21:22-05:00"
+  "status_ts": "2026-11-17T21:22-05:00",
+  "superseded_by": "c49504cf"
  },
  {
   "id": "90fdab9a",
@@ -16498,10 +16500,11 @@
   ],
   "verdict": "PASS",
   "week": 13,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-08T15:48-05:00"
  },
  {
   "id": "516de859",
@@ -16886,10 +16889,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-08T15:48-05:00"
  },
  {
   "id": "dba2b6af",
@@ -17216,10 +17220,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-08T15:48-05:00"
  },
  {
   "id": "777c963c",
@@ -17275,10 +17280,11 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "expired",
   "provisional": false,
   "resolves_at": "2026-12-03T20:15-05:00",
-  "reverses": "53bddf78"
+  "reverses": "53bddf78",
+  "status_ts": "2026-12-08T15:48-05:00"
  },
  {
   "id": "a3ce2cd4",
@@ -17312,9 +17318,192 @@
   ],
   "verdict": "WARN",
   "week": 13,
-  "status": "proposed",
+  "status": "expired",
   "provisional": true,
   "resolves_at": "2026-12-06T20:20-05:00",
-  "reverses": "a3ce2cd4"
+  "reverses": "a3ce2cd4",
+  "status_ts": "2026-12-08T15:48-05:00"
+ },
+ {
+  "id": "86cfa7c0",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "BSB",
+  "kind": "start",
+  "subject": "Justin Herbert",
+  "call": "start Justin Herbert at QB",
+  "detail": "over Sam Darnold +1.07",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-13T16:05-05:00",
+  "reverses": null
+ },
+ {
+  "id": "8b77ffc0",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "BSB",
+  "kind": "add",
+  "subject": "New York Giants",
+  "call": "stream New York Giants for week 15, drop 49ers",
+  "detail": "DEF: NYG 18.0 vs yours Vikings 24.0 \u2014 edge 6.0 implied pts",
+  "evidence": [
+   "vegas"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "eee6ffda",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Matthew Stafford",
+  "call": "start Matthew Stafford at QB",
+  "detail": "over Dak Prescott +33.56",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-13T16:25-05:00",
+  "reverses": null
+ },
+ {
+  "id": "40bb8ccb",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Blake Corum",
+  "call": "start Blake Corum at RB",
+  "detail": "over Jaylen Warren +2.44",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-13T16:25-05:00",
+  "reverses": null
+ },
+ {
+  "id": "c49504cf",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Rome Odunze",
+  "call": "start Rome Odunze at W/R/T",
+  "detail": "over Rashee Rice +3.16",
+  "evidence": [
+   "kalshi",
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": true,
+  "resolves_at": "2026-12-13T13:00-05:00",
+  "reverses": "1250a115"
+ },
+ {
+  "id": "82b18eec",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Kam Curl",
+  "call": "start Kam Curl at D",
+  "detail": "over Carson Schwesinger +13.08",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-13T16:25-05:00",
+  "reverses": "03d276df"
+ },
+ {
+  "id": "ee9de328",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Jalen Ramsey",
+  "call": "start Jalen Ramsey at CB",
+  "detail": "over Budda Baker +15.16",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-14T20:15-05:00",
+  "reverses": null
+ },
+ {
+  "id": "ddc0a370",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Jacoby Brissett",
+  "call": "add Jacoby Brissett (QB) over Dak Prescott",
+  "detail": "+28.94/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "551694c8",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Mason Rudolph",
+  "call": "add Mason Rudolph (QB) over Dak Prescott",
+  "detail": "+28.59/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "b1aac1f8",
+  "ts": "2026-12-08T15:48-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Anthony Richardson Sr.",
+  "call": "add Anthony Richardson Sr. (QB) over Dak Prescott",
+  "detail": "+26.27/wk",
+  "evidence": [
+   "kalshi",
+   "sleeper"
+  ],
+  "verdict": "PASS",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
  }
 ]
