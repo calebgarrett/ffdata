@@ -17373,10 +17373,11 @@
   ],
   "verdict": "WARN",
   "week": 14,
-  "status": "proposed",
+  "status": "executed",
   "provisional": false,
   "resolves_at": "2026-12-13T16:25-05:00",
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-09T00:32-05:00"
  },
  {
   "id": "40bb8ccb",
@@ -17446,10 +17447,11 @@
   ],
   "verdict": "WARN",
   "week": 14,
-  "status": "proposed",
+  "status": "executed",
   "provisional": false,
   "resolves_at": "2026-12-14T20:15-05:00",
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-09T00:32-05:00"
  },
  {
   "id": "ddc0a370",
@@ -17501,7 +17503,101 @@
   ],
   "verdict": "PASS",
   "week": 14,
+  "status": "superseded",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null,
+  "superseded_by": "72627dae"
+ },
+ {
+  "id": "51e6e485",
+  "ts": "2026-12-09T00:32-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Kevin Winston Jr.",
+  "call": "add Kevin Winston Jr. (DB) over Nick Cross",
+  "detail": "+4.41/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "15c890d6",
+  "ts": "2026-12-09T00:32-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Cleveland Browns",
+  "call": "add Cleveland Browns (DEF) over Texans",
+  "detail": "+2.52/wk",
+  "evidence": [
+   "sleeper",
+   "vegas"
+  ],
+  "verdict": "PASS",
+  "week": 14,
   "status": "proposed",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "a8dc3616",
+  "ts": "2026-12-09T00:32-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Alontae Taylor",
+  "call": "add Alontae Taylor (DB) over Nick Cross",
+  "detail": "+2.11/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": null
+ },
+ {
+  "id": "72627dae",
+  "ts": "2026-12-09T00:32-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Anthony Richardson Sr.",
+  "call": "drop Dak Prescott -> add Anthony Richardson Sr.",
+  "detail": "+26.8 week",
+  "evidence": [
+   "kalshi",
+   "sleeper",
+   "usage"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "b1aac1f8"
+ },
+ {
+  "id": "59d62cb8",
+  "ts": "2026-12-09T00:32-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Brandon McManus",
+  "call": "stream Brandon McManus for week 15, drop Cameron Dicker",
+  "detail": "K: LAR 29.2 vs yours Cameron Dicker 25.0 \u2014 edge 4.2 implied pts",
+  "evidence": [
+   "vegas"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
   "provisional": false,
   "resolves_at": null,
   "reverses": null
