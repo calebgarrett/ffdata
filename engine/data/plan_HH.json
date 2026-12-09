@@ -11,7 +11,7 @@
  "excluded": [
   {
    "player": "Matthew Stafford",
-   "reason": "gate: G6-magnitude 33.669637717408584 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is b"
+   "reason": "gate: G6-magnitude 33.61963771740859 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Jaylen Warren",
@@ -31,7 +31,7 @@
   },
   {
    "player": "Jared Goff",
-   "reason": "gate: G6-magnitude 41.58313374555541 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
+   "reason": "gate: G6-magnitude 41.37535626233904 below QB season bounds [60,600] \u2014 bad read, not a bold number; G14-superflex superflex: 3 QBs for 2 QB-eligible slots \u2014 QB3 is by"
   },
   {
    "player": "Trey McBride",
@@ -85,11 +85,11 @@
    "RB": "blake corum",
    "S": "nick cross",
    "TE": "darren waller",
-   "W/R": "jamarr chase",
+   "W/R": "drake london",
    "W/R/T": "rome odunze",
-   "WR": "drake london"
+   "WR": "jamarr chase"
   },
-  "optimal_before_moves": 283.34,
+  "optimal_before_moves": 278.54,
   "slots": {
    "CB": "Jalen Ramsey",
    "D": "Foyesade Oluokun",
@@ -103,13 +103,13 @@
    "RB": "Blake Corum",
    "S": "Nick Cross",
    "TE": "Darren Waller",
-   "W/R": "Ja'Marr Chase",
+   "W/R": "Drake London",
    "W/R/T": "Rome Odunze",
-   "WR": "Drake London"
+   "WR": "Ja'Marr Chase"
   },
-  "total": 283.34
+  "total": 278.54
  },
- "made": "2026-12-09T00:33-05:00",
+ "made": "2026-12-09T15:37-05:00",
  "mechanics": [
   {
    "rule": "Free agents are immediate unless his game is in progress",
@@ -149,7 +149,7 @@
  ],
  "moves": [
   {
-   "J": 3.852,
+   "J": 3.922,
    "add_key": null,
    "add_name": null,
    "at": null,
@@ -157,7 +157,7 @@
    "drop_name": null,
    "eff": "W",
    "fam": "RB",
-   "gain": 3.85,
+   "gain": 3.92,
    "gates": {
     "add": null,
     "drop": null
@@ -168,7 +168,7 @@
    "phase": "early",
    "provisional": true,
    "reasons": [
-    "+3.85 this week",
+    "+3.92 this week",
     "no player market posted yet for his game"
    ],
    "sit": "Jaylen Warren",
@@ -197,13 +197,13 @@
     }
    ],
    "value_terms": {
-    "J": 3.852,
-    "dS_W": 3.852
+    "J": 3.922,
+    "dS_W": 3.922
    },
    "when": "before kickoff Sun Dec 13, 4:25 pm ET"
   },
   {
-   "J": 3.544,
+   "J": 1.332,
    "add_key": null,
    "add_name": null,
    "at": null,
@@ -211,7 +211,7 @@
    "drop_name": null,
    "eff": "W",
    "fam": "WR",
-   "gain": 3.54,
+   "gain": 1.33,
    "gates": {
     "add": null,
     "drop": null
@@ -222,7 +222,8 @@
    "phase": "early",
    "provisional": true,
    "reasons": [
-    "+3.54 this week",
+    "+1.33 this week",
+    "inside the 1.5-pt noise band",
     "no player market posted yet for his game"
    ],
    "sit": "Rashee Rice",
@@ -251,8 +252,8 @@
     }
    ],
    "value_terms": {
-    "J": 3.544,
-    "dS_W": 3.544
+    "J": 1.332,
+    "dS_W": 1.332
    },
    "when": "before kickoff Sun Dec 13, 1:00 pm ET"
   }
@@ -260,40 +261,48 @@
  "notes": [],
  "rejected": [
   {
-   "J": -3.547,
+   "J": -3.829,
    "key": "DST:CLE",
    "name": "Cleveland Browns",
-   "reason": "J -3.55 < 3.0 at its best spot (Nick Cross) \u2014 J -3.55 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.64 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-3.09 (bench boom) + 0.2x-13.46 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -3.83 < 3.0 at its best spot (Nick Cross) \u2014 J -3.83 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.44 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-3.07 (bench boom) + 0.2x-13.38 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "DEF weekly upgrade: Cleveland Browns 26.6 vs starter Texans 24.1",
-    "week-15 DEF stream: Cleveland Browns 24.9 vs your best 24.3 (W line re-scored on the week-15 opponent implied total 22.5)"
+    "DEF weekly upgrade: Cleveland Browns 26.4 vs starter Texans 24.1"
    ]
   },
   {
-   "J": -3.705,
+   "J": -3.716,
    "key": "DST:GB",
    "name": "Green Bay Packers",
-   "reason": "J -3.71 < 3.0 at its best spot (Nick Cross) \u2014 J -3.71 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.53 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-3.09 (bench boom) + 0.2x-13.46 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -3.72 < 3.0 at its best spot (Nick Cross) \u2014 J -3.72 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.51 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-3.07 (bench boom) + 0.2x-13.38 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-15 DEF stream: Green Bay Packers 24.8 vs your best 24.3 (W line re-scored on the week-15 opponent implied total 17.5)"
+   ]
+  },
+  {
+   "J": -3.769,
+   "key": "DST:LV",
+   "name": "Las Vegas Raiders",
+   "reason": "J -3.77 < 3.0 at its best spot (Nick Cross) \u2014 J -3.77 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.48 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-3.07 (bench boom) + 0.2x-13.38 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "week-15 DEF stream: Las Vegas Raiders 24.8 vs your best 24.3 (W line re-scored on the week-15 opponent implied total 23.0)"
    ]
   },
   {
    "J": null,
    "key": "aaron jones",
    "name": "Aaron Jones Sr.",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.3 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.6 under your weakest 11.3",
    "reasons": [
-    "breakout tier B: 42% snaps, 45% of RB touches; Kalshi rushing yds 38 vs Sleeper 43 (-11%) \u2014 a part-time line, under the 40 starter floor; held (wk12: 41% snaps, 48% of RB touches)"
+    "breakout tier B: 42% snaps, 45% of RB touches; Kalshi rushing yds 40 vs Sleeper 43 (-7%) \u2014 a part-time line, under the 40 starter floor; held (wk12: 41% snaps, 48% of RB touches)"
    ]
   },
   {
-   "J": -10.109,
+   "J": -10.411,
    "key": "aj barner",
    "name": "AJ Barner",
-   "reason": "J -10.11 < 3.0 at its best spot (Budda Baker) \u2014 J -10.11 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.88 (wk 15) + 0.90x-2.88 (wk 16) + 0.54x-2.88 (wk 17) + 0.1x-1.42 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -10.41 < 3.0 at its best spot (Budda Baker) \u2014 J -10.41 = playoff-first: 0.10x+0.81 (wk 14) + 1.50x-3.02 (wk 15) + 0.90x-3.02 (wk 16) + 0.54x-3.02 (wk 17) + 0.1x-1.27 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 90% snaps, 14% targets, 30% air yds; Kalshi receiving yds 27 vs Sleeper 22 (+21%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 100% snaps, 21% targets, 9% air yds)"
+    "breakout tier B: 90% snaps, 14% targets, 30% air yds; Kalshi receiving yds 26 vs Sleeper 22 (+19%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 100% snaps, 21% targets, 9% air yds)"
    ]
   },
   {
@@ -302,86 +311,86 @@
    "name": "Alontae Taylor",
    "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
    "reasons": [
-    "DB weekly upgrade: Alontae Taylor 15.6 vs starter Nick Cross 13.5"
+    "DB weekly upgrade: Alontae Taylor 15.5 vs starter Nick Cross 13.4"
    ]
   },
   {
    "J": null,
    "key": "ameer abdullah",
    "name": "Ameer Abdullah",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 3.6 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 3.6 under your weakest 11.3",
    "reasons": [
-    "breakout tier B: 48% snaps, 64% of RB touches; no market line yet (Sleeper rushing yds 15)"
+    "breakout tier B: 48% snaps, 64% of RB touches; no market line yet (Sleeper rushing yds 16)"
    ]
   },
   {
    "J": null,
    "key": "audric estime",
    "name": "Audric Estime",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.5 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.6 under your weakest 11.3",
    "reasons": [
-    "breakout tier B: 49% snaps, 49% of RB touches; Kalshi rushing yds 41 vs Sleeper 37 (+12%)"
+    "breakout tier B: 49% snaps, 49% of RB touches; Kalshi rushing yds 42 vs Sleeper 37 (+13%)"
    ]
   },
   {
-   "J": -10.18,
+   "J": -10.519,
    "key": "cade otton",
    "name": "Cade Otton",
-   "reason": "J -10.18 < 3.0 at its best spot (Budda Baker) \u2014 J -10.18 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.88 (wk 15) + 0.90x-2.88 (wk 16) + 0.54x-2.88 (wk 17) + 0.1x-2.13 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -10.52 < 3.0 at its best spot (Budda Baker) \u2014 J -10.52 = playoff-first: 0.10x+0.59 (wk 14) + 1.50x-3.02 (wk 15) + 0.90x-3.02 (wk 16) + 0.54x-3.02 (wk 17) + 0.1x-2.14 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 91% snaps, 14% targets, 30% air yds; Kalshi receiving yds 32 vs Sleeper 33 (-3%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 83% snaps, 17% targets, 16% air yds)"
+    "breakout tier B: 91% snaps, 14% targets, 30% air yds; Kalshi receiving yds 31 vs Sleeper 33 (-5%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 83% snaps, 17% targets, 16% air yds)"
    ]
   },
   {
    "J": null,
    "key": "caleb douglas",
    "name": "Caleb Douglas",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 10.0 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.2 under your weakest 10.8",
    "reasons": [
-    "breakout tier B: 70% snaps, 24% targets, 41% air yds; no market line yet (Sleeper receiving yds 51); held (wk12: 86% snaps, 22% targets, 31% air yds)"
+    "breakout tier B: 70% snaps, 24% targets, 41% air yds; no market line yet (Sleeper receiving yds 46); held (wk12: 86% snaps, 22% targets, 31% air yds)"
    ]
   },
   {
    "J": null,
    "key": "chris bell",
    "name": "Chris Bell",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.5 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.0 under your weakest 10.8",
    "reasons": [
-    "breakout tier B: 74% snaps, 12% targets, 31% air yds; no market line yet (Sleeper receiving yds 27)"
+    "breakout tier B: 74% snaps, 12% targets, 31% air yds; no market line yet (Sleeper receiving yds 25)"
    ]
   },
   {
-   "J": -1.407,
+   "J": -1.394,
    "key": "colby parkinson",
    "name": "Colby Parkinson",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 83% snaps, 18% targets, 18% air yds; Kalshi receiving yds 24 vs Sleeper 24 (+1%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 83% snaps, 18% targets, 18% air yds; Kalshi receiving yds 23 vs Sleeper 24 (-4%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
    "J": null,
    "key": "david montgomery",
    "name": "David Montgomery",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.0 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 0.0 under your weakest 11.3",
    "reasons": [
-    "breakout tier B: 45% snaps, 48% of RB touches; no market line yet (Sleeper rushing yds 32); held (wk12: 57% snaps, 53% of RB touches)"
+    "breakout tier B: 45% snaps, 48% of RB touches; no market line yet, and no Sleeper line either; held (wk12: 57% snaps, 53% of RB touches)"
    ]
   },
   {
    "J": null,
    "key": "devaughn vele",
    "name": "Devaughn Vele",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.3 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.3 under your weakest 10.8",
    "reasons": [
-    "breakout tier B: 93% snaps, 21% targets, 23% air yds; Kalshi receiving yds 32 vs Sleeper 34 (-6%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 90% snaps, 21% targets, 16% air yds)"
+    "breakout tier B: 93% snaps, 21% targets, 23% air yds; Kalshi receiving yds 32 vs Sleeper 34 (-5%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 90% snaps, 21% targets, 16% air yds)"
    ]
   },
   {
    "J": null,
    "key": "devin singletary",
    "name": "Devin Singletary",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 2.7 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 2.5 under your weakest 11.3",
    "reasons": [
     "breakout tier B: 78% snaps, 50% of RB touches; no market line yet (Sleeper rushing yds 11)"
    ]
@@ -390,7 +399,7 @@
    "J": null,
    "key": "harrison wallace",
    "name": "Harrison Wallace III",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 73% snaps, 42% targets, 30% air yds; no market line yet, and no Sleeper line either"
    ]
@@ -399,7 +408,7 @@
    "J": null,
    "key": "isaac teslaa",
    "name": "Isaac TeSlaa",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.3 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.3 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 70% snaps, 3% targets, 37% air yds; no market line yet (Sleeper receiving yds 22)"
    ]
@@ -408,7 +417,7 @@
    "J": null,
    "key": "jacory croskey merritt",
    "name": "Jacory Croskey-Merritt",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.1 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.1 under your weakest 11.3",
    "reasons": [
     "breakout tier B: 57% snaps, 75% of RB touches; no market line yet (Sleeper rushing yds 40); held (wk12: 43% snaps, 50% of RB touches)"
    ]
@@ -417,34 +426,25 @@
    "J": null,
    "key": "jakobi meyers",
    "name": "Jakobi Meyers",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.8 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.8 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 92% snaps, 39% targets, 75% air yds; no market line yet (Sleeper receiving yds 41); held (wk12: 88% snaps, 26% targets, 35% air yds)"
    ]
   },
   {
-   "J": null,
-   "key": "jaquan brisker",
-   "name": "Jaquan Brisker",
-   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
-   "reasons": [
-    "DB weekly upgrade: Jaquan Brisker 15.2 vs starter Nick Cross 13.5"
-   ]
-  },
-  {
-   "J": 1.645,
+   "J": 1.637,
    "key": "jason sanders",
    "name": "Jason Sanders",
-   "reason": "J +1.65 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +1.65 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+1.13 (wk 15) + 0.90x+1.01 (wk 16) + 0.54x+1.01 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J +1.64 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +1.64 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+1.12 (wk 15) + 0.90x+1.01 (wk 16) + 0.54x+1.01 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-15 K stream: Jason Sanders 14.2 vs your best 13.1 (W projection x own implied total 21.5/17.0)"
    ]
   },
   {
-   "J": 0.043,
+   "J": -0.084,
    "key": "joey slye",
    "name": "Joey Slye",
-   "reason": "J +0.04 < 3.0 at its best spot (Brandon Aubrey) \u2014 J +0.04 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+1.03 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.08 < 3.0 at its best spot (Brandon Aubrey) \u2014 J -0.08 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.94 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "week-15 K stream: Joey Slye 14.1 vs your best 13.1 (W projection x own implied total 23.0/20.0)"
    ]
@@ -453,9 +453,9 @@
    "J": null,
    "key": "jordan mason",
    "name": "Jordan Mason",
-   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.1 under your weakest 11.4",
+   "reason": "sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 8.9 under your weakest 11.3",
    "reasons": [
-    "breakout tier B: 46% snaps, 52% of RB touches; Kalshi rushing yds 51 vs Sleeper 54 (-6%); held (wk12: 52% snaps, 52% of RB touches)"
+    "breakout tier B: 46% snaps, 52% of RB touches; Kalshi rushing yds 52 vs Sleeper 54 (-3%); held (wk12: 52% snaps, 52% of RB touches)"
    ]
   },
   {
@@ -464,14 +464,14 @@
    "name": "Kevin Winston Jr.",
    "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
    "reasons": [
-    "DB weekly upgrade: Kevin Winston Jr. 17.9 vs starter Nick Cross 13.5"
+    "DB weekly upgrade: Kevin Winston Jr. 17.8 vs starter Nick Cross 13.4"
    ]
   },
   {
    "J": null,
    "key": "khalil shakir",
    "name": "Khalil Shakir",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.1 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.1 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 70% snaps, 23% targets, 26% air yds; no market line yet (Sleeper receiving yds 46)"
    ]
@@ -480,40 +480,41 @@
    "J": null,
    "key": "konata mumpfield",
    "name": "Konata Mumpfield",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 9.9 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 10.0 under your weakest 10.8",
    "reasons": [
-    "breakout tier A: 92% snaps, 18% targets, 31% air yds; Kalshi receiving yds 54 vs Sleeper 46 (+16%); held (wk12: 90% snaps, 22% targets, 73% air yds)"
+    "breakout tier A: 92% snaps, 18% targets, 31% air yds; Kalshi receiving yds 53 vs Sleeper 46 (+15%); held (wk12: 90% snaps, 22% targets, 73% air yds)"
    ]
   },
   {
-   "J": -10.186,
+   "J": -10.513,
    "key": "kyle pitts",
    "name": "Kyle Pitts Sr.",
-   "reason": "J -10.19 < 3.0 at its best spot (Budda Baker) \u2014 J -10.19 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.88 (wk 15) + 0.90x-2.88 (wk 16) + 0.54x-2.88 (wk 17) + 0.1x-2.19 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -10.51 < 3.0 at its best spot (Budda Baker) \u2014 J -10.51 = playoff-first: 0.10x+0.57 (wk 14) + 1.50x-3.02 (wk 15) + 0.90x-3.02 (wk 16) + 0.54x-3.02 (wk 17) + 0.1x-2.06 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 74% snaps, 15% targets, 22% air yds; Kalshi receiving yds 31 vs Sleeper 28 (+9%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 84% snaps, 24% targets, 8% air yds)"
+    "breakout tier B: 74% snaps, 15% targets, 22% air yds; Kalshi receiving yds 30 vs Sleeper 28 (+6%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 84% snaps, 24% targets, 8% air yds)"
    ]
   },
   {
    "J": null,
    "key": "malachi fields",
    "name": "Malachi Fields",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.6 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.7 under your weakest 10.8",
    "reasons": [
-    "breakout tier B: 83% snaps, 21% targets, 10% air yds; Kalshi receiving yds 38 vs Sleeper 37 (+3%); held (wk12: 88% snaps, 36% targets, 78% air yds)"
+    "breakout tier B: 83% snaps, 21% targets, 10% air yds; Kalshi receiving yds 38 vs Sleeper 37 (+2%); held (wk12: 88% snaps, 36% targets, 78% air yds)"
    ]
   },
   {
-   "J": -3.7,
+   "J": -3.608,
    "key": "omarion hampton",
    "name": "Omarion Hampton",
-   "reason": "J -3.70 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.70 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+1.12 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -3.61 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.61 = playoff-first: 0.10x+0.78 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+1.19 (bench boom) + 0.2x-11.52 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 54% snaps, 70% of RB touches; Kalshi rushing yds 65 vs Sleeper 71 (-9%); held (wk12: 68% snaps, 73% of RB touches)"
+    "breakout tier B: 54% snaps, 70% of RB touches; Kalshi rushing yds 68 vs Sleeper 72 (-6%); held (wk12: 68% snaps, 73% of RB touches)",
+    "RB weekly upgrade: Omarion Hampton 12.9 vs starter Jaylen Warren 11.3"
    ]
   },
   {
-   "J": -1.261,
+   "J": -1.191,
    "key": "pat freiermuth",
    "name": "Pat Freiermuth",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
@@ -523,18 +524,27 @@
   },
   {
    "J": null,
+   "key": "reed blankenship",
+   "name": "Reed Blankenship",
+   "reason": "gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])",
+   "reasons": [
+    "DB weekly upgrade: Reed Blankenship 16.0 vs starter Nick Cross 13.4"
+   ]
+  },
+  {
+   "J": null,
    "key": "ryan flournoy",
    "name": "Ryan Flournoy",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 79% snaps, 19% targets, 22% air yds; no market line yet, and no Sleeper line either"
    ]
   },
   {
-   "J": -3.876,
+   "J": -3.868,
    "key": "tony richardson",
    "name": "Anthony Richardson Sr.",
-   "reason": "J -3.88 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.88 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.63 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -3.87 < 3.0 at its best spot (Rashee Rice) \u2014 J -3.87 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.64 (bench boom) + 0.2x-11.52 (depth) - 1.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "registry add_yes (priority 2): HH superflex: an unowned NFL starter. A fourth QB behind Dak, Goff and Stafford (Stafford "
    ]
@@ -543,27 +553,27 @@
    "J": null,
    "key": "treylon burks",
    "name": "Treylon Burks",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.9 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.8 under your weakest 10.8",
    "reasons": [
     "breakout tier B: 79% snaps, 11% targets, 40% air yds; no market line yet (Sleeper receiving yds 44)"
    ]
   },
   {
-   "J": -1.405,
+   "J": -1.291,
    "key": "tyler higbee",
    "name": "Tyler Higbee",
    "reason": "best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 85% snaps, 14% targets, 35% air yds; Kalshi receiving yds 30 vs Sleeper 32 (-6%) \u2014 a part-time line, under the 35 starter floor"
+    "breakout tier B: 85% snaps, 14% targets, 35% air yds; Kalshi receiving yds 30 vs Sleeper 32 (-7%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
    "J": null,
    "key": "xavier hutchinson",
    "name": "Xavier Hutchinson",
-   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.4 under your weakest 11.0",
+   "reason": "sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 6.4 under your weakest 10.8",
    "reasons": [
-    "breakout tier B: 80% snaps, 18% targets, 46% air yds; no market line yet (Sleeper receiving yds 32)"
+    "breakout tier B: 80% snaps, 18% targets, 46% air yds; no market line yet (Sleeper receiving yds 31)"
    ]
   }
  ],
@@ -641,9 +651,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 282.9812397247478,
+  "mean": 278.6362528123045,
   "note": "sampled on the planner's final lineup",
   "p_med": null,
-  "p_opp": 0.4548333333333333
+  "p_opp": 0.455
  }
 }
