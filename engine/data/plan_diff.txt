@@ -1,67 +1,65 @@
-PLAN DIFF — week 14 — Thu Dec 10, 4:24 am ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
+PLAN DIFF — week 14 — Thu Dec 10, 9:53 pm ET  (shadow mode: the card still shows the live calls; FF_PLANNER=1 renders the plan)
 objective: J = 1.0*dS_W + 0.8*dS_W1 + 0.8*dS_rest(mean of weeks W+2..17) + 0.1*d_bench_boom - acq ({'HH': 1.0, 'BSB': 0.0}) - 0.1*bid - 0.5*txns; ship at J >= 3.0
 
 == BSB ================================================================================
   card Decide calls vs the plan:
     (the card has no Decide call in this league)
-    PLAN ONLY PROVISIONAL [lineup] start Justin Herbert at QB ; bench Sam Darnold  [before kickoff Sun Dec 13, 4:05 pm ET]
-              - +1.13 this week
-              - inside the 1.5-pt noise band
   budgets: {"acq_used": 1, "acq_left": null, "acq_reset": null, "acq_reset_verified": null, "fab_left": 24, "ir_free": 0, "open_spots": 0}
-  final lineup week 14: 133.0 pts (optimal before moves 133.0) · P(beat opp) 68% · P(beat median) 59%
-  considered and rejected (14):
-    - Rachaad White: J -0.44 < 3.0 at its best spot (Austin Ekeler) — J -0.44 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.57 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0
-    - Tyrone Tracy Jr.: J -0.45 < 3.0 at its best spot (Austin Ekeler) — J -0.45 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.04 (bench boom) + 0.2x-0.28 (depth) - 0.00 acq - 0.00 FAB($0) - 0
-    - Xavier Worthy: J -0.45 < 3.0 at its best spot (DeMario Douglas) — J -0.45 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.48 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) -
-    - Xavier Restrepo: J -0.47 < 3.0 at its best spot (DeMario Douglas) — J -0.47 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.34 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) -
-    - Michael Pittman Jr.: J -0.55 < 3.0 at its best spot (DeMario Douglas) — J -0.55 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.22 (bench boom) + 0.2x-0.12 (depth) - 0.00 acq - 0.00 FAB($0) -
+  final lineup week 14: 136.9 pts (optimal before moves 136.9) · P(beat opp) 70% · P(beat median) 62%
+  considered and rejected (15):
+    - Rachaad White: J -0.48 < 3.0 at its best spot (Austin Ekeler) — J -0.48 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.24 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0
     - Isaac TeSlaa: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+    - Tyrone Tracy Jr.: J -0.64 < 3.0 at its best spot (Austin Ekeler) — J -0.64 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.04 (bench boom) + 0.2x-1.22 (depth) - 0.00 acq - 0.00 FAB($0) - 0
     - Chris Bell: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Baltimore Ravens: J -0.73 < 3.0 at its best spot (Steelers) — J -0.73 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.53 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-1.17 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 c
     - New York Giants: J -0.73 < 3.0 at its best spot (Steelers) — J -0.73 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.74 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-1.17 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 c
     - Harrison Wallace III: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Pat Freiermuth: J -1.58 < 3.0 at its best spot (Austin Ekeler) — J -1.58 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.45 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0
-    - Dalton Schultz: J -1.60 < 3.0 at its best spot (Austin Ekeler) — J -1.60 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.26 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0
-    - Cade Otton: J -1.61 < 3.0 at its best spot (Austin Ekeler) — J -1.61 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.18 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Dalton Schultz: J -1.75 < 3.0 at its best spot (Austin Ekeler) — J -1.75 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.73 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Xavier Worthy: J -1.75 < 3.0 at its best spot (Austin Ekeler) — J -1.75 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.68 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Mike Gesicki: J -1.77 < 3.0 at its best spot (Austin Ekeler) — J -1.77 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.48 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Pat Freiermuth: J -1.78 < 3.0 at its best spot (Austin Ekeler) — J -1.78 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.38 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Michael Pittman Jr.: J -1.82 < 3.0 at its best spot (Austin Ekeler) — J -1.82 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.06 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0
+    - Cade Otton: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 6.7 under your weakest 10.6
     - MarShawn Lloyd: you dropped him in BSB on 2026-12-04 (<= 7 days, either league)
-  not a clean drop: James Cook III (starter-level usage in his own right (66% snaps, 81% of RB touches)); Josh Jacobs (registry HOLD — HOLD, and START when active: a top-10 RB in the #9 Dec); Drake London (starter-level usage in his own right (89% snaps, 27% targets, 40% air ); Sam LaPorta (starter-level usage in his own right (92% snaps, 24% targets, 9% air y); Isaiah Likely (starter-level usage in his own right (79% snaps, 32% targets, 29% air ); Ryan Flournoy (starter-level usage in his own right (79% snaps, 19% targets, 22% air ); Ray Davis (registry HOLD — HOLD, downgraded. James Cook is the single best asset ); Justin Herbert (you added him 2026-12-04 (<= 7 days) — your decision, not the spot); Baker Mayfield (you added him 2026-12-09 (<= 7 days) — your decision, not the spot); Vikings (registry HOLD — HOLD in Blood Sweat & Beers: the DEF1 through the play)
+    - Romeo Doubs: G15: dropped by Phish Phanatics on 2026-12-10 — a manager let a 163-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)
+  not a clean drop: Justin Herbert (you added him 2026-12-04 (<= 7 days) — your decision, not the spot); James Cook III (starter-level usage in his own right (66% snaps, 81% of RB touches)); Josh Jacobs (registry HOLD — HOLD, and START when active: a top-10 RB in the #9 Dec); Drake London (starter-level usage in his own right (89% snaps, 27% targets, 40% air ); Sam LaPorta (starter-level usage in his own right (92% snaps, 24% targets, 9% air y); Isaiah Likely (starter-level usage in his own right (79% snaps, 32% targets, 29% air ); Ryan Flournoy (starter-level usage in his own right (79% snaps, 19% targets, 22% air ); DeMario Douglas (his game is final / live — finished and live players never move); Ray Davis (registry HOLD — HOLD, downgraded. James Cook is the single best asset ); Baker Mayfield (you added him 2026-12-09 (<= 7 days) — your decision, not the spot); Vikings (registry HOLD — HOLD in Blood Sweat & Beers: the DEF1 through the play)
   UNVERIFIED mechanics: A benched player whose game is over cannot be dropped before the week rolls
 
 == HH ================================================================================
   card Decide calls vs the plan:
-    BOTH      lineup: W/R/T start Rome Odunze over Rashee Rice (+1.74)
-              plan: start Rome Odunze at W/R/T ; bench Rashee Rice  [before kickoff Sun Dec 13, 1:00 pm ET]
+    BOTH      lineup: W/R/T start Jaylen Warren over Rashee Rice (+2.47)
+              plan: start Jaylen Warren at W/R/T ; bench Rashee Rice  [before kickoff Sun Dec 13, 1:00 pm ET]
     CARD ONLY breakout A: add Jacory Croskey-Merritt drop Budda Baker
-              planner: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.6 under your weakest 11.3
+              planner: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 11.6 under your weakest 12.6
   budgets: {"acq_used": 3, "acq_left": 4, "acq_reset": "2026-12-08T07:00-05:00", "acq_reset_verified": false, "fab_left": null, "ir_free": 2, "open_spots": 0}
-  final lineup week 14: 275.9 pts (optimal before moves 275.9) · P(beat opp) 43%
+  final lineup week 14: 278.1 pts (optimal before moves 278.1) · P(beat opp) 45%
   considered and rejected (34):
     - Jason Sanders: J +1.64 < 3.0 at its best spot (Brandon Aubrey) — J +1.64 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+1.13 (wk 15) + 0.90x+1.01 (wk 16) + 0.54x+1.01 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 
     - Joey Slye: J -0.07 < 3.0 at its best spot (Brandon Aubrey) — J -0.07 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.95 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+0.00 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 
     - Tyler Higbee: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+    - Konata Mumpfield: J -1.38 < 3.0 at its best spot (Brandon Aubrey) — J -1.38 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+1.21 (bench boom) + 0.2x-0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 
     - Pat Freiermuth: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
     - Colby Parkinson: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-    - Las Vegas Raiders: J -3.17 < 3.0 at its best spot (Rashee Rice) — J -3.17 = playoff-first: 0.10x+1.24 (wk 14) + 1.50x+0.46 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.70 (bench boom) + 0.2x-11.53 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
-    - Green Bay Packers: J -3.21 < 3.0 at its best spot (Rashee Rice) — J -3.21 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.51 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.70 (bench boom) + 0.2x-11.53 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
-    - Omarion Hampton: J -3.63 < 3.0 at its best spot (Rashee Rice) — J -3.63 = playoff-first: 0.10x+0.42 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+1.34 (bench boom) + 0.2x-11.53 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
-    - Anthony Richardson Sr.: J -3.86 < 3.0 at its best spot (Rashee Rice) — J -3.86 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.58 (bench boom) + 0.2x-11.53 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
-    - AJ Barner: J -10.25 < 3.0 at its best spot (Budda Baker) — J -10.25 = playoff-first: 0.10x+1.14 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-1.32 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
-    - Cade Otton: J -10.41 < 3.0 at its best spot (Budda Baker) — J -10.41 = playoff-first: 0.10x+0.40 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-2.14 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
-    - Kyle Pitts Sr.: J -10.46 < 3.0 at its best spot (Budda Baker) — J -10.46 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-2.30 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
-    - Aaron Jones Sr.: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.5 under your weakest 11.3
+    - Las Vegas Raiders: J -3.18 < 3.0 at its best spot (Rashee Rice) — J -3.18 = playoff-first: 0.10x+1.27 (wk 14) + 1.50x+0.46 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.75 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
+    - Green Bay Packers: J -3.22 < 3.0 at its best spot (Rashee Rice) — J -3.22 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.51 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-1.75 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
+    - Omarion Hampton: J -3.62 < 3.0 at its best spot (Rashee Rice) — J -3.62 = playoff-first: 0.10x+0.69 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x+1.20 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
+    - Anthony Richardson Sr.: J -3.87 < 3.0 at its best spot (Rashee Rice) — J -3.87 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-0.59 (bench boom) + 0.2x-11.56 (depth) - 1.00 acq - 0.00 FAB($0) - 0.
+    - AJ Barner: J -10.20 < 3.0 at its best spot (Budda Baker) — J -10.20 = playoff-first: 0.10x+1.49 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-1.14 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
+    - Kyle Pitts Sr.: J -10.44 < 3.0 at its best spot (Budda Baker) — J -10.44 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-2.09 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
+    - Cade Otton: J -10.46 < 3.0 at its best spot (Budda Baker) — J -10.46 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.97 (wk 15) + 0.90x-2.97 (wk 16) + 0.54x-2.97 (wk 17) + 0.1x-2.23 (bench boom) + 0.2x+0.00 (depth) - 1.00 acq - 0.00 FAB($0) - 0
+    - Aaron Jones Sr.: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.1 under your weakest 12.6
     - Alontae Taylor: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
-    - Ameer Abdullah: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 3.6 under your weakest 11.3
-    - Audric Estime: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.7 under your weakest 11.3
-    - Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.8 under your weakest 10.9
-    - Chris Bell: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.0 under your weakest 10.9
-    - David Montgomery: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 0.0 under your weakest 11.3
-    - Devaughn Vele: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.1 under your weakest 10.9
-    - Devin Singletary: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 2.5 under your weakest 11.3
-    - Harrison Wallace III: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 10.9
-    - Isaac TeSlaa: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.4 under your weakest 10.9
-    - Jacory Croskey-Merritt: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.6 under your weakest 11.3
-    - Jakobi Meyers: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.8 under your weakest 10.9
-  not a clean drop: Matthew Stafford (gate: G6-magnitude 31.646822455879626 below QB season bounds [60,600] ); Blake Corum (starter-level usage in his own right (83% snaps, 78% of RB touches)); Ja'Marr Chase (starter-level usage in his own right (88% snaps, 49% targets, 52% air ); Darren Waller (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Drake London (starter-level usage in his own right (89% snaps, 27% targets, 40% air ); Jared Goff (gate: G6-magnitude 41.303253403477655 below QB season bounds [60,600] ); Jaylen Warren (starter-level usage in his own right (79% snaps, 81% of RB touches)); Trey McBride (starter-level usage in his own right (87% snaps, 17% targets, 39% air ); Dak Prescott (gate: G6-magnitude 0 below QB season bounds [60,600] — bad read, not a); Rome Odunze (starter-level usage in his own right (72% snaps, 21% targets, 69% air ); Cameron Dicker (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (registry HOLD — HOLD in Heritage House through the playoffs: the week-); Dre Greenlaw (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Myles Garrett (registry HOLD — HOLD, START when active)
+    - Ameer Abdullah: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 3.6 under your weakest 12.6
+    - Audric Estime: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.5 under your weakest 12.6
+    - Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.0 under your weakest 10.2
+    - Chris Bell: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.4 under your weakest 10.2
+    - David Montgomery: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 0.0 under your weakest 12.6
+    - Devaughn Vele: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 7.2 under your weakest 10.2
+    - Devin Singletary: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 2.5 under your weakest 12.6
+    - Harrison Wallace III: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 0.0 under your weakest 10.2
+    - Isaac TeSlaa: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.6 under your weakest 10.2
+    - Jacory Croskey-Merritt: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 11.6 under your weakest 12.6
+  not a clean drop: Matthew Stafford (gate: G6-magnitude 32.16565598503095 below QB season bounds [60,600] —); Blake Corum (starter-level usage in his own right (83% snaps, 78% of RB touches)); Ja'Marr Chase (starter-level usage in his own right (88% snaps, 49% targets, 52% air ); Darren Waller (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Drake London (starter-level usage in his own right (89% snaps, 27% targets, 40% air ); Jared Goff (gate: G6-magnitude 41.158382737879236 below QB season bounds [60,600] ); Jaylen Warren (starter-level usage in his own right (79% snaps, 81% of RB touches)); Trey McBride (starter-level usage in his own right (87% snaps, 17% targets, 39% air ); Dak Prescott (gate: G6-magnitude 0 below QB season bounds [60,600] — bad read, not a); Rome Odunze (starter-level usage in his own right (72% snaps, 21% targets, 69% air ); Cameron Dicker (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Texans (registry HOLD — HOLD in Heritage House. A 7-acquisition league rations); Steelers (registry HOLD — HOLD in Heritage House through the playoffs: the week-); Dre Greenlaw (you added him 2026-12-08 (<= 7 days) — your decision, not the spot); Myles Garrett (registry HOLD — HOLD, START when active)
   UNVERIFIED mechanics: 7 acquisitions per week, counted from the most recent Tuesday 07:00 ET | A player dropped To Waivers sits on waivers 1 day | An O tag is IR-eligible | A benched player whose game is over cannot be dropped before the week rolls
 
 plan simulation (sanity check 11): clean — legal at every step, each spot once, budgets held

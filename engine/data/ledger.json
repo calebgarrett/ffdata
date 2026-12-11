@@ -14421,11 +14421,12 @@
   ],
   "verdict": "WARN",
   "week": 10,
-  "status": "executed",
+  "status": "superseded",
   "provisional": true,
   "resolves_at": "2026-11-15T20:20-05:00",
   "reverses": null,
-  "status_ts": "2026-11-10T23:54-05:00"
+  "status_ts": "2026-11-10T23:54-05:00",
+  "superseded_by": "7ffb71c8"
  },
  {
   "id": "03d276df",
@@ -17337,10 +17338,11 @@
   ],
   "verdict": "WARN",
   "week": 14,
-  "status": "proposed",
+  "status": "executed",
   "provisional": true,
   "resolves_at": "2026-12-13T16:05-05:00",
-  "reverses": null
+  "reverses": null,
+  "status_ts": "2026-12-10T21:53-05:00"
  },
  {
   "id": "8b77ffc0",
@@ -17638,5 +17640,24 @@
   "provisional": false,
   "resolves_at": null,
   "reverses": null
+ },
+ {
+  "id": "7ffb71c8",
+  "ts": "2026-12-10T21:53-05:00",
+  "league": "HH",
+  "kind": "start",
+  "subject": "Jaylen Warren",
+  "call": "start Jaylen Warren at W/R/T",
+  "detail": "over Rashee Rice +2.47",
+  "evidence": [
+   "kalshi",
+   "sleeper"
+  ],
+  "verdict": "WARN",
+  "week": 14,
+  "status": "proposed",
+  "provisional": false,
+  "resolves_at": "2026-12-14T20:15-05:00",
+  "reverses": "86ad690b"
  }
 ]

@@ -10,6 +10,10 @@
  },
  "excluded": [
   {
+   "player": "Justin Herbert",
+   "reason": "you added him 2026-12-04 (<= 7 days) \u2014 your decision, not the spot"
+  },
+  {
    "player": "James Cook III",
    "reason": "starter-level usage in his own right (66% snaps, 81% of RB touches)"
   },
@@ -34,12 +38,12 @@
    "reason": "starter-level usage in his own right (79% snaps, 19% targets, 22% air yds)"
   },
   {
-   "player": "Ray Davis",
-   "reason": "registry HOLD \u2014 HOLD, downgraded. James Cook is the single best asset on this roster (+188 over "
+   "player": "DeMario Douglas",
+   "reason": "his game is final / live \u2014 finished and live players never move"
   },
   {
-   "player": "Justin Herbert",
-   "reason": "you added him 2026-12-04 (<= 7 days) \u2014 your decision, not the spot"
+   "player": "Ray Davis",
+   "reason": "registry HOLD \u2014 HOLD, downgraded. James Cook is the single best asset on this roster (+188 over "
   },
   {
    "player": "Baker Mayfield",
@@ -58,28 +62,28 @@
    "QB": "justin herbert",
    "RB1": "james cook",
    "RB2": "josh jacobs",
-   "TE": "sam laporta",
-   "W/R/T": "isaiah likely",
+   "TE": "isaiah likely",
+   "W/R/T": "sam laporta",
    "WR1": "jaxon smith njigba",
    "WR2": "drake london",
    "WR3": "makai lemon"
   },
-  "optimal_before_moves": 133.01,
+  "optimal_before_moves": 136.9,
   "slots": {
    "DEF": "Vikings",
    "K": "Tyler Bass",
    "QB": "Justin Herbert",
    "RB1": "James Cook III",
    "RB2": "Josh Jacobs",
-   "TE": "Sam LaPorta",
-   "W/R/T": "Isaiah Likely",
+   "TE": "Isaiah Likely",
+   "W/R/T": "Sam LaPorta",
    "WR1": "Jaxon Smith-Njigba",
    "WR2": "Drake London",
    "WR3": "Makai Lemon"
   },
-  "total": 133.01
+  "total": 136.9
  },
- "made": "2026-12-10T04:24-05:00",
+ "made": "2026-12-10T21:53-05:00",
  "mechanics": [
   {
    "rule": "A never-rostered free agent is free until his game kicks off",
@@ -117,62 +121,7 @@
    "verified": true
   }
  ],
- "moves": [
-  {
-   "J": 1.129,
-   "add_key": null,
-   "add_name": null,
-   "at": null,
-   "deadline": "2026-12-13T16:05-05:00",
-   "drop_name": null,
-   "eff": "W",
-   "fam": "QB",
-   "gain": 1.13,
-   "gates": {
-    "add": null,
-    "drop": null
-   },
-   "id": "BSB:lineup:QB",
-   "kind": "lineup",
-   "league": "BSB",
-   "phase": "early",
-   "provisional": true,
-   "reasons": [
-    "+1.13 this week",
-    "inside the 1.5-pt noise band"
-   ],
-   "sit": "Sam Darnold",
-   "slot": "QB",
-   "spot_id": null,
-   "spot_kind": null,
-   "spot_label": null,
-   "srcs": [
-    "lineup"
-   ],
-   "start": "Justin Herbert",
-   "tier": null,
-   "timing_why": "",
-   "tm": "LAC",
-   "txns": [
-    {
-     "key": "justin herbert",
-     "op": "start",
-     "player": "Justin Herbert",
-     "slot": "QB"
-    },
-    {
-     "key": "sam darnold",
-     "op": "bench",
-     "player": "Sam Darnold"
-    }
-   ],
-   "value_terms": {
-    "J": 1.129,
-    "dS_W": 1.129
-   },
-   "when": "before kickoff Sun Dec 13, 4:05 pm ET"
-  }
- ],
+ "moves": [],
  "notes": [],
  "rejected": [
   {
@@ -194,29 +143,28 @@
    ]
   },
   {
-   "J": -1.612,
+   "J": null,
    "key": "cade otton",
    "name": "Cade Otton",
-   "reason": "J -1.61 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.61 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.18 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 6.7 under your weakest 10.6",
    "reasons": [
-    "breakout tier B: 91% snaps, 14% targets, 30% air yds; Kalshi receiving yds 31 vs Sleeper 33 (-5%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 83% snaps, 17% targets, 16% air yds)",
-    "depth: Cade Otton 7.2/wk rest-of-season vs your weakest bench player 2.2 (W projection 7.2 (usage says starter; the preseason number is stale))"
+    "breakout tier B: 91% snaps, 14% targets, 30% air yds; Kalshi receiving yds 29 vs Sleeper 33 (-12%) \u2014 a part-time line, under the 35 starter floor; held (wk12: 83% snaps, 17% targets, 16% air yds)"
    ]
   },
   {
-   "J": -0.658,
+   "J": -0.675,
    "key": "chris bell",
    "name": "Chris Bell",
    "reason": "best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 74% snaps, 12% targets, 31% air yds; no market line yet (Sleeper receiving yds 24)"
+    "breakout tier B: 74% snaps, 12% targets, 31% air yds; no market line yet (Sleeper receiving yds 22)"
    ]
   },
   {
-   "J": -1.604,
+   "J": -1.745,
    "key": "dalton schultz",
    "name": "Dalton Schultz",
-   "reason": "J -1.60 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.60 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.26 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.75 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.75 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.73 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Dalton Schultz 8.2/wk rest-of-season vs your weakest bench player 2.2 (11-game realized 7.9/g blended with preseason 8.8/wk (6-game prior))"
    ]
@@ -231,12 +179,12 @@
    ]
   },
   {
-   "J": -0.597,
+   "J": -0.605,
    "key": "isaac teslaa",
    "name": "Isaac TeSlaa",
    "reason": "best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only \u2014 a real player waits for the second week",
    "reasons": [
-    "breakout tier B: 70% snaps, 3% targets, 37% air yds; no market line yet (Sleeper receiving yds 22)"
+    "breakout tier B: 70% snaps, 3% targets, 37% air yds; Kalshi receiving yds 23 vs Sleeper 22 (+5%) \u2014 a part-time line, under the 35 starter floor"
    ]
   },
   {
@@ -249,56 +197,65 @@
    ]
   },
   {
-   "J": -0.547,
+   "J": -1.771,
+   "key": "mike gesicki",
+   "name": "Mike Gesicki",
+   "reason": "J -1.77 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.77 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.48 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reasons": [
+    "depth: Mike Gesicki 7.0/wk rest-of-season vs your weakest bench player 2.2 (11-game realized 7.3/g blended with preseason 6.4/wk (6-game prior))"
+   ]
+  },
+  {
+   "J": -1.825,
    "key": "mike pittman",
    "name": "Michael Pittman Jr.",
-   "reason": "J -0.55 < 3.0 at its best spot (DeMario Douglas) \u2014 J -0.55 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.22 (bench boom) + 0.2x-0.12 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.82 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.82 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x-0.06 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Michael Pittman Jr. 7.8/wk rest-of-season vs your weakest bench WR 2.2 (4-game realized 3.4/g blended with preseason 10.7/wk (6-game prior))"
    ]
   },
   {
-   "J": -1.585,
+   "J": -1.781,
    "key": "pat freiermuth",
    "name": "Pat Freiermuth",
-   "reason": "J -1.58 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.58 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.45 (bench boom) + 0.2x-5.65 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.78 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.78 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.38 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
-    "breakout tier B: 75% snaps, 21% targets, 5% air yds; no market line yet (Sleeper receiving yds 25)",
+    "breakout tier B: 75% snaps, 21% targets, 5% air yds; Kalshi receiving yds 24 vs Sleeper 25 (-1%) \u2014 a part-time line, under the 35 starter floor",
     "depth: Pat Freiermuth 8.5/wk rest-of-season vs your weakest bench player 2.2 (11-game realized 8.9/g blended with preseason 7.9/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.443,
+   "J": -0.476,
    "key": "rachaad white",
    "name": "Rachaad White",
-   "reason": "J -0.44 < 3.0 at its best spot (Austin Ekeler) \u2014 J -0.44 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.57 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.48 < 3.0 at its best spot (Austin Ekeler) \u2014 J -0.48 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.24 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Rachaad White 7.9/wk rest-of-season vs your weakest bench RB 2.2 (10-game realized 7.4/g blended with preseason 8.8/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.452,
+   "J": null,
+   "key": "romeo doubs",
+   "name": "Romeo Doubs",
+   "reason": "G15: dropped by Phish Phanatics on 2026-12-10 \u2014 a manager let a 163-point role go after his last game; find out why before claiming (a verified role is a registry add_yes)",
+   "reasons": [
+    "depth: Romeo Doubs 9.9/wk rest-of-season vs your weakest bench WR 2.2 (6-game realized 10.3/g blended with preseason 9.6/wk (6-game prior))"
+   ]
+  },
+  {
+   "J": -0.641,
    "key": "ty tracy",
    "name": "Tyrone Tracy Jr.",
-   "reason": "J -0.45 < 3.0 at its best spot (Austin Ekeler) \u2014 J -0.45 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.04 (bench boom) + 0.2x-0.28 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -0.64 < 3.0 at its best spot (Austin Ekeler) \u2014 J -0.64 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.04 (bench boom) + 0.2x-1.22 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Tyrone Tracy Jr. 5.4/wk rest-of-season vs your weakest bench RB 2.2 (6-game realized 5.4/g blended with preseason 5.3/wk (6-game prior))"
    ]
   },
   {
-   "J": -0.466,
-   "key": "xavier restrepo",
-   "name": "Xavier Restrepo",
-   "reason": "J -0.47 < 3.0 at its best spot (DeMario Douglas) \u2014 J -0.47 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.34 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
-   "reasons": [
-    "depth: Xavier Restrepo 8.3/wk rest-of-season vs your weakest bench WR 2.2 (W projection (no season number))"
-   ]
-  },
-  {
-   "J": -0.452,
+   "J": -1.751,
    "key": "xavier worthy",
    "name": "Xavier Worthy",
-   "reason": "J -0.45 < 3.0 at its best spot (DeMario Douglas) \u2014 J -0.45 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.48 (bench boom) + 0.2x-0.00 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
+   "reason": "J -1.75 < 3.0 at its best spot (Austin Ekeler) \u2014 J -1.75 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.68 (bench boom) + 0.2x-6.59 (depth) - 0.00 acq - 0.00 FAB($0) - 0.50 churn",
    "reasons": [
     "depth: Xavier Worthy 8.2/wk rest-of-season vs your weakest bench WR 2.2 (11-game realized 7.5/g blended with preseason 9.6/wk (6-game prior))"
    ]
@@ -330,13 +287,6 @@
    "id": "drop:austin ekeler",
    "kind": "drop",
    "label": "Austin Ekeler",
-   "taken_by": null,
-   "tier": 3
-  },
-  {
-   "id": "drop:demario douglas",
-   "kind": "drop",
-   "label": "DeMario Douglas",
    "taken_by": null,
    "tier": 3
   },
@@ -378,9 +328,9 @@
   "p_playoffs": 1.0
  },
  "winprob": {
-  "mean": 133.02565996779478,
+  "mean": 136.49689403113976,
   "note": "sampled on the planner's final lineup",
-  "p_med": 0.5928333333333333,
-  "p_opp": 0.6788333333333333
+  "p_med": 0.618,
+  "p_opp": 0.7038333333333333
  }
 }
