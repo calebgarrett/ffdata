@@ -261,9 +261,15 @@ if len(_defs) >= 2:
 # the spot (the 49ers, SF bye week 8; the runner refused). On a bye the number is the
 # blend's per-week value and the blend is the second family.
 _wbye = WR.Wire(b, P, season=_j.load(open('/home/claude/bsb2/data/season_blend.json')))
-_rbye = dict(next((r for r in b.mine if r['pos'] == 'DEF' and r['key'] not in _roles['hold']), next(r for r in b.mine if r['pos'] == 'DEF')), kick=None, pts=0.0, line={'sources': ['sleeper']})   # a non-held DEF (11-12: the Vikings hold sorted first)
+# 12-11: with only the held Vikings rostered there is no non-held DEF to test; then the
+# held unit on bye must still BLOCK on the registry (G11), never on G5.
+_free_def = next((r for r in b.mine if r['pos'] == 'DEF' and r['key'] not in _roles['hold']), None)
+_rbye = dict(_free_def or next(r for r in b.mine if r['pos'] == 'DEF'), kick=None, pts=0.0, line={'sources': ['sleeper']})
 _gbye = _wbye.gate_drop(_rbye, horizon='weekly')
-case('a DEF on bye is a legal weekly drop: G5 is satisfied by the season blend, not refused for a missing game line', _gbye.verdict != 'BLOCK' and not any(c[0] == 'G5-sources' and c[1] == 'BLOCK' for c in _gbye.checks), str([c for c in _gbye.checks if c[1] != 'PASS']))
+if _free_def is not None:
+    case('a DEF on bye is a legal weekly drop: G5 is satisfied by the season blend, not refused for a missing game line', _gbye.verdict != 'BLOCK' and not any(c[0] == 'G5-sources' and c[1] == 'BLOCK' for c in _gbye.checks), str([c for c in _gbye.checks if c[1] != 'PASS']))
+else:
+    case('a held DEF on bye is blocked by the registry, never by G5 for a missing game line', _gbye.verdict == 'BLOCK' and any(c[0] == 'G11-role-registry' and c[1] == 'BLOCK' for c in _gbye.checks) and not any(c[0] == 'G5-sources' and c[1] == 'BLOCK' for c in _gbye.checks), str([c for c in _gbye.checks if c[1] != 'PASS']))
 
 # 09-24, Caleb: "Are we sure 2 DEF spots isn't warranted given how much they can score
 # or earn negative points?" Measured: the second DEF adds ~1.2/wk over one, ~0.5 over
@@ -763,6 +769,39 @@ for _lg52, _R52 in _run49['leagues'].items():
     _spent52 = {c['drop']['player'] for c in _R52.get('stream_calls', []) if c.get('drop')}
     case(f'{_lg52}: every breakout row that wanted a spent drop now WAITs',
          all(x['move']['verb'] == 'WAIT' for x in (_R52['breakout'] or {}).get('rows', []) if _spent52 and (x['move'].get('drop') in _spent52)))
+
+# 12-12, Caleb: "Is that my playoff kicker?" then "Isn't Baker a starter for me?"
+# Week 14: DAL and ARI on bye. Brandon Aubrey (HH K, started wks 12-13) and Budda Baker
+# (HH DB, started wks 12-13) sat on the bye week's bench and were each named as the drop
+# for Parker Washington. A bye week's bench is not the real bench: G16 replays both from
+# the lineup history on disk (data/actuals/HH_wk12.csv, HH_wk13.csv), pinned to week 14.
+_rs_a = WR.regular_starter('HH', 'brandon aubrey', 'Brandon Aubrey', 14)
+_rs_b = WR.regular_starter('HH', 'budda baker', 'Budda Baker', 14)
+_rs_o = WR.regular_starter('HH', 'rome odunze', 'Rome Odunze', 14)
+_rs_d = WR.regular_starter('HH', 'cameron dicker', 'Cameron Dicker', 14)
+case('G16: Aubrey started the last week on file before week 14 (he is the kicker, not the spare)', _rs_a[0] is True, str(_rs_a))
+case('G16: Baker started the last week on file before week 14 (he is the DB starter, not a bench body)', _rs_b[0] is True, str(_rs_b))
+case('G16 control: Odunze was on the bench in week 13 — a real bench player is not called a starter', _rs_o[0] is False, str(_rs_o))
+case('G16 control: Dicker (added for the week-14 bye) has no starting history', _rs_d[0] is False, str(_rs_d))
+case('G16: no lineup history on file is UNKNOWN, never "not a starter"', WR.regular_starter('HH', 'budda baker', 'Budda Baker', 2)[0] is None)
+_w16 = WR.Wire(h, P, season=_j.load(open('/home/claude/bsb2/data/season_blend.json')))
+def _g16(player, pos, slot, kick):
+    row = dict(owner='Tecmo Bowlers', player=player, key=N.key(player), pos=pos, slot=slot, designation='none',
+               pts=0.0 if kick is None else 12.0, kick=kick, line={'sources': ['sleeper']})
+    g = _w16.gate_drop(row, horizon='weekly' if pos == 'K' else 'season', week=14)
+    return g, [c for c in g.checks if c[0] == 'G16-regular-starter']
+_ga, _ca = _g16('Brandon Aubrey', 'K', 'BN', None)
+_gb, _cb = _g16('Budda Baker', 'S', 'BN', None)
+case('REPLAY 12-12: drop Brandon Aubrey off the bye-week bench is BLOCKED by G16', _ga.verdict == 'BLOCK' and bool(_ca) and _ca[0][1] == 'BLOCK', str(_ca))
+case('REPLAY 12-12: drop Budda Baker off the bye-week bench is BLOCKED by G16', _gb.verdict == 'BLOCK' and bool(_cb) and _cb[0][1] == 'BLOCK', str(_cb))
+_go, _co = _g16('Rome Odunze', 'WR', 'BN', C.now())
+case('G16 control: a true bench player with a game is not blocked by G16', not any(c[1] == 'BLOCK' for c in _co), str(_co))
+_gr, _cr = _g16('Rashee Rice', 'WR', 'W/R/T', C.now())
+case('G16: dropping a player who started last week is never silent (WARN at least)', bool(_cr) and _cr[0][1] in ('WARN', 'BLOCK'), str(_cr))
+# and the engine's own drop list can no longer name either of them
+_dc16 = [d['row']['player'] for d in BK._drop_candidates(h, None, _w16, U.load(max(1, W_NOW - 1)))]
+_blocked16 = [r['player'] for r in h.mine if r['slot'] == 'BN' and r.get('kick', 0) is None and WR.regular_starter('HH', r['key'], r['player'], W_NOW)[0]]
+case('G16: no regular starter sitting out a bye is in the breakout drop candidates', not (set(_dc16) & set(_blocked16)), str((_dc16, _blocked16)))
 
 print('=' * 88)
 n = total
