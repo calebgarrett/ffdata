@@ -1,17 +1,16 @@
 # Lineup Card — week 14
 
-_Wed Dec 9, 12:33 am ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
+_Sat Dec 12, 5:14 pm ET. Decisions first; detail folded below. A PROVISIONAL call waits for the market or a game-status answer._
 
 ## Decide (next 36 hours)
 
-- BSB: **Start Justin Herbert at QB** over Sam Darnold — before kickoff Sun Dec 13, 4:05 pm ET
-- HH: **Start Blake Corum at RB** over Jaylen Warren _(provisional)_ — before kickoff Sun Dec 13, 4:25 pm ET
-- HH: **Start Rome Odunze at W/R/T** over Rashee Rice _(provisional)_ — before kickoff Sun Dec 13, 1:00 pm ET
+- HH: **Start Jaylen Warren at W/R** over Rashee Rice — before kickoff Sun Dec 13, 1:00 pm ET
 
 ## BSB — OVERKILL
 
-19-7-0, 2nd, PF — · projected 132 · 63% to beat Ain’t No Waller-Back Girl · 54% vs the league median
-- Next lock: Thu Dec 10, 8:15 pm ET — Vikings
+19-7-0, 2nd, PF — · projected 137 · 74% to beat Ain’t No Waller-Back Girl · 62% vs the league median
+- Q/D: Josh Jacobs
+- Next lock: Sun Dec 13, 1:00 pm ET — Makai Lemon, Sam LaPorta, Drake London
 
 <details><summary>Lineup after the moves</summary>
 
@@ -30,8 +29,8 @@ _Wed Dec 9, 12:33 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 
 ## HH — Tecmo Bowlers
 
-10-3-0, 2nd, PF — · projected 283 · 38% to beat Maker's Mark
-- Q/D: Matthew Stafford
+10-3-0, 2nd, PF — · projected 278 · 42% to beat Maker's Mark
+- Q/D: Darren Waller
 - Next lock: Sun Dec 13, 1:00 pm ET — 8 starters
 
 <details><summary>Lineup after the moves</summary>
@@ -43,58 +42,59 @@ _Wed Dec 9, 12:33 am ET. Decisions first; detail folded below. A PROVISIONAL cal
 - DL: T.J. Watt
 - K: Cameron Dicker
 - LB: Dre Greenlaw
-- Q/W/R/T: Matthew Stafford
-- QB: Jared Goff
+- Q/W/R/T: Jared Goff
+- QB: Matthew Stafford
 - RB: Blake Corum
 - S: Nick Cross
 - TE: Darren Waller
-- W/R: Ja'Marr Chase
-- W/R/T: Rome Odunze
-- WR: Drake London
+- W/R: Jaylen Warren
+- W/R/T: Drake London
+- WR: Ja'Marr Chase
 
 </details>
 
-<details><summary>BSB: considered, not moves (16)</summary>
+<details><summary>BSB: considered, not moves (15)</summary>
 
-- Baltimore Ravens: G15: dropped by Sycawhores on 2026-12-02 — a manager let a 105-point role go after his last game; find out why before claiming (a verified role is a registry ad
-- New York Giants: J -0.82 < 3.0 at its best spot (49ers) — J -0.82 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.75 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.00 
-- Audric Estime: J -0.68 < 3.0 at its best spot (Austin Ekeler) — J -0.68 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.
-- Cade Otton: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 7.3 under your weakest 11.2
-- Chris Bell: J -0.73 < 3.0 at its best spot (49ers) — J -0.73 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.91 
-- Dalton Schultz: J -0.71 < 3.0 at its best spot (49ers) — J -0.71 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.13 
-- Harrison Wallace III: J -0.82 < 3.0 at its best spot (49ers) — J -0.82 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.00 
-- Hunter Henry: J -0.69 < 3.0 at its best spot (49ers) — J -0.69 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.39 
-- Isaac TeSlaa: J -0.69 < 3.0 at its best spot (49ers) — J -0.69 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1.35 
-- Jonathon Brooks: registry: not a role — verified 2026-10-18: Groin, surgery, IR 9-23 for ~6 weeks (earliest ~week 10) and he was the backup to Hubbard 
-- Kayshon Boutte: J -0.59 < 3.0 at its best spot (DeMario Douglas) — J -0.59 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 
-- Michael Pittman Jr.: J -0.50 < 3.0 at its best spot (DeMario Douglas) — J -0.50 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 
+- Baltimore Ravens: J -0.73 < 3.0 at its best spot (Steelers) — J -0.73 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.53 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.
+- New York Giants: J -0.73 < 3.0 at its best spot (Steelers) — J -0.73 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.74 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0.
+- Cade Otton: sits behind everyone: you carry 2 TEs for 1 slot(s) and he projects 6.8 under your weakest 10.8
+- Chris Bell: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+- Dalton Schultz: J -0.82 < 3.0 at its best spot (Ray Davis) — J -0.82 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1
+- Harrison Wallace III: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+- Isaac TeSlaa: best spot Steelers: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+- MarShawn Lloyd: J +0.23 < 3.0 at its best spot (Ray Davis) — J +0.23 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+7
+- Mike Gesicki: J -0.84 < 3.0 at its best spot (Ray Davis) — J -0.84 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+1
+- Michael Pittman Jr.: J -0.89 < 3.0 at its best spot (Ray Davis) — J -0.89 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0
+- Pat Freiermuth: J -0.85 < 3.0 at its best spot (Ray Davis) — J -0.85 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0
+- Rachaad White: J -0.42 < 3.0 at its best spot (Ray Davis) — J -0.42 = playoff-first: 0.10x+0.00 (wk 14) + 0.00x+0.00 (wk 15) + 1.50x+0.00 (wk 16) + 0.90x+0.00 (wk 17) + 0.1x+0
 
 </details>
 
-<details><summary>HH: considered, not moves (34)</summary>
+<details><summary>HH: considered, not moves (35)</summary>
 
-- Cleveland Browns: J -3.55 < 3.0 at its best spot (Nick Cross) — J -3.55 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.64 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-
-- Green Bay Packers: J -3.71 < 3.0 at its best spot (Nick Cross) — J -3.71 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.53 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-
-- Aaron Jones Sr.: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 9.3 under your weakest 11.4
-- AJ Barner: J -10.11 < 3.0 at its best spot (Budda Baker) — J -10.11 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.88 (wk 15) + 0.90x-2.88 (wk 16) + 0.54x-2.88 (wk 17) + 0.
+- Green Bay Packers: J -2.92 < 3.0 at its best spot (Nick Cross) — J -2.92 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.51 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-
+- Las Vegas Raiders: J -3.00 < 3.0 at its best spot (Nick Cross) — J -3.00 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x+0.46 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x-
+- Aaron Jones Sr.: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.1 under your weakest 12.9
+- AJ Barner: J -2.84 < 3.0 at its best spot (Rashee Rice) — J -2.84 = playoff-first: 0.10x+1.55 (wk 14) + 1.50x+0.00 (wk 15) + 0.90x+0.00 (wk 16) + 0.54x+0.00 (wk 17) + 0.1x
 - Alontae Taylor: gate: G5-sources SINGLE SOURCE: ['rotowire'] (['sleeper'])
-- Ameer Abdullah: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 3.6 under your weakest 11.4
-- Audric Estime: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.5 under your weakest 11.4
-- Cade Otton: J -10.18 < 3.0 at its best spot (Budda Baker) — J -10.18 = playoff-first: 0.10x+0.00 (wk 14) + 1.50x-2.88 (wk 15) + 0.90x-2.88 (wk 16) + 0.54x-2.88 (wk 17) + 0.
-- Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 10.0 under your weakest 11.0
-- Chris Bell: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 5.5 under your weakest 11.0
-- Colby Parkinson: best spot Brandon Aubrey: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
-- David Montgomery: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 10.0 under your weakest 11.4
+- Ameer Abdullah: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 4.7 under your weakest 12.9
+- Audric Estime: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 7.7 under your weakest 12.9
+- Cade Otton: best spot Rashee Rice: Tier B held, but Rashee Rice (10.7) projects at or above him (6.4) this week
+- Caleb Douglas: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 8.1 under your weakest 10.7
+- Chris Bell: sits behind everyone: you carry 4 WRs for 1 slot(s) and he projects 4.4 under your weakest 10.7
+- Colby Parkinson: best spot Rashee Rice: Tier B on one week of usage: an open, IR or dead spot only — a real player waits for the second week
+- David Montgomery: sits behind everyone: you carry 2 RBs for 1 slot(s) and he projects 0.0 under your weakest 12.9
 
 </details>
 
 <details><summary>Flags</summary>
 
-- 3 DEFs rostered (Vikings, 49ers, Steelers) for one DEF slot — the spare is 49ers (7.9/g over 11 games); the DEF1 is Vikings (10.5/g over 11 games, registry hold); a third unit is a dead roster spot — any add may take the spare
+- 2 DEFs rostered (Vikings, Steelers) for one DEF slot — the spare is Steelers (8.9/g over 11 games); the other is a registry hold
+- Josh Jacobs is Q at RB2 — if he is out, Austin Ekeler (6.5) takes the slot; decide before Sun Dec 13, 8:20 pm ET
 - 2 DEFs rostered — second one is a HOLD in a capped league: Texans (registry hold); Steelers (registry hold)
 - 2 Ks rostered (Cameron Dicker, Brandon Aubrey) for one K slot
-- Matthew Stafford is Q at QB — if he is out, Dak Prescott (0.0) takes the slot; decide before Sun Dec 13, 4:25 pm ET
+- Darren Waller is Q at TE — if he is out, Trey McBride (0.0) takes the slot; decide before Sun Dec 13, 1:00 pm ET
 
 </details>
 
-_Engine stamp Wed Dec 9, 12:33 am ET. The HTML card is the full record; this page is the private, phone-readable twin._
+_Engine stamp Sat Dec 12, 5:14 pm ET. The HTML card is the full record; this page is the private, phone-readable twin._
