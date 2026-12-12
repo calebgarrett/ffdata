@@ -756,9 +756,12 @@ def c5(c):
         st = c.state(lg)
         if not st: continue
         cfg = st.cfg; mx = len(cfg.slots) + cfg.bench + cfg.ir_slots
+        # 12-12: two different NFL players can share a name key (Byron Murphy Jr., CB MIN and
+        # Byron Murphy II, DT SEA, both rostered in HH). Same key on two rosters is a frozen
+        # page only when it is the same NFL team; different teams are different people.
         where = defaultdict(set)
-        for r in st.rows: where[r['key']].add(r['owner'])
-        dup = {k: sorted(o) for k, o in where.items() if len(o) > 1}
+        for r in st.rows: where[(r['key'], r.get('nfl'))].add(r['owner'])
+        dup = {k[0]: sorted(o) for k, o in where.items() if len(o) > 1}
         if dup:
             out.append(Violation('C5', REFUSE, f'{lg}: after replaying the transactions log, {len(dup)} player(s) sit on two rosters — '
                                  f'a frozen team page the log cannot correct: ' + '; '.join(f'{k} on {", ".join(v)}' for k, v in list(dup.items())[:4]),

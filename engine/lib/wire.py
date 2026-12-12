@@ -34,6 +34,43 @@ def _fam(pos):
 
 from .rules import TAGGED, LONG_TERM, UNUSABLE, locked as _locked
 
+def lineup_history(league, week, back=2):
+    """What slot every player on MY roster sat in, per completed week (the Yahoo matchup
+    page rows in data/actuals/{league}_wk{W}.csv). {week: {key_or_name: slot}} for the
+    `back` weeks before `week`; a week with no file is simply absent."""
+    import csv
+    from . import leagues as _LG
+    me = _LG.ALL[league].name if hasattr(_LG, 'ALL') else None
+    out = {}
+    for w_ in range(week - 1, max(0, week - 1 - back), -1):
+        f = _paths.data('actuals', f'{league}_wk{w_}.csv')
+        if not os.path.exists(f): continue
+        rows = [r for r in csv.DictReader(open(f)) if me is None or r.get('owner') == me]
+        if not rows: continue
+        m = {}
+        for r in rows:
+            m[key(r.get('player') or '')] = r.get('slot') or ''
+            m['name:' + (r.get('player') or '').strip().lower()] = r.get('slot') or ''
+        out[w_] = m
+    return out
+
+def regular_starter(league, row_key, player, week, back=2):
+    """(True/False/None, text). True: in the most recent completed week he was on my
+    roster (of the last `back`), he was in a STARTING slot. None: no lineup history on
+    file, so nothing is known (unread is not clear).
+    12-12: Brandon Aubrey (K, DAL bye wk 14) and Budda Baker (DB, ARI bye wk 14) were
+    both named as drops off the bye week's bench; both had started weeks 12 and 13.
+    A bye week's bench is not the real bench."""
+    hist = lineup_history(league, week, back)
+    if not hist: return None, 'no lineup history on file for the last weeks'
+    for w_ in sorted(hist, reverse=True):
+        m = hist[w_]
+        slot = m.get(row_key, m.get('name:' + (player or '').strip().lower()))
+        if slot is None: continue
+        started = slot not in ('BN', 'IR', '')
+        return started, f"week {w_}: {'started at ' + slot if started else 'on the bench'}"
+    return False, 'not on the roster in the last weeks on file'
+
 class Wire:
     def __init__(self, state, proj, season=None):
         """season: optional {key: {'pts','pos','name','tm','n'}} season blend (BSB)."""
@@ -206,7 +243,7 @@ class Wire:
                        pulled=C.today().isoformat(), league=self.league, state=self.state,
                        usage=usage, floor_is_zero=floor_is_zero)
 
-    def gate_drop(self, row, horizon='season', usage=None, extra_sources=()):
+    def gate_drop(self, row, horizon='season', usage=None, extra_sources=(), week=None):
         k = row['key']
         h = self.hold.get(k); d = self.drop_ok.get(k)
         role = (d['why'] if d else (h['why'] if h else None))
@@ -234,6 +271,25 @@ class Wire:
                     pos=_fam(row['pos']), value=v, horizon=horizon, role=role,
                     handcuff_for=(h or {}).get('handcuff_for'),
                     pulled=C.today().isoformat(), league=self.league, state=self.state)
+        # 12-12, Caleb: "Is that my playoff kicker?" / "Isn't Baker a starter for me?"
+        # A player who STARTED the last week he was rostered and sits out now only
+        # because his NFL team is on bye is a regular starter, not a bench spot: BLOCK.
+        # Started last week and benched this week WITH a game: WARN (his own decision
+        # may be recent; say it out loud). No history on file: WARN, never silence.
+        if not dead and k not in self.drop_ok:
+            wk_ = week if week is not None else getattr(self.proj, 'week', None)
+            if wk_:
+                rs, txt = regular_starter(self.league, k, row.get('player'), wk_)
+                on_bye = ('kick' in row and row.get('kick') is None)
+                benched = row.get('slot') in ('BN', None, '')
+                if rs is None:
+                    g.add('G16-regular-starter', G.WARN, f'{txt} — cannot tell a regular starter from a bench player')
+                elif rs and on_bye:
+                    g.add('G16-regular-starter', G.BLOCK, f'REGULAR STARTER on bye — {txt}; he is off the field this week only because his team has no game. A bye week\'s bench is not the real bench')
+                elif rs and benched:
+                    g.add('G16-regular-starter', G.WARN, f'{txt}, benched this week with a game — a starter until last week; confirm before calling him a spare')
+                elif rs:
+                    g.add('G16-regular-starter', G.WARN, f'{txt} and starting now — a drop takes a player out of the lineup')
         # Caleb, 2026-09-21: "You are telling me to drop control of players and you
         # have no idea why they missed one week. That's horrible roster management."
         # A tag is a fact about ONE week. Nothing is a drop because of a tag until
