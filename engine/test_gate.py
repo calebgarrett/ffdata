@@ -113,7 +113,7 @@ CASES.append(('drop Josh Jacobs off the exempt list', G.check(
 
 # --- controls: these SHOULD pass, or the gate is merely a blocker
 # A start call must be for a player NOT already starting, with a posted market
-# and two families, against fresh state. Ray Davis is on the bench in live state
+# and two families, against fresh state. Austin Ekeler (12-12: Ray Davis became a registry drop_ok) is on the bench in live state
 # and his game (BUF, Thursday) is market-priced. Mechanics control only — so
 # the state copy is stamped fresh: the pump has no Friday pull, and a control
 # that fails on wall-clock age (2026-09-25, 20h-old snapshot) tests the
@@ -121,7 +121,7 @@ CASES.append(('drop Josh Jacobs off the exempt list', G.check(
 import copy as _copy
 _FRESH=_copy.copy(BSB); _FRESH.pulled=C.now().isoformat(timespec='minutes'); _FRESH.others_pulled=_FRESH.pulled
 CASES.append(('CONTROL start a benched player with a posted market (should PASS)', G.check(
-    'start','start Ray Davis at W/R/T',player='Ray Davis',designation='none',
+    'start','start Austin Ekeler at W/R/T',player='Austin Ekeler',designation='none',
     sources=['kalshi','sleeper'],pos='RB',value=3.86,horizon='weekly',
     market_ready=True,pulled=TODAY,state=_FRESH)))
 # Controls are DERIVED from live state, never hard-coded: on 2026-09-16 the
