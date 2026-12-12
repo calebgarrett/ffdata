@@ -1,7 +1,7 @@
   [FAIL] a DEF on bye is a legal weekly drop: G5 is satisfied by the season blend, not refused for a missing game line  — [('G7-ready', 'WARN', 'market coverage for this game not established'), ('G11-role-registry', 'BLOCK', "HOLD ON RECORD — HOLD in Blood Sweat & Beers: the DEF1 through the playoffs. Streams come from the spare (the weakest unit), never from this one. Caleb 11-10: 'dropping the vikings is crazy ... that's the best def in the league.'")]
   15/15 behaved as required.  GATE IS SOUND.
-  157/158 behaved as required.  1 FAILURES — do not ship.
+  [FAIL] a DEF on bye is a legal weekly drop: G5 is satisfied by the season blend, not refused for a missing game line  — [('G7-ready', 'WARN', 'market coverage for this game not established'), ('G11-role-registry', 'BLOCK', "HOLD ON RECORD — HOLD in Blood Sweat & Beers: the DEF1 through the playoffs. Streams come from the spare (the weakest unit), never from this one. Caleb 11-10: 'dropping the vikings is crazy ... that's the best def in the league.'")]
           first mismatch: actions_include not found: {'league': 'BSB', 'kind_in': ['stream', 'bye_cover'], 'fam': 'QB'} — have: start: add=None drop=None start=Jauan Jennings sit=Malik Washington when=alert WARN
-  16/16 scenarios behaved as required (35s).  SCENARIOS SOUND.
+  16/16 scenarios behaved as required (18s).  SCENARIOS SOUND.
 CHECK FAILED — refusing to run. `python3 ff.py check` for detail.
 run exit 1
