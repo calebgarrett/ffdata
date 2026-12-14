@@ -17414,10 +17414,11 @@
   ],
   "verdict": "WARN",
   "week": 14,
-  "status": "proposed",
+  "status": "executed",
   "provisional": true,
   "resolves_at": "2026-12-13T13:00-05:00",
-  "reverses": "1250a115"
+  "reverses": "1250a115",
+  "status_ts": "2026-12-14T02:01-05:00"
  },
  {
   "id": "82b18eec",
@@ -17525,10 +17526,11 @@
   ],
   "verdict": "BLOCK",
   "week": 14,
-  "status": "blocked",
+  "status": "superseded",
   "provisional": false,
   "resolves_at": null,
-  "reverses": null
+  "reverses": null,
+  "superseded_by": "658f7ad6"
  },
  {
   "id": "15c890d6",
@@ -17718,5 +17720,23 @@
   "provisional": false,
   "resolves_at": "2026-12-14T20:15-05:00",
   "reverses": "020a4d03"
+ },
+ {
+  "id": "658f7ad6",
+  "ts": "2026-12-14T02:01-05:00",
+  "league": "HH",
+  "kind": "add",
+  "subject": "Kevin Winston Jr.",
+  "call": "add Kevin Winston Jr. (DB) over Jalen Ramsey",
+  "detail": "+2.71/wk",
+  "evidence": [
+   "sleeper"
+  ],
+  "verdict": "BLOCK",
+  "week": 14,
+  "status": "blocked",
+  "provisional": false,
+  "resolves_at": null,
+  "reverses": "51e6e485"
  }
 ]
