@@ -1,7 +1,7 @@
-# ffdata pull loaded Tue Dec 22, 10:46 am ET — repo head: 2026-12-22T07:56:43Z pull 2026-12-22T07:56Z (in-action, no pull)
+# ffdata pull loaded Tue Dec 22, 4:23 pm ET — repo head: 2026-12-22T15:47:20Z pull 2026-12-22T15:47Z (in-action, no pull)
 week 16
-kalshi.csv: 2005 markets, 94 events, pulled 2026-12-22T15:45:01+00:00
-kalshi_archive: 1 new pull(s) copied, 122 on disk
+kalshi.csv: 2439 markets, 111 events, pulled 2026-12-22T21:21:56+00:00
+kalshi_archive: 1 new pull(s) copied, 123 on disk
 espn_games.csv: 16 games for week 16 — 0 with ESPN lines from the pump, 16 schedule-only from lines_wk10_18.csv; Kalshi spread/total ladders supply the lines inside the engine
 sleeper_off_wk16.csv: 3306 rows
 sleeper_idp_wk16.csv: 4602 rows
@@ -12,9 +12,9 @@ usage_wk15_WR.csv: 290 rows
 usage_wk15_TE.csv: 178 rows
 usage_wk15_K.csv: 36 rows
 usage_wk15_DEF.csv: 32 rows
-BSB rosters: 215 players on 12 teams, pulled 2026-12-22T15:46:15+00:00 -> new snapshot
+BSB rosters: 215 players on 12 teams, pulled 2026-12-22T21:23:24+00:00 -> new snapshot
 BSB matchup wk16: vs Deadites; 0 final rows, 0 in progress; totals me 0.00 opp 0.00
 BSB transactions: 0 new of 48 on the page; log now 548 rows
-HH rosters: 234 players on 10 teams, pulled 2026-12-22T15:46:15+00:00 -> new snapshot
+HH rosters: 234 players on 10 teams, pulled 2026-12-22T21:23:24+00:00 -> new snapshot
 HH matchup wk16: vs Eatin Pigskins; 0 final rows, 0 in progress; totals me 0.00 opp 0.00
-HH transactions: 2 new of 35 on the page; log now 489 rows
+HH transactions: 0 new of 35 on the page; log now 489 rows
