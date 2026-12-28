@@ -1,8 +1,8 @@
-# ffdata pull loaded Sun Dec 27, 9:21 pm ET — repo head: 2026-12-27T22:09:41Z pull 2026-12-27T22:09Z (in-action, no pull)
+# ffdata pull loaded Mon Dec 28, 5:17 am ET — repo head: 2026-12-28T02:22:17Z pull 2026-12-28T02:22Z (in-action, no pull)
 week 16
-kalshi.csv: 1490 markets, 69 events, pulled 2026-12-28T02:19:49+00:00
-kalshi_archive: 1 new pull(s) copied, 145 on disk
-espn_games.csv: 16 games for week 16 — 0 with ESPN lines from the pump, 16 schedule-only from lines_wk10_18.csv; Kalshi spread/total ladders supply the lines inside the engine
+kalshi.csv: 1252 markets, 63 events, pulled 2026-12-28T10:15:04+00:00
+kalshi_archive: 1 new pull(s) copied, 146 on disk
+espn_games.csv: 16 games for week 16 — 1 with ESPN lines from the pump, 15 schedule-only from lines_wk10_18.csv; Kalshi spread/total ladders supply the lines inside the engine
 sleeper_off_wk16.csv: 3306 rows
 sleeper_idp_wk16.csv: 4602 rows
 trending_adds.csv: 40 adds / 40 drops (48h)
@@ -18,9 +18,10 @@ usage_wk15_K.csv: 36 rows
 usage_wk16_K.csv: 36 rows
 usage_wk15_DEF.csv: 32 rows
 usage_wk16_DEF.csv: 30 rows
-BSB rosters: 215 players on 12 teams, pulled 2026-12-28T02:20:44+00:00 -> new snapshot
-BSB matchup wk16: vs Deadites; 30 final rows, 2 in progress (15 from the team pages); totals me 62.70 opp 55.45
+BSB rosters: 215 players on 12 teams, pulled 2026-12-28T10:16:28+00:00 -> new snapshot
+BSB matchup wk16: vs Deadites; 32 final rows, 0 in progress; totals me 99.45 opp 104.85
 BSB transactions: 0 new of 48 on the page; log now 562 rows
-HH rosters: 232 players on 10 teams, pulled 2026-12-28T02:20:44+00:00 -> new snapshot
-HH matchup wk16: vs Eatin Pigskins; 39 final rows, 5 in progress (30 from the team pages); totals me 104.61 opp 82.70
-HH transactions: 0 new of 34 on the page; log now 499 rows
+HH rosters (pump pull 2026-12-28T10:16:28+00:00): NOT installed — contract C4: HH_rosters.csv: rows per team outside [21, 26]: {'JETS': 20}
+HH matchup wk16: vs Eatin Pigskins; 44 final rows, 0 in progress; totals me 271.82 opp 294.27
+HH transactions: 2 new of 34 on the page; log now 501 rows
+contract: C4 refused pump file(s) — see the NOT installed lines above
