@@ -1,7 +1,7 @@
-# ffdata pull loaded Tue Dec 29, 8:32 pm ET — repo head: 2026-12-29T20:25:01Z pull 2026-12-29T20:25Z (in-action, no pull)
+# ffdata pull loaded Wed Dec 30, 4:14 am ET — repo head: 2026-12-30T01:33:14Z pull 2026-12-30T01:33Z (in-action, no pull)
 week 17
-kalshi.csv: 2816 markets, 108 events, pulled 2026-12-30T01:30:34+00:00
-kalshi_archive: 1 new pull(s) copied, 151 on disk
+kalshi.csv: 3675 markets, 123 events, pulled 2026-12-30T09:12:30+00:00
+kalshi_archive: 1 new pull(s) copied, 152 on disk
 espn_games.csv: 16 games for week 17 — 0 with ESPN lines from the pump, 16 schedule-only from lines_wk10_18.csv; Kalshi spread/total ladders supply the lines inside the engine
 sleeper_off_wk17.csv: 3306 rows
 sleeper_idp_wk17.csv: 4602 rows
@@ -12,9 +12,9 @@ usage_wk16_WR.csv: 291 rows
 usage_wk16_TE.csv: 180 rows
 usage_wk16_K.csv: 38 rows
 usage_wk16_DEF.csv: 32 rows
-BSB rosters: 215 players on 12 teams, pulled 2026-12-30T01:31:59+00:00 -> new snapshot
+BSB rosters: 215 players on 12 teams, pulled 2026-12-30T09:14:15+00:00 -> new snapshot
 BSB matchup wk17: vs FWU; 0 final rows, 0 in progress; totals me 0.00 opp 0.00
-BSB transactions: 0 new of 48 on the page; log now 562 rows
-HH rosters: 232 players on 10 teams, pulled 2026-12-30T01:31:59+00:00 -> new snapshot
+BSB transactions: 6 new of 48 on the page; log now 568 rows
+HH rosters: 231 players on 10 teams, pulled 2026-12-30T09:14:15+00:00 -> new snapshot
 HH matchup wk17: vs Grey Poop On Bijan Mustard; 0 final rows, 0 in progress; totals me 0.00 opp 0.00
-HH transactions: 5 new of 34 on the page; log now 509 rows
+HH transactions: 7 new of 36 on the page; log now 516 rows
